@@ -1,0 +1,483 @@
+1
+00:00:00,350 --> 00:00:06,105
+We're Kaley Carrubba, Kaylie Pasternak and Dylan Lasensky, and our project is
+
+2
+00:00:06,105 --> 00:00:12,339
+Ambros' Journey. It's a Unity game that teaches middle school students how to
+
+3
+00:00:12,339 --> 00:00:18,574
+use AI responsibly through four seasonal levels. This demo focuses on how the
+
+4
+00:00:18,574 --> 00:00:24,329
+code works: how player input becomes a checked answer, how progress controls
+
+5
+00:00:24,329 --> 00:00:29,604
+the world, and how the browser version handles videos and certificate
+
+6
+00:00:29,604 --> 00:00:34,400
+downloads. We'll use short game clips to show the results.
+
+7
+00:00:35,350 --> 00:00:40,942
+The main coordinator is JourneySession. It stays alive across chapter changes
+
+8
+00:00:40,942 --> 00:00:47,042
+and manages the menu, pause state, current-run data and ending. Each level
+
+9
+00:00:47,042 --> 00:00:52,125
+then handles its own learning interactions. Shared components provide things
+
+10
+00:00:52,125 --> 00:00:58,733
+like dialogue, audio and boss effects, so we don't have to implement those
+
+11
+00:00:58,733 --> 00:01:04,833
+separately for every season. Our build contains Intro and Spring as build
+
+12
+00:01:04,833 --> 00:01:10,933
+scenes. Summer, Fall and Winter are loaded from Resources prefabs into scenes
+
+13
+00:01:10,933 --> 00:01:17,033
+created at runtime. Their World builders create the map and connect the
+
+14
+00:01:17,033 --> 00:01:22,625
+level's objects. That distinction matters: the gameplay we ship uses this
+
+15
+00:01:22,625 --> 00:01:29,233
+loading path, not just whichever standalone scene happens to be open in Unity.
+
+16
+00:01:29,233 --> 00:01:35,333
+Echo Cavern is another region within Winter, rather than a fifth seasonal
+
+17
+00:01:35,333 --> 00:01:39,400
+chapter. The diagram shows how those pieces connect.
+
+18
+00:01:40,350 --> 00:01:47,111
+This is one complete data path, using Summer's guardian. The player selects an
+
+19
+00:01:47,111 --> 00:01:53,872
+answer with a button or number key. Both routes call the same answer
+
+20
+00:01:53,872 --> 00:01:59,592
+action in SummerLevel. The action passes the selected answer index to
+
+21
+00:01:59,592 --> 00:02:05,833
+SummerProgress, which checks that the boss attempt is active and compares the
+
+22
+00:02:05,833 --> 00:02:11,034
+index with the authored correct answer. A correct response increases
+
+23
+00:02:11,034 --> 00:02:17,275
+BossScore. A valid response also advances BossQuestion, even when it is wrong.
+
+24
+00:02:17,275 --> 00:02:23,515
+The controller then uses that result to display the explanation, update the
+
+25
+00:02:23,515 --> 00:02:30,276
+fixed score out of five and trigger the appropriate feedback. The UI shows
+
+26
+00:02:30,276 --> 00:02:37,037
+the result of the state change; it doesn't decide whether the player passed.
+
+27
+00:02:37,037 --> 00:02:43,798
+After all five answers, the Progress object sets Complete only if the score
+
+28
+00:02:43,798 --> 00:02:50,559
+is at least four. A failed attempt restarts the boss questions and score,
+
+29
+00:02:50,559 --> 00:02:56,800
+while keeping the three completed wards. This makes the prerequisite and retry
+
+30
+00:02:56,800 --> 00:02:59,400
+behavior explicit in the code.
+
+31
+00:03:00,350 --> 00:03:06,376
+Completing the quiz changes the world. BossPortalSequence observes the level's
+
+32
+00:03:06,376 --> 00:03:13,004
+completion state and waits until the result conversation closes. It then
+
+33
+00:03:13,004 --> 00:03:20,234
+blocks gameplay input, dissolves the boss and assembles the exit portal. Entry
+
+34
+00:03:20,234 --> 00:03:26,260
+stays blocked until the sequence is ready. FallPortalBridge captures the
+
+35
+00:03:26,260 --> 00:03:31,080
+outgoing chapter through JourneySession, retires Summer and instantiates
+
+36
+00:03:31,080 --> 00:03:37,708
+Fall's prefab. The session updates its chapter information after the scene
+
+37
+00:03:37,708 --> 00:03:44,939
+changes. Winter has an exception: its boss dissolves, but the natural cave
+
+38
+00:03:44,939 --> 00:03:52,169
+remains instead of gaining a portal. The Little Mage's briefing must be
+
+39
+00:03:52,169 --> 00:03:56,387
+completed before entry. Closing that briefing with
+
+40
+00:03:56,387 --> 00:03:59,400
+Escape does not grant permission.
+
+41
+00:04:00,350 --> 00:04:06,158
+The educational content is authored data. A question stores its prompt, answer
+
+42
+00:04:06,158 --> 00:04:11,966
+choices, correct index and explanation. There is no live AI model generating
+
+43
+00:04:11,966 --> 00:04:18,259
+replies or grading the player. This lets us review the material and adjust
+
+44
+00:04:18,259 --> 00:04:22,615
+wording without changing the scoring rules. SeasonOverlay renders consistent
+
+45
+00:04:22,615 --> 00:04:28,907
+dialogue and feedback across the game. NPC cards use names and disappear when
+
+46
+00:04:28,907 --> 00:04:34,231
+there is no unread conversation. Our navigation systems have different jobs:
+
+47
+00:04:34,231 --> 00:04:39,071
+the player's arrow points directly toward the current objective, while
+
+48
+00:04:39,071 --> 00:04:43,911
+companions follow recorded player positions and check clear movement segments.
+
+49
+00:04:43,911 --> 00:04:49,720
+Walking guides also use route planning and wait for the player. Separating
+
+50
+00:04:49,720 --> 00:04:56,012
+those jobs helped us improve guidance without making the arrow a promise that
+
+51
+00:04:56,012 --> 00:04:59,400
+the player could walk straight through obstacles.
+
+52
+00:05:00,350 --> 00:05:05,854
+The final review uses four activity kinds: a single choice, multiple
+
+53
+00:05:05,854 --> 00:05:09,857
+selection, arrangement and matching. FinalActivityPanel turns clicks, dragging
+
+54
+00:05:09,857 --> 00:05:16,362
+or keyboard actions into a response array. For an arrangement, placing a card
+
+55
+00:05:16,362 --> 00:05:22,366
+changes which choice index is stored in each slot. Matching cycles the
+
+56
+00:05:22,366 --> 00:05:28,871
+category assigned to each row. The panel does not grade by reading the
+
+57
+00:05:28,871 --> 00:05:33,374
+visible text. It submits those indices to FinalChallenge.TryEvaluate. Multiple
+
+58
+00:05:33,374 --> 00:05:38,378
+selection compares sets, so selection order doesn't matter. Arrangement and
+
+59
+00:05:38,378 --> 00:05:43,381
+matching compare the expected positions. The validator also rejects invalid
+
+60
+00:05:43,381 --> 00:05:47,884
+responses, such as missing arrangement slots or out-of-range indices.
+
+61
+00:05:47,884 --> 00:05:53,889
+WinterProgress then records a valid submission, increases the score when it is
+
+62
+00:05:53,889 --> 00:05:58,892
+correct and advances the activity counter. Passing requires seven correct
+
+63
+00:05:58,892 --> 00:06:04,396
+activities out of eight. Keeping the authored data, response collection and
+
+64
+00:06:04,396 --> 00:06:09,400
+scoring separate also gives us pieces we can test independently.
+
+65
+00:06:10,350 --> 00:06:14,928
+JourneyData holds information shared across the run, including the explorer
+
+66
+00:06:14,928 --> 00:06:19,505
+name, unlocked chapter and twelve artifact flags. ChapterState holds a
+
+67
+00:06:19,505 --> 00:06:24,083
+chapter's position, region and a JSON representation of its progress.
+
+68
+00:06:24,083 --> 00:06:29,576
+CaptureChapter gets the current level's state; Restore sends that data back to
+
+69
+00:06:29,576 --> 00:06:34,611
+the appropriate controller when the player revisits a chapter. Those JSON
+
+70
+00:06:34,611 --> 00:06:40,562
+strings stay in memory. They are not a database or files saved between
+
+71
+00:06:40,562 --> 00:06:45,597
+sessions. Closing or refreshing starts a new journey, while revisiting an
+
+72
+00:06:45,597 --> 00:06:51,090
+unlocked season during the same run keeps its progress. Collecting an artifact
+
+73
+00:06:51,090 --> 00:06:56,583
+changes one flag, updates the count and captures the chapter. The collection
+
+74
+00:06:56,583 --> 00:07:01,618
+is optional, so it rewards exploration without blocking the final learning
+
+75
+00:07:01,618 --> 00:07:07,111
+challenge. This is another example of the UI reflecting shared state rather
+
+76
+00:07:07,111 --> 00:07:09,400
+than maintaining a separate counter.
+
+77
+00:07:10,350 --> 00:07:14,069
+The certificate connects game state to a downloadable document.
+
+78
+00:07:14,069 --> 00:07:18,201
+JourneyCertificate draws the certificate with the player's name and completion
+
+79
+00:07:18,201 --> 00:07:23,573
+date onto an offscreen UI surface. A camera renders it to an image,
+
+80
+00:07:23,573 --> 00:07:28,945
+which is packaged into PDF bytes. In the Web build, a JavaScript bridge
+
+81
+00:07:28,945 --> 00:07:34,317
+hands those bytes to the browser for download. The desktop path writes a
+
+82
+00:07:34,317 --> 00:07:39,276
+PDF file instead. Video needs a different integration. The build copies the
+
+83
+00:07:39,276 --> 00:07:43,821
+MP4s into StreamingAssets, and the browser player loads them by URL.
+
+84
+00:07:43,821 --> 00:07:47,540
+JourneyVideoScreen presents the decoder's texture independently of the world
+
+85
+00:07:47,540 --> 00:07:51,673
+camera, which helps with fullscreen changes. GameAudio registers music and
+
+86
+00:07:51,673 --> 00:07:57,045
+effects so they share the overall mute setting across scenes. The menu plays
+
+87
+00:07:57,045 --> 00:08:02,416
+Spring's track and stops it when a valid journey starts. Music On or
+
+88
+00:08:02,416 --> 00:08:07,788
+Off is now inside the pause journal, with the same option in main-menu
+
+89
+00:08:07,788 --> 00:08:11,507
+Settings. This session-wide preference affects music independently from sound
+
+90
+00:08:11,507 --> 00:08:14,400
+effects, and new music sources inherit it.
+
+91
+00:08:15,350 --> 00:08:20,774
+We test the progression rules separately from the visuals. The latest suite
+
+92
+00:08:20,774 --> 00:08:24,843
+passed 22,959 assertions, including prerequisites, scoring, all seasonal boss
+
+93
+00:08:24,843 --> 00:08:29,815
+answer combinations and all 256 final-activity pass or fail combinations. For
+
+94
+00:08:29,815 --> 00:08:35,691
+example, a boss cannot begin before its lessons are complete, and a failed
+
+95
+00:08:35,691 --> 00:08:40,212
+attempt retains those lessons. Other checks verify asset references, the
+
+96
+00:08:40,212 --> 00:08:45,184
+session-only policy and browser helpers. We also run connected Unity checks
+
+97
+00:08:45,184 --> 00:08:50,156
+and play the uploaded browser version, because source checks cannot prove
+
+98
+00:08:50,156 --> 00:08:55,129
+video playback, usable controls or a successful browser download. The release
+
+99
+00:08:55,129 --> 00:08:59,649
+exporter builds the intended scenes, checks Unity's BuildReport and verifies
+
+100
+00:08:59,649 --> 00:09:05,073
+required files and original video copies before making the ZIP. Gzip files
+
+101
+00:09:05,073 --> 00:09:10,498
+need the right hosting headers; opening index.html directly is not a valid
+
+102
+00:09:10,498 --> 00:09:16,374
+test. The current Web export built with zero errors and six nonfatal warnings.
+
+103
+00:09:16,374 --> 00:09:21,798
+Mac and Windows exports also succeeded. Those build results are separate from
+
+104
+00:09:21,798 --> 00:09:27,223
+a fresh hosted itch playthrough. There is still technical debt. Spring keeps
+
+105
+00:09:27,223 --> 00:09:31,743
+more state and content inside SpringGuide, while later seasons separate
+
+106
+00:09:31,743 --> 00:09:36,715
+Progress classes. Some older standalone scenes also differ from the runtime
+
+107
+00:09:36,715 --> 00:09:42,140
+prefabs. We document the correct startup path, but a future cleanup should
+
+108
+00:09:42,140 --> 00:09:44,400
+make those structures more consistent.
+
+109
+00:09:45,350 --> 00:09:50,400
+Feedback changed how we integrated the game, not just how it looked. Each
+
+110
+00:09:50,400 --> 00:09:55,062
+of us repeatedly tested our changes, and friends and roommates helped identify
+
+111
+00:09:55,062 --> 00:09:58,559
+confusing instructions, repetitive prompts and unclear questions. We divided
+
+112
+00:09:58,559 --> 00:10:03,609
+the fixes, merged them through GitHub and played the connected game again. The
+
+113
+00:10:03,609 --> 00:10:07,494
+connected seasons, scoring, shared UI, final activities and certificate flow
+
+114
+00:10:07,494 --> 00:10:12,156
+work in our tested version. The cursor fix, Pause-menu music switch and
+
+115
+00:10:12,156 --> 00:10:16,429
+supplied intro and outro are now integrated. Our latest progression and
+
+116
+00:10:16,429 --> 00:10:21,479
+connected Unity checks passed, and we built the Web, Mac and Windows versions.
+
+117
+00:10:21,479 --> 00:10:26,141
+The uploaded browser build and Windows player still need their own checks
+
+118
+00:10:26,141 --> 00:10:31,191
+after the latest export. We have not tested with middle schoolers or measured
+
+119
+00:10:31,191 --> 00:10:36,242
+learning gains. That is our most important future step. The game and source
+
+120
+00:10:36,242 --> 00:10:41,292
+code are linked here, and together they show how the player experience is
+
+121
+00:10:41,292 --> 00:10:44,400
+driven by the underlying state and event flow.

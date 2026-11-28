@@ -1,0 +1,5282 @@
+{
+  "segments": [
+    {
+      "attributes": {
+        "height": 1080,
+        "width": 1920
+      },
+      "id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "type": "DRAFT"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5003,
+            "start.ms": 0,
+            "text": "matching compare the expected positions. The validator also rejects invalid"
+          }
+        ],
+        "content": "matching compare the expected positions. The validator also rejects invalid",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:004c67d688e14cada5c7d511fad62048",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5003,
+        "end.ms": 343381,
+        "start.ms": 338378
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:004c67d688e14cada5c7d511fad62048_patch_0",
+      "parent_id": "text:004c67d688e14cada5c7d511fad62048",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5003,
+            "start.ms": 0,
+            "text": "correct and advances the activity counter. Passing requires seven correct"
+          }
+        ],
+        "content": "correct and advances the activity counter. Passing requires seven correct",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:00ac91e281054129a560d3c7012a14fc",
+      "layout": {
+        "layer": 2,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5003,
+        "end.ms": 358892,
+        "start.ms": 353889
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 73,
+        "letter_start": 0
+      },
+      "id": "text:00ac91e281054129a560d3c7012a14fc_patch_0",
+      "parent_id": "text:00ac91e281054129a560d3c7012a14fc",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5425,
+            "start.ms": 0,
+            "text": "a fresh hosted itch playthrough. There is still technical debt. Spring keeps"
+          }
+        ],
+        "content": "a fresh hosted itch playthrough. There is still technical debt. Spring keeps",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:01509ccad5694fa5838cfb9e934f668e",
+      "layout": {
+        "layer": 3,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5425,
+        "end.ms": 567223,
+        "start.ms": 561798
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:01509ccad5694fa5838cfb9e934f668e_patch_0",
+      "parent_id": "text:01509ccad5694fa5838cfb9e934f668e",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 3885,
+            "start.ms": 0,
+            "text": "connected seasons, scoring, shared UI, final activities and certificate flow"
+          }
+        ],
+        "content": "connected seasons, scoring, shared UI, final activities and certificate flow",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:02115ae24c51449f9314c149b2a99a61",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 3885,
+        "end.ms": 607494,
+        "start.ms": 603609
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:02115ae24c51449f9314c149b2a99a61_patch_0",
+      "parent_id": "text:02115ae24c51449f9314c149b2a99a61",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6761,
+            "start.ms": 0,
+            "text": "answer with a button or number key. Both routes call the same answer"
+          }
+        ],
+        "content": "answer with a button or number key. Both routes call the same answer",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:053d3c6645f44b31a218ce53543c89cc",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6761,
+        "end.ms": 113872,
+        "start.ms": 107111
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 68,
+        "letter_start": 0
+      },
+      "id": "text:053d3c6645f44b31a218ce53543c89cc_patch_0",
+      "parent_id": "text:053d3c6645f44b31a218ce53543c89cc",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4003,
+            "start.ms": 0,
+            "text": "selection, arrangement and matching. FinalActivityPanel turns clicks, dragging"
+          }
+        ],
+        "content": "selection, arrangement and matching. FinalActivityPanel turns clicks, dragging",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:06ba6e42a0ef408782a65fa820c71511",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4003,
+        "end.ms": 309857,
+        "start.ms": 305854
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:06ba6e42a0ef408782a65fa820c71511_patch_0",
+      "parent_id": "text:06ba6e42a0ef408782a65fa820c71511",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6240,
+            "start.ms": 0,
+            "text": "The controller then uses that result to display the explanation, update the"
+          }
+        ],
+        "content": "The controller then uses that result to display the explanation, update the",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:074bb231ecd64d65b6844dde8243b03b",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6240,
+        "end.ms": 143515,
+        "start.ms": 137275
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:074bb231ecd64d65b6844dde8243b03b_patch_0",
+      "parent_id": "text:074bb231ecd64d65b6844dde8243b03b",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4662,
+            "start.ms": 0,
+            "text": "work in our tested version. The cursor fix, Pause-menu music switch and"
+          }
+        ],
+        "content": "work in our tested version. The cursor fix, Pause-menu music switch and",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:0c50ce619b1246f0b0e4e4a9d440c0f8",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4662,
+        "end.ms": 612156,
+        "start.ms": 607494
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 71,
+        "letter_start": 0
+      },
+      "id": "text:0c50ce619b1246f0b0e4e4a9d440c0f8_patch_0",
+      "parent_id": "text:0c50ce619b1246f0b0e4e4a9d440c0f8",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5592,
+            "start.ms": 0,
+            "text": "level's objects. That distinction matters: the gameplay we ship uses this"
+          }
+        ],
+        "content": "level's objects. That distinction matters: the gameplay we ship uses this",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:0db6b8f0b24847dda7bae1a14de87dd6",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5592,
+        "end.ms": 82625,
+        "start.ms": 77033
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 73,
+        "letter_start": 0
+      },
+      "id": "text:0db6b8f0b24847dda7bae1a14de87dd6_patch_0",
+      "parent_id": "text:0db6b8f0b24847dda7bae1a14de87dd6",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6628,
+            "start.ms": 0,
+            "text": "Fall's prefab. The session updates its chapter information after the scene"
+          }
+        ],
+        "content": "Fall's prefab. The session updates its chapter information after the scene",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:125006171ccc41f29bdd9affc922440f",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6628,
+        "end.ms": 217708,
+        "start.ms": 211080
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:125006171ccc41f29bdd9affc922440f_patch_0",
+      "parent_id": "text:125006171ccc41f29bdd9affc922440f",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 3497,
+            "start.ms": 0,
+            "text": "confusing instructions, repetitive prompts and unclear questions. We divided"
+          }
+        ],
+        "content": "confusing instructions, repetitive prompts and unclear questions. We divided",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:143679c8037346f089ef675597708f2b",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 3497,
+        "end.ms": 598559,
+        "start.ms": 595062
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:143679c8037346f089ef675597708f2b_patch_0",
+      "parent_id": "text:143679c8037346f089ef675597708f2b",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 2289,
+            "start.ms": 0,
+            "text": "than maintaining a separate counter."
+          }
+        ],
+        "content": "than maintaining a separate counter.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:1741bcd0c98a44adb6de7b0785b170e2",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 2289,
+        "end.ms": 429400,
+        "start.ms": 427111
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 36,
+        "letter_start": 0
+      },
+      "id": "text:1741bcd0c98a44adb6de7b0785b170e2_patch_0",
+      "parent_id": "text:1741bcd0c98a44adb6de7b0785b170e2",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6234,
+            "start.ms": 0,
+            "text": "Ambros' Journey. It's a Unity game that teaches middle school students how to"
+          }
+        ],
+        "content": "Ambros' Journey. It's a Unity game that teaches middle school students how to",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:1c30ea1bfdcb4e12979862c89e6ed2ee",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6234,
+        "end.ms": 12339,
+        "start.ms": 6105
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:1c30ea1bfdcb4e12979862c89e6ed2ee_patch_0",
+      "parent_id": "text:1c30ea1bfdcb4e12979862c89e6ed2ee",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4520,
+            "start.ms": 0,
+            "text": "more state and content inside SpringGuide, while later seasons separate"
+          }
+        ],
+        "content": "more state and content inside SpringGuide, while later seasons separate",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:1de382d84e4b4ae3bd50681d8c9c3537",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4520,
+        "end.ms": 571743,
+        "start.ms": 567223
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 71,
+        "letter_start": 0
+      },
+      "id": "text:1de382d84e4b4ae3bd50681d8c9c3537_patch_0",
+      "parent_id": "text:1de382d84e4b4ae3bd50681d8c9c3537",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4067,
+            "start.ms": 0,
+            "text": "chapter. The diagram shows how those pieces connect."
+          }
+        ],
+        "content": "chapter. The diagram shows how those pieces connect.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:1eb51895f1764ad4a4ef69359ad39d9c",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4067,
+        "end.ms": 99400,
+        "start.ms": 95333
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 52,
+        "letter_start": 0
+      },
+      "id": "text:1eb51895f1764ad4a4ef69359ad39d9c_patch_0",
+      "parent_id": "text:1eb51895f1764ad4a4ef69359ad39d9c",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5808,
+            "start.ms": 0,
+            "text": "choices, correct index and explanation. There is no live AI model generating"
+          }
+        ],
+        "content": "choices, correct index and explanation. There is no live AI model generating",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:22aeef63ff62444fb55867aaed5cd35a",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5808,
+        "end.ms": 251966,
+        "start.ms": 246158
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:22aeef63ff62444fb55867aaed5cd35a_patch_0",
+      "parent_id": "text:22aeef63ff62444fb55867aaed5cd35a",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6608,
+            "start.ms": 0,
+            "text": "like dialogue, audio and boss effects, so we don't have to implement those"
+          }
+        ],
+        "content": "like dialogue, audio and boss effects, so we don't have to implement those",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:24c2ae3a35534c6c80e3c52c4a238fc8",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6608,
+        "end.ms": 58733,
+        "start.ms": 52125
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:24c2ae3a35534c6c80e3c52c4a238fc8_patch_0",
+      "parent_id": "text:24c2ae3a35534c6c80e3c52c4a238fc8",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6026,
+            "start.ms": 0,
+            "text": "Completing the quiz changes the world. BossPortalSequence observes the level's"
+          }
+        ],
+        "content": "Completing the quiz changes the world. BossPortalSequence observes the level's",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:2528b39dbd92417ea0f53eb64ff05389",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6026,
+        "end.ms": 186376,
+        "start.ms": 180350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:2528b39dbd92417ea0f53eb64ff05389_patch_0",
+      "parent_id": "text:2528b39dbd92417ea0f53eb64ff05389",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4356,
+            "start.ms": 0,
+            "text": "wording without changing the scoring rules. SeasonOverlay renders consistent"
+          }
+        ],
+        "content": "wording without changing the scoring rules. SeasonOverlay renders consistent",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:283a036d8fae4faa890e8f9a0e6a4711",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4356,
+        "end.ms": 262615,
+        "start.ms": 258259
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:283a036d8fae4faa890e8f9a0e6a4711_patch_0",
+      "parent_id": "text:283a036d8fae4faa890e8f9a0e6a4711",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6100,
+            "start.ms": 0,
+            "text": "separately for every season. Our build contains Intro and Spring as build"
+          }
+        ],
+        "content": "separately for every season. Our build contains Intro and Spring as build",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:29e08a18e2254d26ae24bb45073ec854",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6100,
+        "end.ms": 64833,
+        "start.ms": 58733
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 73,
+        "letter_start": 0
+      },
+      "id": "text:29e08a18e2254d26ae24bb45073ec854_patch_0",
+      "parent_id": "text:29e08a18e2254d26ae24bb45073ec854",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4503,
+            "start.ms": 0,
+            "text": "responses, such as missing arrangement slots or out-of-range indices."
+          }
+        ],
+        "content": "responses, such as missing arrangement slots or out-of-range indices.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:2cd93b62846d4e589e942aaefb450c9e",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4503,
+        "end.ms": 347884,
+        "start.ms": 343381
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 69,
+        "letter_start": 0
+      },
+      "id": "text:2cd93b62846d4e589e942aaefb450c9e_patch_0",
+      "parent_id": "text:2cd93b62846d4e589e942aaefb450c9e",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 3719,
+            "start.ms": 0,
+            "text": "The certificate connects game state to a downloadable document."
+          }
+        ],
+        "content": "The certificate connects game state to a downloadable document.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:2e62c62989464725a068f80413d667c8",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 3719,
+        "end.ms": 434069,
+        "start.ms": 430350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 63,
+        "letter_start": 0
+      },
+      "id": "text:2e62c62989464725a068f80413d667c8_patch_0",
+      "parent_id": "text:2e62c62989464725a068f80413d667c8",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4577,
+            "start.ms": 0,
+            "text": "name, unlocked chapter and twelve artifact flags. ChapterState holds a"
+          }
+        ],
+        "content": "name, unlocked chapter and twelve artifact flags. ChapterState holds a",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:31b2453ddf21489a9ed95d87252908ea",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4577,
+        "end.ms": 379505,
+        "start.ms": 374928
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 70,
+        "letter_start": 0
+      },
+      "id": "text:31b2453ddf21489a9ed95d87252908ea_patch_0",
+      "parent_id": "text:31b2453ddf21489a9ed95d87252908ea",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 3719,
+            "start.ms": 0,
+            "text": "JourneyVideoScreen presents the decoder's texture independently of the world"
+          }
+        ],
+        "content": "JourneyVideoScreen presents the decoder's texture independently of the world",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:32cb7670777b4f3585e34d3005064f97",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 3719,
+        "end.ms": 467540,
+        "start.ms": 463821
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:32cb7670777b4f3585e34d3005064f97_patch_0",
+      "parent_id": "text:32cb7670777b4f3585e34d3005064f97",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5424,
+            "start.ms": 0,
+            "text": "Mac and Windows exports also succeeded. Those build results are separate from"
+          }
+        ],
+        "content": "Mac and Windows exports also succeeded. Those build results are separate from",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:35fbac99ecfc47fdaf9543581be61887",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5424,
+        "end.ms": 561798,
+        "start.ms": 556374
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:35fbac99ecfc47fdaf9543581be61887_patch_0",
+      "parent_id": "text:35fbac99ecfc47fdaf9543581be61887",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6761,
+            "start.ms": 0,
+            "text": "fixed score out of five and trigger the appropriate feedback. The UI shows"
+          }
+        ],
+        "content": "fixed score out of five and trigger the appropriate feedback. The UI shows",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:37084d722630434aa134532851b2aa08",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6761,
+        "end.ms": 150276,
+        "start.ms": 143515
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:37084d722630434aa134532851b2aa08_patch_0",
+      "parent_id": "text:37084d722630434aa134532851b2aa08",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5371,
+            "start.ms": 0,
+            "text": "Spring's track and stops it when a valid journey starts. Music On or"
+          }
+        ],
+        "content": "Spring's track and stops it when a valid journey starts. Music On or",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:3c1d2fa40fce4ae0b32031f87b4b4c59",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5371,
+        "end.ms": 482416,
+        "start.ms": 477045
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 68,
+        "letter_start": 0
+      },
+      "id": "text:3c1d2fa40fce4ae0b32031f87b4b4c59_patch_0",
+      "parent_id": "text:3c1d2fa40fce4ae0b32031f87b4b4c59",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4840,
+            "start.ms": 0,
+            "text": "the player's arrow points directly toward the current objective, while"
+          }
+        ],
+        "content": "the player's arrow points directly toward the current objective, while",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:3c346841e9c546a2bb5ca6b4bcd55713",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4840,
+        "end.ms": 279071,
+        "start.ms": 274231
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 70,
+        "letter_start": 0
+      },
+      "id": "text:3c346841e9c546a2bb5ca6b4bcd55713_patch_0",
+      "parent_id": "text:3c346841e9c546a2bb5ca6b4bcd55713",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5876,
+            "start.ms": 0,
+            "text": "test. The current Web export built with zero errors and six nonfatal warnings."
+          }
+        ],
+        "content": "test. The current Web export built with zero errors and six nonfatal warnings.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:400c1e6eaa6b41a0ba2d318e35b5ec9a",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5876,
+        "end.ms": 556374,
+        "start.ms": 550498
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:400c1e6eaa6b41a0ba2d318e35b5ec9a_patch_0",
+      "parent_id": "text:400c1e6eaa6b41a0ba2d318e35b5ec9a",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5755,
+            "start.ms": 0,
+            "text": "code works: how player input becomes a checked answer, how progress controls"
+          }
+        ],
+        "content": "code works: how player input becomes a checked answer, how progress controls",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:42c1a4d28bd9437b84fac0ea345f451e",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5755,
+        "end.ms": 24329,
+        "start.ms": 18574
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:42c1a4d28bd9437b84fac0ea345f451e_patch_0",
+      "parent_id": "text:42c1a4d28bd9437b84fac0ea345f451e",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4132,
+            "start.ms": 0,
+            "text": "JourneyCertificate draws the certificate with the player's name and completion"
+          }
+        ],
+        "content": "JourneyCertificate draws the certificate with the player's name and completion",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:42cf135839c54463b5238d74b1b8129f",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4132,
+        "end.ms": 438201,
+        "start.ms": 434069
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:42cf135839c54463b5238d74b1b8129f_patch_0",
+      "parent_id": "text:42cf135839c54463b5238d74b1b8129f",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4273,
+            "start.ms": 0,
+            "text": "supplied intro and outro are now integrated. Our latest progression and"
+          }
+        ],
+        "content": "supplied intro and outro are now integrated. Our latest progression and",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:4590b08b363f449ca1df3a2b3c93e019",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4273,
+        "end.ms": 616429,
+        "start.ms": 612156
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 71,
+        "letter_start": 0
+      },
+      "id": "text:4590b08b363f449ca1df3a2b3c93e019_patch_0",
+      "parent_id": "text:4590b08b363f449ca1df3a2b3c93e019",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5083,
+            "start.ms": 0,
+            "text": "then handles its own learning interactions. Shared components provide things"
+          }
+        ],
+        "content": "then handles its own learning interactions. Shared components provide things",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:47e881e34115412d80a27e8bc86cf1a6",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5083,
+        "end.ms": 52125,
+        "start.ms": 47042
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:47e881e34115412d80a27e8bc86cf1a6_patch_0",
+      "parent_id": "text:47e881e34115412d80a27e8bc86cf1a6",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5504,
+            "start.ms": 0,
+            "text": "activities out of eight. Keeping the authored data, response collection and"
+          }
+        ],
+        "content": "activities out of eight. Keeping the authored data, response collection and",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:47fc3f36dbe347dc89bab9ad7caf2ff9",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5504,
+        "end.ms": 364396,
+        "start.ms": 358892
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:47fc3f36dbe347dc89bab9ad7caf2ff9_patch_0",
+      "parent_id": "text:47fc3f36dbe347dc89bab9ad7caf2ff9",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5592,
+            "start.ms": 0,
+            "text": "The main coordinator is JourneySession. It stays alive across chapter changes"
+          }
+        ],
+        "content": "The main coordinator is JourneySession. It stays alive across chapter changes",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:48d1fe739d9341b184e7f66ccc4501d0",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5592,
+        "end.ms": 40942,
+        "start.ms": 35350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:48d1fe739d9341b184e7f66ccc4501d0_patch_0",
+      "parent_id": "text:48d1fe739d9341b184e7f66ccc4501d0",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6100,
+            "start.ms": 0,
+            "text": "Echo Cavern is another region within Winter, rather than a fifth seasonal"
+          }
+        ],
+        "content": "Echo Cavern is another region within Winter, rather than a fifth seasonal",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:4a2fbcc1840f4cd1addb856fc41ba145",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6100,
+        "end.ms": 95333,
+        "start.ms": 89233
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 73,
+        "letter_start": 0
+      },
+      "id": "text:4a2fbcc1840f4cd1addb856fc41ba145_patch_0",
+      "parent_id": "text:4a2fbcc1840f4cd1addb856fc41ba145",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6235,
+            "start.ms": 0,
+            "text": "use AI responsibly through four seasonal levels. This demo focuses on how the"
+          }
+        ],
+        "content": "use AI responsibly through four seasonal levels. This demo focuses on how the",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:4c81386029b5463da8bebf6bbce4862d",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6235,
+        "end.ms": 18574,
+        "start.ms": 12339
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:4c81386029b5463da8bebf6bbce4862d_patch_0",
+      "parent_id": "text:4c81386029b5463da8bebf6bbce4862d",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6761,
+            "start.ms": 0,
+            "text": "is at least four. A failed attempt restarts the boss questions and score,"
+          }
+        ],
+        "content": "is at least four. A failed attempt restarts the boss questions and score,",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:4d2c4037f3804b71a52255d7f807d43b",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6761,
+        "end.ms": 170559,
+        "start.ms": 163798
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 73,
+        "letter_start": 0
+      },
+      "id": "text:4d2c4037f3804b71a52255d7f807d43b_patch_0",
+      "parent_id": "text:4d2c4037f3804b71a52255d7f807d43b",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 3108,
+            "start.ms": 0,
+            "text": "driven by the underlying state and event flow."
+          }
+        ],
+        "content": "driven by the underlying state and event flow.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:51a1b5c0ba11429b876680a945cf54b8",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 3108,
+        "end.ms": 644400,
+        "start.ms": 641292
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 46,
+        "letter_start": 0
+      },
+      "id": "text:51a1b5c0ba11429b876680a945cf54b8_patch_0",
+      "parent_id": "text:51a1b5c0ba11429b876680a945cf54b8",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5809,
+            "start.ms": 0,
+            "text": "Walking guides also use route planning and wait for the player. Separating"
+          }
+        ],
+        "content": "Walking guides also use route planning and wait for the player. Separating",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:52294e0de101415ca22befad23a523ec",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5809,
+        "end.ms": 289720,
+        "start.ms": 283911
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:52294e0de101415ca22befad23a523ec_patch_0",
+      "parent_id": "text:52294e0de101415ca22befad23a523ec",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4840,
+            "start.ms": 0,
+            "text": "companions follow recorded player positions and check clear movement segments."
+          }
+        ],
+        "content": "companions follow recorded player positions and check clear movement segments.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:54c91488766c4430a2115d4d2f3e4155",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4840,
+        "end.ms": 283911,
+        "start.ms": 279071
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:54c91488766c4430a2115d4d2f3e4155_patch_0",
+      "parent_id": "text:54c91488766c4430a2115d4d2f3e4155",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5493,
+            "start.ms": 0,
+            "text": "challenge. This is another example of the UI reflecting shared state rather"
+          }
+        ],
+        "content": "challenge. This is another example of the UI reflecting shared state rather",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:591b7324552f4e3b982de54f21477055",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5493,
+        "end.ms": 427111,
+        "start.ms": 421618
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:591b7324552f4e3b982de54f21477055_patch_0",
+      "parent_id": "text:591b7324552f4e3b982de54f21477055",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5004,
+            "start.ms": 0,
+            "text": "selection compares sets, so selection order doesn't matter. Arrangement and"
+          }
+        ],
+        "content": "selection compares sets, so selection order doesn't matter. Arrangement and",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:5b9c30a78a0e4a13b5b5ee69708667a9",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5004,
+        "end.ms": 338378,
+        "start.ms": 333374
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:5b9c30a78a0e4a13b5b5ee69708667a9_patch_0",
+      "parent_id": "text:5b9c30a78a0e4a13b5b5ee69708667a9",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4820,
+            "start.ms": 0,
+            "text": "outgoing chapter through JourneySession, retires Summer and instantiates"
+          }
+        ],
+        "content": "outgoing chapter through JourneySession, retires Summer and instantiates",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:5e1f1b905da147b6b9212bd43f1b6196",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4820,
+        "end.ms": 211080,
+        "start.ms": 206260
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 72,
+        "letter_start": 0
+      },
+      "id": "text:5e1f1b905da147b6b9212bd43f1b6196_patch_0",
+      "parent_id": "text:5e1f1b905da147b6b9212bd43f1b6196",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5425,
+            "start.ms": 0,
+            "text": "prefabs. We document the correct startup path, but a future cleanup should"
+          }
+        ],
+        "content": "prefabs. We document the correct startup path, but a future cleanup should",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:60135f9024a24df4b8142b517c0967a5",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5425,
+        "end.ms": 582140,
+        "start.ms": 576715
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:60135f9024a24df4b8142b517c0967a5_patch_0",
+      "parent_id": "text:60135f9024a24df4b8142b517c0967a5",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6241,
+            "start.ms": 0,
+            "text": "SummerProgress, which checks that the boss attempt is active and compares the"
+          }
+        ],
+        "content": "SummerProgress, which checks that the boss attempt is active and compares the",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:6137205eaffb40849fc3f799071752b2",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6241,
+        "end.ms": 125833,
+        "start.ms": 119592
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:6137205eaffb40849fc3f799071752b2_patch_0",
+      "parent_id": "text:6137205eaffb40849fc3f799071752b2",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5050,
+            "start.ms": 0,
+            "text": "connected Unity checks passed, and we built the Web, Mac and Windows versions."
+          }
+        ],
+        "content": "connected Unity checks passed, and we built the Web, Mac and Windows versions.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:675cada22a9548b89066cdcf9bb1be2c",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5050,
+        "end.ms": 621479,
+        "start.ms": 616429
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:675cada22a9548b89066cdcf9bb1be2c_patch_0",
+      "parent_id": "text:675cada22a9548b89066cdcf9bb1be2c",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5035,
+            "start.ms": 0,
+            "text": "is optional, so it rewards exploration without blocking the final learning"
+          }
+        ],
+        "content": "is optional, so it rewards exploration without blocking the final learning",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:6785e439de0c41c1ad0a077fad7118d7",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5035,
+        "end.ms": 421618,
+        "start.ms": 416583
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:6785e439de0c41c1ad0a077fad7118d7_patch_0",
+      "parent_id": "text:6785e439de0c41c1ad0a077fad7118d7",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5493,
+            "start.ms": 0,
+            "text": "unlocked season during the same run keeps its progress. Collecting an artifact"
+          }
+        ],
+        "content": "unlocked season during the same run keeps its progress. Collecting an artifact",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:67bc70da69e246d68cd753f7554f11bc",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5493,
+        "end.ms": 411090,
+        "start.ms": 405597
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:67bc70da69e246d68cd753f7554f11bc_patch_0",
+      "parent_id": "text:67bc70da69e246d68cd753f7554f11bc",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5372,
+            "start.ms": 0,
+            "text": "which is packaged into PDF bytes. In the Web build, a JavaScript bridge"
+          }
+        ],
+        "content": "which is packaged into PDF bytes. In the Web build, a JavaScript bridge",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:67f0af7f41c34cfba8ea38f3035e8576",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5372,
+        "end.ms": 448945,
+        "start.ms": 443573
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 71,
+        "letter_start": 0
+      },
+      "id": "text:67f0af7f41c34cfba8ea38f3035e8576_patch_0",
+      "parent_id": "text:67f0af7f41c34cfba8ea38f3035e8576",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5424,
+            "start.ms": 0,
+            "text": "We test the progression rules separately from the visuals. The latest suite"
+          }
+        ],
+        "content": "We test the progression rules separately from the visuals. The latest suite",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:68653dd53b0d49759b8bbc02d3cd531f",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5424,
+        "end.ms": 500774,
+        "start.ms": 495350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:68653dd53b0d49759b8bbc02d3cd531f_patch_0",
+      "parent_id": "text:68653dd53b0d49759b8bbc02d3cd531f",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6292,
+            "start.ms": 0,
+            "text": "those jobs helped us improve guidance without making the arrow a promise that"
+          }
+        ],
+        "content": "those jobs helped us improve guidance without making the arrow a promise that",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:6e96951b302844e986967f3df684cfbd",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6292,
+        "end.ms": 296012,
+        "start.ms": 289720
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:6e96951b302844e986967f3df684cfbd_patch_0",
+      "parent_id": "text:6e96951b302844e986967f3df684cfbd",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4959,
+            "start.ms": 0,
+            "text": "PDF file instead. Video needs a different integration. The build copies the"
+          }
+        ],
+        "content": "PDF file instead. Video needs a different integration. The build copies the",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:6f5cab7f08e844c18951d87bdf631a29",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4959,
+        "end.ms": 459276,
+        "start.ms": 454317
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:6f5cab7f08e844c18951d87bdf631a29_patch_0",
+      "parent_id": "text:6f5cab7f08e844c18951d87bdf631a29",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6026,
+            "start.ms": 0,
+            "text": "stays blocked until the sequence is ready. FallPortalBridge captures the"
+          }
+        ],
+        "content": "stays blocked until the sequence is ready. FallPortalBridge captures the",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:6fa1041f821145658dd7c0b45c906b69",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6026,
+        "end.ms": 206260,
+        "start.ms": 200234
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 72,
+        "letter_start": 0
+      },
+      "id": "text:6fa1041f821145658dd7c0b45c906b69_patch_0",
+      "parent_id": "text:6fa1041f821145658dd7c0b45c906b69",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6761,
+            "start.ms": 0,
+            "text": "After all five answers, the Progress object sets Complete only if the score"
+          }
+        ],
+        "content": "After all five answers, the Progress object sets Complete only if the score",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:7624352682d547448dfd8ee224e07760",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6761,
+        "end.ms": 163798,
+        "start.ms": 157037
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:7624352682d547448dfd8ee224e07760_patch_0",
+      "parent_id": "text:7624352682d547448dfd8ee224e07760",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5324,
+            "start.ms": 0,
+            "text": "there is no unread conversation. Our navigation systems have different jobs:"
+          }
+        ],
+        "content": "there is no unread conversation. Our navigation systems have different jobs:",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:79c37f3b4899423395a182c6198adf60",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5324,
+        "end.ms": 274231,
+        "start.ms": 268907
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:79c37f3b4899423395a182c6198adf60_patch_0",
+      "parent_id": "text:79c37f3b4899423395a182c6198adf60",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4218,
+            "start.ms": 0,
+            "text": "completed before entry. Closing that briefing with"
+          }
+        ],
+        "content": "completed before entry. Closing that briefing with",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:7ccbb7d692c64484a152bdc688ac2bfd",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4218,
+        "end.ms": 236387,
+        "start.ms": 232169
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 50,
+        "letter_start": 0
+      },
+      "id": "text:7ccbb7d692c64484a152bdc688ac2bfd_patch_0",
+      "parent_id": "text:7ccbb7d692c64484a152bdc688ac2bfd",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4545,
+            "start.ms": 0,
+            "text": "MP4s into StreamingAssets, and the browser player loads them by URL."
+          }
+        ],
+        "content": "MP4s into StreamingAssets, and the browser player loads them by URL.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:7f0c115f482f4cfc82c4363dabc69ed4",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4545,
+        "end.ms": 463821,
+        "start.ms": 459276
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 68,
+        "letter_start": 0
+      },
+      "id": "text:7f0c115f482f4cfc82c4363dabc69ed4_patch_0",
+      "parent_id": "text:7f0c115f482f4cfc82c4363dabc69ed4",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4069,
+            "start.ms": 0,
+            "text": "passed 22,959 assertions, including prerequisites, scoring, all seasonal boss"
+          }
+        ],
+        "content": "passed 22,959 assertions, including prerequisites, scoring, all seasonal boss",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:818b5e1593ae4da9b97dbb03ccb4b1aa",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4069,
+        "end.ms": 504843,
+        "start.ms": 500774
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:818b5e1593ae4da9b97dbb03ccb4b1aa_patch_0",
+      "parent_id": "text:818b5e1593ae4da9b97dbb03ccb4b1aa",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 7231,
+            "start.ms": 0,
+            "text": "changes. Winter has an exception: its boss dissolves, but the natural cave"
+          }
+        ],
+        "content": "changes. Winter has an exception: its boss dissolves, but the natural cave",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:8299c6b09dbd4c6aba6ba23c41125000",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 7231,
+        "end.ms": 224939,
+        "start.ms": 217708
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:8299c6b09dbd4c6aba6ba23c41125000_patch_0",
+      "parent_id": "text:8299c6b09dbd4c6aba6ba23c41125000",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5424,
+            "start.ms": 0,
+            "text": "required files and original video copies before making the ZIP. Gzip files"
+          }
+        ],
+        "content": "required files and original video copies before making the ZIP. Gzip files",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:82f3c03406114ac48ff5bd26f04159fb",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5424,
+        "end.ms": 545073,
+        "start.ms": 539649
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:82f3c03406114ac48ff5bd26f04159fb_patch_0",
+      "parent_id": "text:82f3c03406114ac48ff5bd26f04159fb",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4662,
+            "start.ms": 0,
+            "text": "of us repeatedly tested our changes, and friends and roommates helped identify"
+          }
+        ],
+        "content": "of us repeatedly tested our changes, and friends and roommates helped identify",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:839eea33fa0a4fc4826bfc0e79b81caa",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4662,
+        "end.ms": 595062,
+        "start.ms": 590400
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:839eea33fa0a4fc4826bfc0e79b81caa_patch_0",
+      "parent_id": "text:839eea33fa0a4fc4826bfc0e79b81caa",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4972,
+            "start.ms": 0,
+            "text": "answer combinations and all 256 final-activity pass or fail combinations. For"
+          }
+        ],
+        "content": "answer combinations and all 256 final-activity pass or fail combinations. For",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:86a9216cad744226a219671884031b9c",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4972,
+        "end.ms": 509815,
+        "start.ms": 504843
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:86a9216cad744226a219671884031b9c_patch_0",
+      "parent_id": "text:86a9216cad744226a219671884031b9c",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5504,
+            "start.ms": 0,
+            "text": "The final review uses four activity kinds: a single choice, multiple"
+          }
+        ],
+        "content": "The final review uses four activity kinds: a single choice, multiple",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:8962dab1b0df47e1959ae1562ef1fe66",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5504,
+        "end.ms": 305854,
+        "start.ms": 300350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 68,
+        "letter_start": 0
+      },
+      "id": "text:8962dab1b0df47e1959ae1562ef1fe66_patch_0",
+      "parent_id": "text:8962dab1b0df47e1959ae1562ef1fe66",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4503,
+            "start.ms": 0,
+            "text": "visible text. It submits those indices to FinalChallenge.TryEvaluate. Multiple"
+          }
+        ],
+        "content": "visible text. It submits those indices to FinalChallenge.TryEvaluate. Multiple",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:8b3fcfe5fc514ee1a2f7e45415a09f17",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4503,
+        "end.ms": 333374,
+        "start.ms": 328871
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:8b3fcfe5fc514ee1a2f7e45415a09f17_patch_0",
+      "parent_id": "text:8b3fcfe5fc514ee1a2f7e45415a09f17",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5808,
+            "start.ms": 0,
+            "text": "The educational content is authored data. A question stores its prompt, answer"
+          }
+        ],
+        "content": "The educational content is authored data. A question stores its prompt, answer",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:8b4447090d3f44aea078cd6ea3fc808e",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5808,
+        "end.ms": 246158,
+        "start.ms": 240350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:8b4447090d3f44aea078cd6ea3fc808e_patch_0",
+      "parent_id": "text:8b4447090d3f44aea078cd6ea3fc808e",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5050,
+            "start.ms": 0,
+            "text": "after the latest export. We have not tested with middle schoolers or measured"
+          }
+        ],
+        "content": "after the latest export. We have not tested with middle schoolers or measured",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:8c59083064c34187b6e5d2d74f1ac6c6",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5050,
+        "end.ms": 631191,
+        "start.ms": 626141
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:8c59083064c34187b6e5d2d74f1ac6c6_patch_0",
+      "parent_id": "text:8c59083064c34187b6e5d2d74f1ac6c6",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4972,
+            "start.ms": 0,
+            "text": "session-only policy and browser helpers. We also run connected Unity checks"
+          }
+        ],
+        "content": "session-only policy and browser helpers. We also run connected Unity checks",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:8dee4df017e4421d8fbe870bf4d122e3",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4972,
+        "end.ms": 525184,
+        "start.ms": 520212
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:8dee4df017e4421d8fbe870bf4d122e3_patch_0",
+      "parent_id": "text:8dee4df017e4421d8fbe870bf4d122e3",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6505,
+            "start.ms": 0,
+            "text": "category assigned to each row. The panel does not grade by reading the"
+          }
+        ],
+        "content": "category assigned to each row. The panel does not grade by reading the",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:8e73065ed9ea408a969b94ab43ee9642",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6505,
+        "end.ms": 328871,
+        "start.ms": 322366
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 70,
+        "letter_start": 0
+      },
+      "id": "text:8e73065ed9ea408a969b94ab43ee9642_patch_0",
+      "parent_id": "text:8e73065ed9ea408a969b94ab43ee9642",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6761,
+            "start.ms": 0,
+            "text": "This is one complete data path, using Summer's guardian. The player selects an"
+          }
+        ],
+        "content": "This is one complete data path, using Summer's guardian. The player selects an",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:9359ceafb4034803b4141c2977e66800",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6761,
+        "end.ms": 107111,
+        "start.ms": 100350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:9359ceafb4034803b4141c2977e66800_patch_0",
+      "parent_id": "text:9359ceafb4034803b4141c2977e66800",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6004,
+            "start.ms": 0,
+            "text": "changes which choice index is stored in each slot. Matching cycles the"
+          }
+        ],
+        "content": "changes which choice index is stored in each slot. Matching cycles the",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:96589a8ba68445e5974c69eb4b4df209",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6004,
+        "end.ms": 322366,
+        "start.ms": 316362
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 70,
+        "letter_start": 0
+      },
+      "id": "text:96589a8ba68445e5974c69eb4b4df209_patch_0",
+      "parent_id": "text:96589a8ba68445e5974c69eb4b4df209",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4662,
+            "start.ms": 0,
+            "text": "The uploaded browser build and Windows player still need their own checks"
+          }
+        ],
+        "content": "The uploaded browser build and Windows player still need their own checks",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:97f496b4c5d54048a27326ac10c26cf9",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4662,
+        "end.ms": 626141,
+        "start.ms": 621479
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 73,
+        "letter_start": 0
+      },
+      "id": "text:97f496b4c5d54048a27326ac10c26cf9_patch_0",
+      "parent_id": "text:97f496b4c5d54048a27326ac10c26cf9",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 3388,
+            "start.ms": 0,
+            "text": "the player could walk straight through obstacles."
+          }
+        ],
+        "content": "the player could walk straight through obstacles.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:99d016986d844da699736732caf2e209",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 3388,
+        "end.ms": 299400,
+        "start.ms": 296012
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 49,
+        "letter_start": 0
+      },
+      "id": "text:99d016986d844da699736732caf2e209_patch_0",
+      "parent_id": "text:99d016986d844da699736732caf2e209",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 7230,
+            "start.ms": 0,
+            "text": "remains instead of gaining a portal. The Little Mage's briefing must be"
+          }
+        ],
+        "content": "remains instead of gaining a portal. The Little Mage's briefing must be",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:9be675b5b2db4bd8b33716515db83a49",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 7230,
+        "end.ms": 232169,
+        "start.ms": 224939
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 71,
+        "letter_start": 0
+      },
+      "id": "text:9be675b5b2db4bd8b33716515db83a49_patch_0",
+      "parent_id": "text:9be675b5b2db4bd8b33716515db83a49",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5372,
+            "start.ms": 0,
+            "text": "hands those bytes to the browser for download. The desktop path writes a"
+          }
+        ],
+        "content": "hands those bytes to the browser for download. The desktop path writes a",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:9d19b6a75fd74a20995d8d9869fc13e2",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5372,
+        "end.ms": 454317,
+        "start.ms": 448945
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 72,
+        "letter_start": 0
+      },
+      "id": "text:9d19b6a75fd74a20995d8d9869fc13e2_patch_0",
+      "parent_id": "text:9d19b6a75fd74a20995d8d9869fc13e2",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6005,
+            "start.ms": 0,
+            "text": "WinterProgress then records a valid submission, increases the score when it is"
+          }
+        ],
+        "content": "WinterProgress then records a valid submission, increases the score when it is",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:a0cb039db4fe40b0a613f3a9ad87666e",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6005,
+        "end.ms": 353889,
+        "start.ms": 347884
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:a0cb039db4fe40b0a613f3a9ad87666e_patch_0",
+      "parent_id": "text:a0cb039db4fe40b0a613f3a9ad87666e",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5951,
+            "start.ms": 0,
+            "text": "strings stay in memory. They are not a database or files saved between"
+          }
+        ],
+        "content": "strings stay in memory. They are not a database or files saved between",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:a15e9480a21e4ec5a244f8d1108cb35f",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5951,
+        "end.ms": 400562,
+        "start.ms": 394611
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 70,
+        "letter_start": 0
+      },
+      "id": "text:a15e9480a21e4ec5a244f8d1108cb35f_patch_0",
+      "parent_id": "text:a15e9480a21e4ec5a244f8d1108cb35f",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5493,
+            "start.ms": 0,
+            "text": "CaptureChapter gets the current level's state; Restore sends that data back to"
+          }
+        ],
+        "content": "CaptureChapter gets the current level's state; Restore sends that data back to",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:a914c9ebc99947b386ffbb6dcaa7374b",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5493,
+        "end.ms": 389576,
+        "start.ms": 384083
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:a914c9ebc99947b386ffbb6dcaa7374b_patch_0",
+      "parent_id": "text:a914c9ebc99947b386ffbb6dcaa7374b",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4972,
+            "start.ms": 0,
+            "text": "Progress classes. Some older standalone scenes also differ from the runtime"
+          }
+        ],
+        "content": "Progress classes. Some older standalone scenes also differ from the runtime",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:aa7afa5c492d4df0a104f201fa02a754",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4972,
+        "end.ms": 576715,
+        "start.ms": 571743
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:aa7afa5c492d4df0a104f201fa02a754_patch_0",
+      "parent_id": "text:aa7afa5c492d4df0a104f201fa02a754",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4578,
+            "start.ms": 0,
+            "text": "JourneyData holds information shared across the run, including the explorer"
+          }
+        ],
+        "content": "JourneyData holds information shared across the run, including the explorer",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:ac4ee908f17a41428da4745db80b3bd6",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4578,
+        "end.ms": 374928,
+        "start.ms": 370350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:ac4ee908f17a41428da4745db80b3bd6_patch_0",
+      "parent_id": "text:ac4ee908f17a41428da4745db80b3bd6",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5755,
+            "start.ms": 0,
+            "text": "We're Kaley Carrubba, Kaylie Pasternak and Dylan Lasensky, and our project is"
+          }
+        ],
+        "content": "We're Kaley Carrubba, Kaylie Pasternak and Dylan Lasensky, and our project is",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:acdb7e8ef3184dcdac3b34b0928d0015",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5755,
+        "end.ms": 6105,
+        "start.ms": 350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:acdb7e8ef3184dcdac3b34b0928d0015_patch_0",
+      "parent_id": "text:acdb7e8ef3184dcdac3b34b0928d0015",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5425,
+            "start.ms": 0,
+            "text": "need the right hosting headers; opening index.html directly is not a valid"
+          }
+        ],
+        "content": "need the right hosting headers; opening index.html directly is not a valid",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:ad58d0593ae84b0293e8609e2a6f34d6",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5425,
+        "end.ms": 550498,
+        "start.ms": 545073
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:ad58d0593ae84b0293e8609e2a6f34d6_patch_0",
+      "parent_id": "text:ad58d0593ae84b0293e8609e2a6f34d6",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 3013,
+            "start.ms": 0,
+            "text": "Escape does not grant permission."
+          }
+        ],
+        "content": "Escape does not grant permission.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:ae0910f9fbdc436b8b85c0e3de9057f3",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 3013,
+        "end.ms": 239400,
+        "start.ms": 236387
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 33,
+        "letter_start": 0
+      },
+      "id": "text:ae0910f9fbdc436b8b85c0e3de9057f3_patch_0",
+      "parent_id": "text:ae0910f9fbdc436b8b85c0e3de9057f3",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 3719,
+            "start.ms": 0,
+            "text": "Settings. This session-wide preference affects music independently from sound"
+          }
+        ],
+        "content": "Settings. This session-wide preference affects music independently from sound",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:ae96d95b79f64297b3a349078787c597",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 3719,
+        "end.ms": 491507,
+        "start.ms": 487788
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:ae96d95b79f64297b3a349078787c597_patch_0",
+      "parent_id": "text:ae96d95b79f64297b3a349078787c597",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5035,
+            "start.ms": 0,
+            "text": "the appropriate controller when the player revisits a chapter. Those JSON"
+          }
+        ],
+        "content": "the appropriate controller when the player revisits a chapter. Those JSON",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:b3fba38eb17f471c8abb03a8adb42020",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5035,
+        "end.ms": 394611,
+        "start.ms": 389576
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 73,
+        "letter_start": 0
+      },
+      "id": "text:b3fba38eb17f471c8abb03a8adb42020_patch_0",
+      "parent_id": "text:b3fba38eb17f471c8abb03a8adb42020",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 2260,
+            "start.ms": 0,
+            "text": "make those structures more consistent."
+          }
+        ],
+        "content": "make those structures more consistent.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:b3fd2fdf36ed4fd0adbfc4ff3d4fad05",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 2260,
+        "end.ms": 584400,
+        "start.ms": 582140
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 38,
+        "letter_start": 0
+      },
+      "id": "text:b3fd2fdf36ed4fd0adbfc4ff3d4fad05_patch_0",
+      "parent_id": "text:b3fd2fdf36ed4fd0adbfc4ff3d4fad05",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6628,
+            "start.ms": 0,
+            "text": "completion state and waits until the result conversation closes. It then"
+          }
+        ],
+        "content": "completion state and waits until the result conversation closes. It then",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:b74c0b5675254f4babd21e53439ad089",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6628,
+        "end.ms": 193004,
+        "start.ms": 186376
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 72,
+        "letter_start": 0
+      },
+      "id": "text:b74c0b5675254f4babd21e53439ad089_patch_0",
+      "parent_id": "text:b74c0b5675254f4babd21e53439ad089",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6292,
+            "start.ms": 0,
+            "text": "dialogue and feedback across the game. NPC cards use names and disappear when"
+          }
+        ],
+        "content": "dialogue and feedback across the game. NPC cards use names and disappear when",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:b8d672cbd86a4a93ae7b295e256c9078",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6292,
+        "end.ms": 268907,
+        "start.ms": 262615
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:b8d672cbd86a4a93ae7b295e256c9078_patch_0",
+      "parent_id": "text:b8d672cbd86a4a93ae7b295e256c9078",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 2600,
+            "start.ms": 0,
+            "text": "behavior explicit in the code."
+          }
+        ],
+        "content": "behavior explicit in the code.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:b998acbf30bb408da021c38517c3c0ce",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 2600,
+        "end.ms": 179400,
+        "start.ms": 176800
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 30,
+        "letter_start": 0
+      },
+      "id": "text:b998acbf30bb408da021c38517c3c0ce_patch_0",
+      "parent_id": "text:b998acbf30bb408da021c38517c3c0ce",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5720,
+            "start.ms": 0,
+            "text": "action in SummerLevel. The action passes the selected answer index to"
+          }
+        ],
+        "content": "action in SummerLevel. The action passes the selected answer index to",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:ba60454125aa4fe8a051ad3b72000272",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5720,
+        "end.ms": 119592,
+        "start.ms": 113872
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 69,
+        "letter_start": 0
+      },
+      "id": "text:ba60454125aa4fe8a051ad3b72000272_patch_0",
+      "parent_id": "text:ba60454125aa4fe8a051ad3b72000272",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5372,
+            "start.ms": 0,
+            "text": "effects so they share the overall mute setting across scenes. The menu plays"
+          }
+        ],
+        "content": "effects so they share the overall mute setting across scenes. The menu plays",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:bb5d2938bacf40e1938cc2ed19885456",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5372,
+        "end.ms": 477045,
+        "start.ms": 471673
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:bb5d2938bacf40e1938cc2ed19885456_patch_0",
+      "parent_id": "text:bb5d2938bacf40e1938cc2ed19885456",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4521,
+            "start.ms": 0,
+            "text": "attempt retains those lessons. Other checks verify asset references, the"
+          }
+        ],
+        "content": "attempt retains those lessons. Other checks verify asset references, the",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:bbafaed2946d426faed91e90ae333bd0",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4521,
+        "end.ms": 520212,
+        "start.ms": 515691
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 72,
+        "letter_start": 0
+      },
+      "id": "text:bbafaed2946d426faed91e90ae333bd0_patch_0",
+      "parent_id": "text:bbafaed2946d426faed91e90ae333bd0",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5372,
+            "start.ms": 0,
+            "text": "Off is now inside the pause journal, with the same option in main-menu"
+          }
+        ],
+        "content": "Off is now inside the pause journal, with the same option in main-menu",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:bbcc3232fc9b4d6b908b3ba6f68ed3b5",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5372,
+        "end.ms": 487788,
+        "start.ms": 482416
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 70,
+        "letter_start": 0
+      },
+      "id": "text:bbcc3232fc9b4d6b908b3ba6f68ed3b5_patch_0",
+      "parent_id": "text:bbcc3232fc9b4d6b908b3ba6f68ed3b5",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4520,
+            "start.ms": 0,
+            "text": "exporter builds the intended scenes, checks Unity's BuildReport and verifies"
+          }
+        ],
+        "content": "exporter builds the intended scenes, checks Unity's BuildReport and verifies",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:bc25b10940314dff9ccb2b8985beea35",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4520,
+        "end.ms": 539649,
+        "start.ms": 535129
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:bc25b10940314dff9ccb2b8985beea35_patch_0",
+      "parent_id": "text:bc25b10940314dff9ccb2b8985beea35",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5372,
+            "start.ms": 0,
+            "text": "date onto an offscreen UI surface. A camera renders it to an image,"
+          }
+        ],
+        "content": "date onto an offscreen UI surface. A camera renders it to an image,",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:bce7ff39293f4f0ba44b728da883abe0",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5372,
+        "end.ms": 443573,
+        "start.ms": 438201
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 67,
+        "letter_start": 0
+      },
+      "id": "text:bce7ff39293f4f0ba44b728da883abe0_patch_0",
+      "parent_id": "text:bce7ff39293f4f0ba44b728da883abe0",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6241,
+            "start.ms": 0,
+            "text": "BossScore. A valid response also advances BossQuestion, even when it is wrong."
+          }
+        ],
+        "content": "BossScore. A valid response also advances BossQuestion, even when it is wrong.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:bd7352f769c742a5a73148dc98f47a90",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6241,
+        "end.ms": 137275,
+        "start.ms": 131034
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:bd7352f769c742a5a73148dc98f47a90_patch_0",
+      "parent_id": "text:bd7352f769c742a5a73148dc98f47a90",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 7230,
+            "start.ms": 0,
+            "text": "blocks gameplay input, dissolves the boss and assembles the exit portal. Entry"
+          }
+        ],
+        "content": "blocks gameplay input, dissolves the boss and assembles the exit portal. Entry",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:be98a27a726241d4885e7f6704a39d69",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 7230,
+        "end.ms": 200234,
+        "start.ms": 193004
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:be98a27a726241d4885e7f6704a39d69_patch_0",
+      "parent_id": "text:be98a27a726241d4885e7f6704a39d69",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5050,
+            "start.ms": 0,
+            "text": "Feedback changed how we integrated the game, not just how it looked. Each"
+          }
+        ],
+        "content": "Feedback changed how we integrated the game, not just how it looked. Each",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:c34cd464a5084bf6a90b83d87e9f7540",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5050,
+        "end.ms": 590400,
+        "start.ms": 585350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 73,
+        "letter_start": 0
+      },
+      "id": "text:c34cd464a5084bf6a90b83d87e9f7540_patch_0",
+      "parent_id": "text:c34cd464a5084bf6a90b83d87e9f7540",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4972,
+            "start.ms": 0,
+            "text": "and play the uploaded browser version, because source checks cannot prove"
+          }
+        ],
+        "content": "and play the uploaded browser version, because source checks cannot prove",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:d23e1472ecf64e5d8b8dd69ec7efaf8c",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4972,
+        "end.ms": 530156,
+        "start.ms": 525184
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 73,
+        "letter_start": 0
+      },
+      "id": "text:d23e1472ecf64e5d8b8dd69ec7efaf8c_patch_0",
+      "parent_id": "text:d23e1472ecf64e5d8b8dd69ec7efaf8c",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5201,
+            "start.ms": 0,
+            "text": "index with the authored correct answer. A correct response increases"
+          }
+        ],
+        "content": "index with the authored correct answer. A correct response increases",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:d6f9ad2bb3e7495f8443fcd6b3d63114",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5201,
+        "end.ms": 131034,
+        "start.ms": 125833
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 68,
+        "letter_start": 0
+      },
+      "id": "text:d6f9ad2bb3e7495f8443fcd6b3d63114_patch_0",
+      "parent_id": "text:d6f9ad2bb3e7495f8443fcd6b3d63114",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4973,
+            "start.ms": 0,
+            "text": "video playback, usable controls or a successful browser download. The release"
+          }
+        ],
+        "content": "video playback, usable controls or a successful browser download. The release",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:d968709f62334b73885762f77df924a4",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4973,
+        "end.ms": 535129,
+        "start.ms": 530156
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:d968709f62334b73885762f77df924a4_patch_0",
+      "parent_id": "text:d968709f62334b73885762f77df924a4",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6100,
+            "start.ms": 0,
+            "text": "scenes. Summer, Fall and Winter are loaded from Resources prefabs into scenes"
+          }
+        ],
+        "content": "scenes. Summer, Fall and Winter are loaded from Resources prefabs into scenes",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:da222a5ac41e49f8806b661a9f9ddeaf",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6100,
+        "end.ms": 70933,
+        "start.ms": 64833
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:da222a5ac41e49f8806b661a9f9ddeaf_patch_0",
+      "parent_id": "text:da222a5ac41e49f8806b661a9f9ddeaf",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6100,
+            "start.ms": 0,
+            "text": "and manages the menu, pause state, current-run data and ending. Each level"
+          }
+        ],
+        "content": "and manages the menu, pause state, current-run data and ending. Each level",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:e28471e82fa94162a05852a3237e9db2",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6100,
+        "end.ms": 47042,
+        "start.ms": 40942
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:e28471e82fa94162a05852a3237e9db2_patch_0",
+      "parent_id": "text:e28471e82fa94162a05852a3237e9db2",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5004,
+            "start.ms": 0,
+            "text": "scoring separate also gives us pieces we can test independently."
+          }
+        ],
+        "content": "scoring separate also gives us pieces we can test independently.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:e2bfdee58a4347f8ab289a2defd96df0",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5004,
+        "end.ms": 369400,
+        "start.ms": 364396
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 64,
+        "letter_start": 0
+      },
+      "id": "text:e2bfdee58a4347f8ab289a2defd96df0_patch_0",
+      "parent_id": "text:e2bfdee58a4347f8ab289a2defd96df0",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4796,
+            "start.ms": 0,
+            "text": "downloads. We'll use short game clips to show the results."
+          }
+        ],
+        "content": "downloads. We'll use short game clips to show the results.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:e2e8b522e93747e4954ee2c40bff49be",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4796,
+        "end.ms": 34400,
+        "start.ms": 29604
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 58,
+        "letter_start": 0
+      },
+      "id": "text:e2e8b522e93747e4954ee2c40bff49be_patch_0",
+      "parent_id": "text:e2e8b522e93747e4954ee2c40bff49be",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6241,
+            "start.ms": 0,
+            "text": "while keeping the three completed wards. This makes the prerequisite and retry"
+          }
+        ],
+        "content": "while keeping the three completed wards. This makes the prerequisite and retry",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:e48692b6b1c741708c5daf8df8ac68b6",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6241,
+        "end.ms": 176800,
+        "start.ms": 170559
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:e48692b6b1c741708c5daf8df8ac68b6_patch_0",
+      "parent_id": "text:e48692b6b1c741708c5daf8df8ac68b6",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4578,
+            "start.ms": 0,
+            "text": "chapter's position, region and a JSON representation of its progress."
+          }
+        ],
+        "content": "chapter's position, region and a JSON representation of its progress.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:e62b8d9676a14cdc9e51a874b4ceb178",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4578,
+        "end.ms": 384083,
+        "start.ms": 379505
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 69,
+        "letter_start": 0
+      },
+      "id": "text:e62b8d9676a14cdc9e51a874b4ceb178_patch_0",
+      "parent_id": "text:e62b8d9676a14cdc9e51a874b4ceb178",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5035,
+            "start.ms": 0,
+            "text": "sessions. Closing or refreshing starts a new journey, while revisiting an"
+          }
+        ],
+        "content": "sessions. Closing or refreshing starts a new journey, while revisiting an",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:e7a2597220934fbbabe24c99e96c84e1",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5035,
+        "end.ms": 405597,
+        "start.ms": 400562
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 73,
+        "letter_start": 0
+      },
+      "id": "text:e7a2597220934fbbabe24c99e96c84e1_patch_0",
+      "parent_id": "text:e7a2597220934fbbabe24c99e96c84e1",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6505,
+            "start.ms": 0,
+            "text": "or keyboard actions into a response array. For an arrangement, placing a card"
+          }
+        ],
+        "content": "or keyboard actions into a response array. For an arrangement, placing a card",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:e864e36657ed41ae86db507552fd1d9a",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6505,
+        "end.ms": 316362,
+        "start.ms": 309857
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 77,
+        "letter_start": 0
+      },
+      "id": "text:e864e36657ed41ae86db507552fd1d9a_patch_0",
+      "parent_id": "text:e864e36657ed41ae86db507552fd1d9a",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5493,
+            "start.ms": 0,
+            "text": "changes one flag, updates the count and captures the chapter. The collection"
+          }
+        ],
+        "content": "changes one flag, updates the count and captures the chapter. The collection",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:ea8b1138ce2d44fb9d43e81c18adcac1",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5493,
+        "end.ms": 416583,
+        "start.ms": 411090
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:ea8b1138ce2d44fb9d43e81c18adcac1_patch_0",
+      "parent_id": "text:ea8b1138ce2d44fb9d43e81c18adcac1",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6293,
+            "start.ms": 0,
+            "text": "replies or grading the player. This lets us review the material and adjust"
+          }
+        ],
+        "content": "replies or grading the player. This lets us review the material and adjust",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:ef33d99cceea4c1bbf37637e60d86f30",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6293,
+        "end.ms": 258259,
+        "start.ms": 251966
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:ef33d99cceea4c1bbf37637e60d86f30_patch_0",
+      "parent_id": "text:ef33d99cceea4c1bbf37637e60d86f30",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5051,
+            "start.ms": 0,
+            "text": "learning gains. That is our most important future step. The game and source"
+          }
+        ],
+        "content": "learning gains. That is our most important future step. The game and source",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:f0e46131ea574ab782d930c67d72a919",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5051,
+        "end.ms": 636242,
+        "start.ms": 631191
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 75,
+        "letter_start": 0
+      },
+      "id": "text:f0e46131ea574ab782d930c67d72a919_patch_0",
+      "parent_id": "text:f0e46131ea574ab782d930c67d72a919",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6761,
+            "start.ms": 0,
+            "text": "the result of the state change; it doesn't decide whether the player passed."
+          }
+        ],
+        "content": "the result of the state change; it doesn't decide whether the player passed.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:f2739a545d54487ea1392641a0e19e7f",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6761,
+        "end.ms": 157037,
+        "start.ms": 150276
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 76,
+        "letter_start": 0
+      },
+      "id": "text:f2739a545d54487ea1392641a0e19e7f_patch_0",
+      "parent_id": "text:f2739a545d54487ea1392641a0e19e7f",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5876,
+            "start.ms": 0,
+            "text": "example, a boss cannot begin before its lessons are complete, and a failed"
+          }
+        ],
+        "content": "example, a boss cannot begin before its lessons are complete, and a failed",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:f2f10b63739446d481ab91a63d191f8d",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5876,
+        "end.ms": 515691,
+        "start.ms": 509815
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:f2f10b63739446d481ab91a63d191f8d_patch_0",
+      "parent_id": "text:f2f10b63739446d481ab91a63d191f8d",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5275,
+            "start.ms": 0,
+            "text": "the world, and how the browser version handles videos and certificate"
+          }
+        ],
+        "content": "the world, and how the browser version handles videos and certificate",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:f3c264d2c5594a39ae70ff3fe4afd31d",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5275,
+        "end.ms": 29604,
+        "start.ms": 24329
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 69,
+        "letter_start": 0
+      },
+      "id": "text:f3c264d2c5594a39ae70ff3fe4afd31d_patch_0",
+      "parent_id": "text:f3c264d2c5594a39ae70ff3fe4afd31d",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5050,
+            "start.ms": 0,
+            "text": "the fixes, merged them through GitHub and played the connected game again. The"
+          }
+        ],
+        "content": "the fixes, merged them through GitHub and played the connected game again. The",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:f8cdab127a6c4b05a35b1b1c585e705a",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5050,
+        "end.ms": 603609,
+        "start.ms": 598559
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:f8cdab127a6c4b05a35b1b1c585e705a_patch_0",
+      "parent_id": "text:f8cdab127a6c4b05a35b1b1c585e705a",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6100,
+            "start.ms": 0,
+            "text": "created at runtime. Their World builders create the map and connect the"
+          }
+        ],
+        "content": "created at runtime. Their World builders create the map and connect the",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:f9e2b64b4ceb4fc89113ea8733987123",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6100,
+        "end.ms": 77033,
+        "start.ms": 70933
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 71,
+        "letter_start": 0
+      },
+      "id": "text:f9e2b64b4ceb4fc89113ea8733987123_patch_0",
+      "parent_id": "text:f9e2b64b4ceb4fc89113ea8733987123",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 2893,
+            "start.ms": 0,
+            "text": "effects, and new music sources inherit it."
+          }
+        ],
+        "content": "effects, and new music sources inherit it.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:fb3b0fff2cfb48b5b0872a617b5cca10",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 2893,
+        "end.ms": 494400,
+        "start.ms": 491507
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 42,
+        "letter_start": 0
+      },
+      "id": "text:fb3b0fff2cfb48b5b0872a617b5cca10_patch_0",
+      "parent_id": "text:fb3b0fff2cfb48b5b0872a617b5cca10",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 6608,
+            "start.ms": 0,
+            "text": "loading path, not just whichever standalone scene happens to be open in Unity."
+          }
+        ],
+        "content": "loading path, not just whichever standalone scene happens to be open in Unity.",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:fc3ea5d6f76a4e06a97465ca27497ec4",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 6608,
+        "end.ms": 89233,
+        "start.ms": 82625
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 78,
+        "letter_start": 0
+      },
+      "id": "text:fc3ea5d6f76a4e06a97465ca27497ec4_patch_0",
+      "parent_id": "text:fc3ea5d6f76a4e06a97465ca27497ec4",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 4133,
+            "start.ms": 0,
+            "text": "camera, which helps with fullscreen changes. GameAudio registers music and"
+          }
+        ],
+        "content": "camera, which helps with fullscreen changes. GameAudio registers music and",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:fd5415ca57514a6dae1e970c1bb0e58f",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 4133,
+        "end.ms": 471673,
+        "start.ms": 467540
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 74,
+        "letter_start": 0
+      },
+      "id": "text:fd5415ca57514a6dae1e970c1bb0e58f_patch_0",
+      "parent_id": "text:fd5415ca57514a6dae1e970c1bb0e58f",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "border_color": "#000000FF",
+        "border_width": 0.045,
+        "caption_timeline": [
+          {
+            "end.ms": 5050,
+            "start.ms": 0,
+            "text": "code are linked here, and together they show how the player experience is"
+          }
+        ],
+        "content": "code are linked here, and together they show how the player experience is",
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFFFF",
+        "font_size": 3.8,
+        "line_max_width": -1.0,
+        "text_color": "#FFFFFFFF"
+      },
+      "id": "text:fe5a548c3d6c4c3d967bd959dc94c814",
+      "layout": {
+        "layer": 4,
+        "position_y": -0.87
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 5050,
+        "end.ms": 641292,
+        "start.ms": 636242
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "font": "vimo://7314592494006571522",
+        "font_color": "#FFFFFF",
+        "font_size": 3.799999952316284,
+        "letter_end": 73,
+        "letter_start": 0
+      },
+      "id": "text:fe5a548c3d6c4c3d967bd959dc94c814_patch_0",
+      "parent_id": "text:fe5a548c3d6c4c3d967bd959dc94c814",
+      "type": "PATCH"
+    },
+    {
+      "attributes": {
+        "background.blur": 0.0,
+        "background.color": "",
+        "background.effect": "",
+        "background.image": "",
+        "crop": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "duration.ms": 20000,
+        "end.ms": 20000,
+        "file_path": "/f5a299716f163e9a082026c04d5d0648.png",
+        "height": 1080,
+        "meta_type": "photo",
+        "source": "tos://tos-useast5-i-ccaisearchimageusttp-tx/b3398fbe9def40f39888f3bd0467cdd2",
+        "start.ms": 0,
+        "width": 1920
+      },
+      "id": "video:96e6a8de1c8f4393a464355285989506",
+      "layout": {
+        "layer": 1
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 20000,
+        "end.ms": 120000,
+        "start.ms": 100000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "background.blur": 0.0,
+        "background.color": "",
+        "background.effect": "",
+        "background.image": "",
+        "crop": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "duration.ms": 645000,
+        "end.ms": 645000,
+        "file_path": "/c749a7e78412f63c0e4216de7f222e3d.mp4",
+        "height": 1080,
+        "meta_type": "video",
+        "source": "vid://v12c36gd000cdc5hilfog65t81oqfksg",
+        "start.ms": 0,
+        "width": 1920
+      },
+      "id": "video:f30427562a4c46e3be399189660930ed",
+      "layout": {
+        "layer": 0
+      },
+      "parent_id": "N01L1UHX-OCEV-P1JF-W6OJ-T1RNVC3IAQIO",
+      "timeline": {
+        "duration.ms": 645000,
+        "end.ms": 645000,
+        "start.ms": 0
+      },
+      "type": "VIDEO"
+    }
+  ],
+  "version": "0.1.0"
+}

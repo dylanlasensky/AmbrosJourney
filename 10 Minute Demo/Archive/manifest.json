@@ -1,0 +1,71 @@
+{
+  "archive_bytes": 313034851,
+  "archive_sha256": "650cc0efba496aba52691158c5ac39f63f5d98cbeabd1a8cecc138809060fe5a",
+  "parts": [
+    {
+      "file": "Complete_Demo.zip.part01",
+      "bytes": 25165824,
+      "sha256": "7e5fd9e549a1a501044aeeea8545885d8a297210ad0748657b3cd6d68fde8209"
+    },
+    {
+      "file": "Complete_Demo.zip.part02",
+      "bytes": 25165824,
+      "sha256": "8a860ffca728b037f9d87f23b0868d074b5509ba8f5bcf67757196c7a4f66712"
+    },
+    {
+      "file": "Complete_Demo.zip.part03",
+      "bytes": 25165824,
+      "sha256": "38e4c56a4e24948f275f2a6fc8646b46483b81406e05bab58dad28dc7cfdce54"
+    },
+    {
+      "file": "Complete_Demo.zip.part04",
+      "bytes": 25165824,
+      "sha256": "bd40681033b0f704dc890c024e36be12d9a7ff0227b8394249bfd0d1cd887126"
+    },
+    {
+      "file": "Complete_Demo.zip.part05",
+      "bytes": 25165824,
+      "sha256": "90f979c4b985f42a7a1e2944bc1607d6b7ad6f251a9bb3d82e0c41e472b6211f"
+    },
+    {
+      "file": "Complete_Demo.zip.part06",
+      "bytes": 25165824,
+      "sha256": "c1ab97093e03aec774e83305fb5519916024c53a7dc790d2f6d1c2f15a77a963"
+    },
+    {
+      "file": "Complete_Demo.zip.part07",
+      "bytes": 25165824,
+      "sha256": "19d1925082728ee20714c16526959af943e230b58e259b85467c08a052434fda"
+    },
+    {
+      "file": "Complete_Demo.zip.part08",
+      "bytes": 25165824,
+      "sha256": "154900add25fb93f50a7bcfdf2e9bdcbdf59bcf8c8ad866a7757ea6e929c267b"
+    },
+    {
+      "file": "Complete_Demo.zip.part09",
+      "bytes": 25165824,
+      "sha256": "b8481429d5cdc1215badcc5b8fae95d469ef950c7edb57468bbb378a03e6cbf6"
+    },
+    {
+      "file": "Complete_Demo.zip.part10",
+      "bytes": 25165824,
+      "sha256": "336bd36759beb328c5f98965755aa6b5273caee9ed870f2c0df503bcd9743aee"
+    },
+    {
+      "file": "Complete_Demo.zip.part11",
+      "bytes": 25165824,
+      "sha256": "8b55ab1fffcc7953801c37700dd12bf6d568574a1be6abe528b8393e9e4efb82"
+    },
+    {
+      "file": "Complete_Demo.zip.part12",
+      "bytes": 25165824,
+      "sha256": "5399f025ff0cfa98778eef25552d409ca5b33862f124cfadafc12c109ce9463e"
+    },
+    {
+      "file": "Complete_Demo.zip.part13",
+      "bytes": 11044963,
+      "sha256": "2f54e096a7b549a315faaf16554053babeefa548ccde796e424a1d112fe50291"
+    }
+  ]
+}

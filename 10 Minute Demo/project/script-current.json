@@ -1,0 +1,150 @@
+{
+  "segments": [
+    {
+      "title": "Project purpose and demo roadmap",
+      "time": "00:00 to 00:35",
+      "seconds": 35,
+      "speaker": "Kaley",
+      "show": "Show the itch.io page and main menu for about 8 seconds, followed by a brief montage of the four seasons. Finish on the repository root and README. Overlay the team names and both deliverable URLs. Use only a few seconds of gameplay here.",
+      "code": "Repository root README.md; capstone/Assets/Opening/Intro.unity.",
+      "say": [
+        "We're Kaley Carrubba, Kaylie Pasternak and Dylan Lasensky, and our project is Ambros' Journey. It's a Unity game that teaches middle school students how to use AI responsibly through four seasonal levels. This demo focuses on how the code works: how player input becomes a checked answer, how progress controls the world, and how the browser version handles videos and certificate downloads. We'll use short game clips to show the results."
+      ],
+      "edit": "Keep the montage short. The remainder should mainly show readable code, diagrams and the exact screen behavior being explained."
+    },
+    {
+      "title": "Architecture and chapter loading",
+      "time": "00:35 to 01:40",
+      "seconds": 65,
+      "speaker": "Dylan",
+      "show": "Use the component architecture diagram from the final report for 15 seconds. Highlight JourneySession, the season controllers and the shared presentation layer in sequence. Cut to the Unity project folders, then JourneySession.Load and the two-scene list in JourneyWebBuild. End with a short Summer arrival clip.",
+      "code": "capstone/Assets/Journey/JourneySession.cs: LoadChapter, Load, WorldReady. capstone/Assets/Journey/Editor/JourneyWebBuild.cs: BuildPlayerOptions.scenes.",
+      "say": [
+        "The main coordinator is JourneySession. It stays alive across chapter changes and manages the menu, pause state, current-run data and ending. Each level then handles its own learning interactions. Shared components provide things like dialogue, audio and boss effects, so we don't have to implement those separately for every season.",
+        "Our build contains Intro and Spring as build scenes. Summer, Fall and Winter are loaded from Resources prefabs into scenes created at runtime. Their World builders create the map and connect the level's objects. That distinction matters: the gameplay we ship uses this loading path, not just whichever standalone scene happens to be open in Unity. Echo Cavern is another region within Winter, rather than a fifth seasonal chapter. The diagram shows how those pieces connect."
+      ],
+      "edit": "Zoom to one method at a time. Label the screenshot of the later-season prefab as Runtime Resources prefab. Keep about 5 seconds for highlighting and the arrival cut."
+    },
+    {
+      "title": "Trace one answer from input to state",
+      "time": "01:40 to 03:00",
+      "seconds": 80,
+      "speaker": "Dylan",
+      "show": "Introduce Dylan's user-flow diagram for the Summer boss. Show a prepared attempt after all three wards are complete. Record one wrong answer and one correct answer with the feedback visible. Alternate those clips with SummerLevel.BossQuestion and SummerProgress.AnswerBoss. Highlight the chosen index, expected answer, score and question counter. End on the retry branch of the diagram.",
+      "code": "capstone/Assets/SummerLevel/Scripts/SummerLevel.cs: Ask, BossQuestion. capstone/Assets/SummerLevel/Scripts/SummerProgress.cs: CanFight, BeginBoss, AnswerBoss.",
+      "say": [
+        "This is one complete data path, using Summer's guardian. The player selects an answer with a button or number key. Both routes call the same answer action in SummerLevel. The action passes the selected answer index to SummerProgress, which checks that the boss attempt is active and compares the index with the authored correct answer.",
+        "A correct response increases BossScore. A valid response also advances BossQuestion, even when it is wrong. The controller then uses that result to display the explanation, update the fixed score out of five and trigger the appropriate feedback. The UI shows the result of the state change; it doesn't decide whether the player passed.",
+        "After all five answers, the Progress object sets Complete only if the score is at least four. A failed attempt restarts the boss questions and score, while keeping the three completed wards. This makes the prerequisite and retry behavior explicit in the code."
+      ],
+      "edit": "Label the clips Recorded during prepared playtest. Do not imply all five questions happen in the time shown. The field named orc is a retained legacy reference to the displayed Suncrest Guardian."
+    },
+    {
+      "title": "From completion state to world transition",
+      "time": "03:00 to 04:00",
+      "seconds": 60,
+      "speaker": "Kaley",
+      "show": "Continue the same Summer example. Show the final answer feedback, result message and its close action, then the boss dissolve, portal assembly and walk-through. Beside the clip, show BossPortalSequence.Update and Win. Briefly show Winter's natural cave and the Little Mage briefing as the deliberate exception.",
+      "code": "capstone/Assets/Journey/BossPortalSequence.cs: Complete, Dialogue, Update, Victory. capstone/Assets/FallLevel/Scripts/FallPortalBridge.cs: GateAllowsEntry, EnterFall. capstone/Assets/WinterLevel/Scripts/WinterProgress.cs: CanEnterCave, ReadCaveGuide.",
+      "say": [
+        "Completing the quiz changes the world. BossPortalSequence observes the level's completion state and waits until the result conversation closes. It then blocks gameplay input, dissolves the boss and assembles the exit portal. Entry stays blocked until the sequence is ready.",
+        "FallPortalBridge captures the outgoing chapter through JourneySession, retires Summer and instantiates Fall's prefab. The session updates its chapter information after the scene changes. Winter has an exception: its boss dissolves, but the natural cave remains instead of gaining a portal. The Little Mage's briefing must be completed before entry. Closing that briefing with Escape does not grant permission."
+      ],
+      "edit": "Let the effect play uninterrupted for a few seconds. On the flow diagram, portal readiness must follow both the result close and the completed animation, not just the fourth correct answer."
+    },
+    {
+      "title": "Authored content shared UI and navigation",
+      "time": "04:00 to 05:00",
+      "seconds": 60,
+      "speaker": "Kaley",
+      "show": "Show one short question definition with prompt, choices, correct index and explanation. Cut to its in-game feedback, the field journal and an NPC label disappearing after dialogue. Use a 5-second movement clip with the arrow and followers. Show SeasonOverlay.SetCompass and a small part of SeasonTrail.Formation, rather than a whole file.",
+      "code": "capstone/Assets/FallLevel/Scripts/FallProgress.cs: FallQuestion and FallContent. capstone/Assets/SeasonPresentation/SeasonOverlay.cs: AnswerFeedback, SetCompass. capstone/Assets/SeasonPresentation/SeasonTrail.cs: Formation.",
+      "say": [
+        "The educational content is authored data. A question stores its prompt, answer choices, correct index and explanation. There is no live AI model generating replies or grading the player. This lets us review the material and adjust wording without changing the scoring rules.",
+        "SeasonOverlay renders consistent dialogue and feedback across the game. NPC cards use names and disappear when there is no unread conversation. Our navigation systems have different jobs: the player's arrow points directly toward the current objective, while companions follow recorded player positions and check clear movement segments. Walking guides also use route planning and wait for the player. Separating those jobs helped us improve guidance without making the arrow a promise that the player could walk straight through obstacles."
+      ],
+      "edit": "Do not describe the arrow as A-star pathfinding. That would confuse destination guidance with the route planning used by walking guides."
+    },
+    {
+      "title": "Interactive final quiz and response validation",
+      "time": "05:00 to 06:10",
+      "seconds": 70,
+      "speaker": "Kaylie",
+      "show": "Show about 15 seconds of two final activities: one card arrangement and one multiple-selection or matching activity. Show FinalActivityPanel.Select, Place and Submit, then FinalChallenge.TryEvaluate and WinterProgress.AnswerFinal. Highlight response arrays and the different grading branches. Keep the same activity on screen as its grading code.",
+      "code": "capstone/Assets/SeasonPresentation/FinalActivityPanel.cs: Present, Select, Place, Submit. capstone/Assets/WinterLevel/Scripts/FinalChallenges.cs: FinalActivityKind, TryEvaluate. capstone/Assets/WinterLevel/Scripts/WinterProgress.cs: AnswerFinal.",
+      "say": [
+        "The final review uses four activity kinds: a single choice, multiple selection, arrangement and matching. FinalActivityPanel turns clicks, dragging or keyboard actions into a response array. For an arrangement, placing a card changes which choice index is stored in each slot. Matching cycles the category assigned to each row.",
+        "The panel does not grade by reading the visible text. It submits those indices to FinalChallenge.TryEvaluate. Multiple selection compares sets, so selection order doesn't matter. Arrangement and matching compare the expected positions. The validator also rejects invalid responses, such as missing arrangement slots or out-of-range indices.",
+        "WinterProgress then records a valid submission, increases the score when it is correct and advances the activity counter. Passing requires seven correct activities out of eight. Keeping the authored data, response collection and scoring separate also gives us pieces we can test independently."
+      ],
+      "edit": "Show click-to-place or keyboard input as well as a drag. Do not say the activity uses natural-language understanding or a live AI evaluator."
+    },
+    {
+      "title": "Current run state and optional artifacts",
+      "time": "06:10 to 07:10",
+      "seconds": 60,
+      "speaker": "Dylan",
+      "show": "Show JourneyData and ChapterState, then CaptureChapter and the matching Restore branch. Cut to collecting an artifact, the counter changing and a Pause-menu revisit to an already unlocked season. Use a small overlay: Level Progress -> JSON string in ChapterState -> restored level state. Do not refresh the browser during a long recording unless a reset is the intended clip.",
+      "code": "capstone/Assets/Journey/JourneyData.cs: JourneyData, ChapterState. capstone/Assets/Journey/JourneySession.cs: CaptureChapter, Restore, Collect, ShowPause.",
+      "say": [
+        "JourneyData holds information shared across the run, including the explorer name, unlocked chapter and twelve artifact flags. ChapterState holds a chapter's position, region and a JSON representation of its progress. CaptureChapter gets the current level's state; Restore sends that data back to the appropriate controller when the player revisits a chapter.",
+        "Those JSON strings stay in memory. They are not a database or files saved between sessions. Closing or refreshing starts a new journey, while revisiting an unlocked season during the same run keeps its progress.",
+        "Collecting an artifact changes one flag, updates the count and captures the chapter. The collection is optional, so it rewards exploration without blocking the final learning challenge. This is another example of the UI reflecting shared state rather than maintaining a separate counter."
+      ],
+      "edit": "Call this current-run state, not autosave, persistent checkpoints or a Continue system. Show only a season already unlocked in the recorded run."
+    },
+    {
+      "title": "Certificate audio and browser integration",
+      "time": "07:10 to 08:15",
+      "seconds": 65,
+      "speaker": "Kaylie",
+      "show": "Show the certificate pickup and a short successful PDF download, then the PDF with a demonstration name. In code, show JourneyCertificate.Render and its UNITY_WEBGL branch, plus the AmbrosDownloadPdf bridge. Cut to JourneyWebVideoBuild copying Intro.mp4 and Outro.mp4 into StreamingAssets, then a brief video/fullscreen clip. Show GameAudio.Register and SetMuted for the shared audio connection.",
+      "code": "capstone/Assets/Journey/JourneyCertificate.cs: Export, Render. capstone/Assets/Journey/Plugins/WebGL/JourneyDownload.jslib: AmbrosDownloadPdf. capstone/Assets/Journey/Editor/JourneyWebVideoBuild.cs. capstone/Assets/Journey/GameAudio.cs.",
+      "say": [
+        "The certificate connects game state to a downloadable document. JourneyCertificate draws the certificate with the player's name and completion date onto an offscreen UI surface. A camera renders it to an image, which is packaged into PDF bytes. In the Web build, a JavaScript bridge hands those bytes to the browser for download. The desktop path writes a PDF file instead.",
+        "Video needs a different integration. The build copies the MP4s into StreamingAssets, and the browser player loads them by URL. JourneyVideoScreen presents the decoder's texture independently of the world camera, which helps with fullscreen changes.",
+        "GameAudio registers music and effects so they share the overall mute setting across scenes. The menu plays Spring's track and stops it when a valid journey starts. Music On or Off is now inside the pause journal, with the same option in main-menu Settings. This session-wide preference affects music independently from sound effects, and new music sources inherit it."
+      ],
+      "edit": "Use the actual downloaded PDF. Keep the last sentence aligned with the recorded version; if the new switch is implemented, replace it with a demonstration of its verified behavior."
+    },
+    {
+      "title": "Testing release packaging and technical debt",
+      "time": "08:15 to 09:45",
+      "seconds": 90,
+      "speaker": "Dylan",
+      "show": "Show tests/Progression/Program.cs and one prerequisite or retry assertion, then an actual recent test result or GitHub Actions check. Show the asset and session-policy check filenames. Cut to JourneyWebBuild's scene list, BuildReport check, gzip setting and ZIP validation. Show the exported folder with index.html at its root, then the game in an itch.io iframe. End with a side-by-side view of SpringGuide and a later Progress class.",
+      "code": "tests/Progression/Program.cs; tests/check_assets.py; tests/check_session_only.py; tests/check_web_template.cjs; .github/workflows/game-checks.yml; capstone/Assets/Journey/Editor/JourneyWebBuild.cs.",
+      "say": [
+        "We test the progression rules separately from the visuals. The latest suite passed 22,959 assertions, including prerequisites, scoring, all seasonal boss answer combinations and all 256 final-activity pass or fail combinations. For example, a boss cannot begin before its lessons are complete, and a failed attempt retains those lessons. Other checks verify asset references, the session-only policy and browser helpers. We also run connected Unity checks and play the uploaded browser version, because source checks cannot prove video playback, usable controls or a successful browser download.",
+        "The release exporter builds the intended scenes, checks Unity's BuildReport and verifies required files and original video copies before making the ZIP. Gzip files need the right hosting headers; opening index.html directly is not a valid test. The current Web export built with zero errors and six nonfatal warnings. Mac and Windows exports also succeeded. Those build results are separate from a fresh hosted itch playthrough.",
+        "There is still technical debt. Spring keeps more state and content inside SpringGuide, while later seasons separate Progress classes. Some older standalone scenes also differ from the runtime prefabs. We document the correct startup path, but a future cleanup should make those structures more consistent."
+      ],
+      "edit": "Record real results and identify their date or commit. Do not claim a fresh full browser regression run from a historical report. Mention the six nonfatal build warnings if the recorded BuildReport shows them."
+    },
+    {
+      "title": "Feedback current status and closing",
+      "time": "09:45 to 10:45",
+      "seconds": 60,
+      "speaker": "Kaley",
+      "show": "Use two or three brief before/after pairs: duplicate interaction prompt versus one named card, old HUD placement versus the new placement, and a question wording revision. Finish on a simple Works now / Remaining work / Future work slide with the itch.io and GitHub URLs. Keep the current-status list accurate to the build being shown.",
+      "code": "docs/CompanionGuidance.md; docs/GameDesign.md; recent feedback commits and pull requests.",
+      "say": [
+        "Feedback changed how we integrated the game, not just how it looked. Each of us repeatedly tested our changes, and friends and roommates helped identify confusing instructions, repetitive prompts and unclear questions. We divided the fixes, merged them through GitHub and played the connected game again.",
+        "The connected seasons, scoring, shared UI, final activities and certificate flow work in our tested version. The cursor fix, Pause-menu music switch and supplied intro and outro are now integrated. Our latest progression and connected Unity checks passed, and we built the Web, Mac and Windows versions. The uploaded browser build and Windows player still need their own checks after the latest export.",
+        "We have not tested with middle schoolers or measured learning gains. That is our most important future step. The game and source code are linked here, and together they show how the player experience is driven by the underlying state and event flow."
+      ],
+      "edit": "If the three tweaks are complete, replace the status paragraph with: The cursor fix, Pause-menu music switch and new videos are now integrated. We tested [name only the checks actually completed] on this recorded build. Keep any remaining browser, device or audience-testing limitations explicit. Do not read the bracketed instruction aloud."
+    }
+  ],
+  "metadata": {
+    "duration_seconds": 645,
+    "source_commit": "a82cdc24b69c2074bd92fc3b02aac5ab45bf0858",
+    "gameplay_recording": "Reused existing November 26 captures; no new gameplay recorded",
+    "dylan_spacer": {
+      "start": 100,
+      "end": 120
+    },
+    "caption_style": "Small bold white, dark outline, wide bottom centered; same two-minute-demo style",
+    "voiceover": "Not recorded or generated; captions are timed script guidance"
+  }
+}

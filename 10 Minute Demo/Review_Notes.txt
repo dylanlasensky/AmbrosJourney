@@ -1,0 +1,12 @@
+10 MINUTE DEMO — REVIEW NOTES
+
+• 10:45, 1920×1080, 16:9, 30 fps. Original game sound is retained quietly in reused gameplay clips. There is no recorded or generated narration.
+• Replace the isolated 01:40–02:00 black diagram spacer with Dylan’s user-flow diagram. Preserve that duration or retime subsequent captions.
+• White bottom captions are a timed narration guide, not an automatically recognized transcript. Your team can edit them after recording voices.
+• Gameplay comes only from the existing 2 Minute Demo recordings. It predates the latest pause-only music change. Current code views show the implemented change. Do not call the reused footage a new complete playthrough.
+• The existing Summer footage shows correct answers. The wrong-answer/retry branch is demonstrated in the real code rather than a fabricated wrong-answer video.
+• The certificate PDF image is an actual game-generated local test export. It is not a recording of a fresh browser download.
+• Original browser captures are in raw/captures. Readable code panels reproduce selected committed source lines, with omissions labeled. Editable diagrams are supplied as SVG/PDF as well as PNG.
+• Source and testing evidence are tied to a82cdc2. No middle-school testing, measured learning gains, Windows execution or fresh hosted playthrough is claimed.
+• The itch page description still mentions retired guidance modes; this video does not claim those are current features. Review that description separately before submission.
+• Base footage has baked cross-dissolves and zooms. CapCut captions remain editable, and the diagram spacer has a separate editable image overlay at 01:40–02:00. The base video also contains that black spacer.
