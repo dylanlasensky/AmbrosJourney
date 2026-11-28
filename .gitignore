@@ -26,9 +26,6 @@
 /Builds/**/*.zip
 /Builds/**/Player/
 
-# Full demo media is preserved in checked multipart archives.
-/10 Minute Demo/cleaned_clip.mp4
-/10 Minute Demo/10 Minute Demo Preview.mp4
-/10 Minute Demo/raw/
-/10 Minute Demo/edited/
-/10 Minute Demo/qa/
+# Raw demo recordings and editing drafts stay local; finished videos go in Demos.
+/10 Minute Demo/
+/2 Minute Demo/
