@@ -1,6 +1,6 @@
 # Playable build packages
 
-The top-level Builds folder holds the local release exports. Source code remains in the inner capstone project. The Web archive exceeds GitHub's ordinary 100 MB file limit; generated ZIPs and unpacked players are excluded from ordinary Git history. Package identities and sizes are recorded in [manifest.json](manifest.json). Build upload status and verification are recorded in docs/CurrentValidation.md.
+The top-level Builds folder holds the local release exports, refreshed on 29 November 2026 from source 35d5682 with the revised intro/outro and name-entry fix. Source code remains in the inner capstone project. The Web archive exceeds GitHub's ordinary 100 MB file limit; generated ZIPs and unpacked players are excluded from ordinary Git history. Package identities and sizes are recorded in [manifest.json](manifest.json). Build upload status and verification are recorded in docs/CurrentValidation.md.
 
 | Platform | Local file relative to repository root | How to use |
 | --- | --- | --- |

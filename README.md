@@ -61,3 +61,7 @@ Spring targets about five minutes and the complete journey roughly thirty minute
 The team tested individually and with friends/roommates. Middle-school audience testing, measured learning outcomes, low-end hardware profiling and accessibility improvements remain future work. The current itch upload must be replaced with the new Web ZIP and tested on the host; a successful build does not establish that upload's behavior.
 
 Primary deliverables: [Play on itch.io](https://kcarrubba.itch.io/ambros-journey) and [GitHub source](https://github.com/dylanlasensky/AmbrosJourney). Team: Kaley Carrubba, Kaylie Pasternak and Dylan Lasensky, Two Kaylies and a Dylan.
+
+## Presentation demo
+
+Watch the [two-minute gameplay demo on YouTube](https://youtu.be/bs79Hcraoh4), or [download the finished video](Demos/2%20Minute%20Demo.mp4). The finished demos are collected in [Demos](Demos/README.md); raw clips and editing drafts remain local.

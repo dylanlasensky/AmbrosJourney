@@ -51,11 +51,11 @@ for name in ("SummerLevel", "FallLevel", "WinterLevel"):
 for path in re.findall(r"^\s+path: (.+)$", (root / "capstone/ProjectSettings/EditorBuildSettings.asset").read_text(), re.M):
     if "capstone/" + path not in tracked:
         errors.append(f"Missing build scene: {path}")
-# These are the supplied PR18 movies, not merely whichever MP4 currently occupies
+# These are the approved November 29 replacements, not whichever MP4 occupies
 # the Resources path. Update the recorded provenance deliberately for future clips.
 video_sources = {
-    "Intro.mp4": "de4dba62d3607650b8157d0d7f29b027ac2574717bd896d6cd14f691ef4e14cf",
-    "Outro.mp4": "e2a89f9ea854fc0293d8acc25e4b9a8961dcf5271c38d386410bd436c7494a4f",
+    "Intro.mp4": "5802ac701352ce37d2ff53ab367eb9f04db7524ed53727382cb3c5e4acc3503f",
+    "Outro.mp4": "94d1e73dd4db0325416dce84d6f14c6475d6834e1595cb171dcc73308d32bf37",
 }
 for name, expected in video_sources.items():
     path = root / "capstone/Assets/Journey/Resources/Journey" / name

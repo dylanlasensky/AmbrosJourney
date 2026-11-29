@@ -1,3 +1,18 @@
+# Release refresh: 29 November 2026
+
+Source: `35d56826ae940509bd0ffe0e59cfb3cce255a688`. No runtime game code was changed for this export. The selected cinematic files were verified against the teammate commits recorded in [video provenance](IntroVideoSource.md).
+
+- Web, macOS and Windows release builds succeeded with zero errors; Unity reported 7, 2 and 1 warnings respectively.
+- Web ZIP integrity, root index.html, compressed build files, itch packaging limits, and exact intro/outro hashes passed.
+- Windows packaging includes the executable, Data folder, UnityPlayer.dll and MonoBleedingEdge, excluding Unity's do-not-ship backup folder.
+- macOS bundle received a local ad-hoc signature after moving the CLI provenance report outside the app bundle; strict deep signature verification passed. This is not notarization.
+- Progression checks passed 22,959 assertions. Session-policy, Web-template and cinematic-focus checks passed. The cinematic identity check was refreshed to the approved new movies.
+- ZIPs and the unpacked Windows player replace the previous local exports under Builds. Extract the Mac ZIP outside iCloud; the unpacked iCloud copy acquires Finder metadata that prevents signature verification. Hashes and sizes are recorded in [the manifest](../Builds/manifest.json).
+
+A fresh hosted itch playthrough and execution of these new desktop exports remain separate checks. The earlier connected Unity results below refer to their recorded earlier version and were not rerun for this packaging-only refresh.
+
+---
+
 # Current validation: 27 November 2026
 
 Validated on macOS with Unity **6000.6.2f1**, against main **97c7cbb** plus the pause-music, comments and documentation update described in this commit. The isolated build copy used the current repository inputs; source projects and unrelated local generated files were not reset.
