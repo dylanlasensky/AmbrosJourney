@@ -62,6 +62,11 @@ The team tested individually and with friends/roommates. Middle-school audience 
 
 Primary deliverables: [Play on itch.io](https://kcarrubba.itch.io/ambros-journey) and [GitHub source](https://github.com/dylanlasensky/AmbrosJourney). Team: Kaley Carrubba, Kaylie Pasternak and Dylan Lasensky, Two Kaylies and a Dylan.
 
-## Presentation demo
+## Demos and presentation
 
-Watch the [two-minute gameplay demo on YouTube](https://youtu.be/bs79Hcraoh4), or [download the finished video](Demos/2%20Minute%20Demo.mp4). The finished demos are collected in [Demos](Demos/README.md); raw clips and editing drafts remain local.
+- **Gameplay overview:** [Watch the two-minute demo on YouTube](https://youtu.be/bs79Hcraoh4) or [download the finished video](Demos/2%20Minute%20Demo.mp4).
+- **Technical walkthrough (11:02):** [Watch on YouTube](https://youtu.be/jVy0AQ8wXs8) or [download the finished video](Demos/10%20Minute%20Demo.mp4). Covers the codebase, data flow, progression, quiz validation, browser integration and testing.
+- **Practice presentation:** [View the slide deck](Presentations/Ambros-Journey-Practice-Presentation.pdf).
+- **Sprint 4:** [Final report](Reports/Sprint-04/Sprint-04-Final-Report.pdf) and [AI reflection](Reports/Sprint-04/Sprint-04-AI-Reflection.pdf).
+
+The finished demos are collected in [Demos](Demos/README.md); raw clips and editing drafts remain local.
