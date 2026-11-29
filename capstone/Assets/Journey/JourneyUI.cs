@@ -80,12 +80,21 @@ namespace AmbrosJourney.Journey
             // TMP builds its caret on enable, after its text component is assigned.
             r.gameObject.SetActive(false);
             var field=r.gameObject.AddComponent<TMP_InputField>();
-            var t=Text(r,"Name",initial,new Rect(-b.width/2+15,-b.height/2+9,b.width-30,b.height-18),24);t.raycastTarget=true;
-            var placeholder=Text(r,"Placeholder","Your explorer name",new Rect(-b.width/2+15,-b.height/2+9,b.width-30,b.height-18),24,new Color(.4f,.47f,.45f));
+            // A separate viewport keeps TMP's scrolling math in the text area's coordinates.
+            var viewport=new GameObject("Name viewport",typeof(RectTransform)).GetComponent<RectTransform>();viewport.SetParent(r,false);
+            viewport.anchorMin=Vector2.zero;viewport.anchorMax=Vector2.one;viewport.pivot=new Vector2(.5f,.5f);
+            viewport.offsetMin=new Vector2(15,1);viewport.offsetMax=new Vector2(-15,-1);
+            var t=Text(viewport,"Name",initial,new Rect(0,0,b.width-30,b.height-2),24);t.raycastTarget=true;
+            var placeholder=Text(viewport,"Placeholder","Your explorer name",new Rect(0,0,b.width-30,b.height-2),24,new Color(.4f,.47f,.45f));
+            foreach(var text in new[]{t,placeholder})
+            {
+                var rect=text.rectTransform;rect.anchorMin=Vector2.zero;rect.anchorMax=Vector2.one;rect.pivot=new Vector2(.5f,.5f);rect.offsetMin=rect.offsetMax=Vector2.zero;
+                text.alignment=TextAlignmentOptions.MidlineLeft;
+            }
             nameHint=field;
             nameHalo=r.gameObject.AddComponent<UnityEngine.UI.Outline>();nameHalo.effectDistance=new Vector2(6,6);nameHalo.useGraphicAlpha=false;
             nameGlow=r.gameObject.AddComponent<UnityEngine.UI.Outline>();nameGlow.effectDistance=new Vector2(3,3);nameGlow.useGraphicAlpha=false;
-            field.textViewport=r;field.textComponent=t;field.placeholder=placeholder;field.characterLimit=32;field.lineType=TMP_InputField.LineType.SingleLine;
+            field.textViewport=viewport;field.textComponent=t;field.placeholder=placeholder;field.characterLimit=32;field.lineType=TMP_InputField.LineType.SingleLine;
             field.caretWidth=2;field.caretBlinkRate=.85f;field.onFocusSelectAll=false;field.shouldActivateOnSelect=true;
             field.text=initial;r.gameObject.SetActive(true);return field;
         }

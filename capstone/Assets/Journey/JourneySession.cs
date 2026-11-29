@@ -155,9 +155,8 @@ namespace AmbrosJourney.Journey
             var placeholder=(TMP_Text)nameInput.placeholder;placeholder.font=ui.MenuFont;placeholder.color=JourneyMenu.Muted;
             foreach(var text in new[]{nameInput.textComponent,placeholder})
             {
-                JourneyUI.Place(text.rectTransform,new Rect(-155,-23,310,46));text.fontSize=22;
-                // Use font-metric centering so TMP places its caret inside the name box.
-                text.alignment=TextAlignmentOptions.Left;text.textWrappingMode=TextWrappingModes.NoWrap;
+                text.fontSize=22;
+                text.alignment=TextAlignmentOptions.MidlineLeft;text.textWrappingMode=TextWrappingModes.NoWrap;
                 text.enableAutoSizing=true;text.fontSizeMin=10;text.fontSizeMax=22;
             }
             nameInput.customCaretColor=true;nameInput.caretColor=JourneyMenu.Gold;
