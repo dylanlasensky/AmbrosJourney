@@ -1,8 +1,8 @@
-// Animates lightweight falling leaves in the autumn environment.
+// Draw falling leaves in the Fall level
 using UnityEngine;
 namespace AmbrosJourney.Presentation
 {
-    // Same subtle camera-relative drift as Spring's blossom atmosphere, in autumn colors.
+    // Let the leaves drift with the camera like the blossoms in Spring
     public sealed class FallLeaves : MonoBehaviour
     {
         readonly Transform[] leaves=new Transform[32];

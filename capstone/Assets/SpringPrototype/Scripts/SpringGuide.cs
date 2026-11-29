@@ -1,11 +1,11 @@
-// Runs Spring's teaching conversations, lesson questions and guardian progression.
+// Run the Mage's conversations, Spring lessons and guardian quiz
 using AmbrosJourney.Audio;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using AmbrosJourney.Presentation;
 using TMPro;
 
-// Spring: exploration and field notes -> six applied challenges -> guardian -> Summer.
+// Read the field notes and finish six challenges before facing the guardian and entering Summer
 public class SpringGuide : MonoBehaviour
 {
     public Transform player, mage;
@@ -92,7 +92,7 @@ public class SpringGuide : MonoBehaviour
     }
     void Start()
     {
-        // Conversation uses proximity; companions must never plug a doorway or a compass route.
+        // Keep companions out of doorways and paths so the player can get close enough to talk
         foreach(var collider in mage.GetComponents<Collider2D>())collider.isTrigger=true;
         Vector2[] positions = { new Vector2(-18,0), new Vector2(10,6), new Vector2(15,-14) };
         for(int i=0;i<3;i++) bats[i]=CreateBat("Misinformation Bat "+(i+1),positions[i],1);

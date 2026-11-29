@@ -1,10 +1,10 @@
-// Animates seasonal boss atlases and responds to encounter strike signals.
+// Animate each season's boss and show its attack when an answer triggers it
 using System;
 using UnityEngine;
 
 namespace AmbrosJourney.Presentation
 {
-    // Seasonal artwork only: lesson state, interaction positions and gate rules stay with each level.
+    // Each level still handles the questions and decides when to open its exit
     [DefaultExecutionOrder(10000)]
     [RequireComponent(typeof(SpriteRenderer))]
     public sealed class SeasonBossVisual : MonoBehaviour
@@ -34,7 +34,7 @@ namespace AmbrosJourney.Presentation
             for(int i=0;i<4;i++)
             {
                 int x=(i%2)*w,y=(i<2?1:0)*h,ground=0;
-                // Ignore isolated glow/petal pixels when finding the contact row. Keep X fixed so an extended fist cannot slide the torso.
+                // Skip stray glow when finding the feet and keep the body centered during a punch
                 for(int row=0;row<h;row++)
                 {
                     int solid=0;for(int column=0;column<w;column++)if(pixels[(y+row)*texture.width+x+column].a>128)solid++;
@@ -64,7 +64,7 @@ namespace AmbrosJourney.Presentation
             else if(flashed){visual.color=Color.white;flashed=false;}
         }
 #if UNITY_EDITOR
-        // A deterministic preview for atlas review and render checks; runtime uses LateUpdate's scaled clock.
+        // Use a fixed animation time for previews and the game clock during play
         public void PreviewPose(float elapsed,bool attacking){visual.sprite=SamplePose(elapsed,attacking);material.mainTexture=visual.sprite.texture;}
 #endif
         void OnDestroy(){if(frames!=null)foreach(var frame in frames)if(frame)Destroy(frame);if(material)Destroy(material);}

@@ -1,4 +1,4 @@
-// Runs the standalone progression assertions against the real seasonal state classes.
+// Test progression outside Unity using the same classes as the game
 using System;
 using AmbrosJourney.Summer;
 using AmbrosJourney.Fall;

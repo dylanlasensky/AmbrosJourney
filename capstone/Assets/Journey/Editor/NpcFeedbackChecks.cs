@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for npc feedback.
+// Check when characters show or hide their talk prompts
 #if UNITY_EDITOR
 using System;
 using System.IO;

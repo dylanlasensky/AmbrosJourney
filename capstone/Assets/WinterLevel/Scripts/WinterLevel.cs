@@ -1,4 +1,4 @@
-// Coordinates Winter interactions, field notes, lessons and boss questions.
+// Run the Winter conversations, field notes and guardian questions
 using AmbrosJourney.Audio;
 using System;
 using System.Collections.Generic;
@@ -44,7 +44,7 @@ namespace AmbrosJourney.Winter
         SeasonWorldLabel littleMageLabel;
         int nearby=-1;
         string currentTitle;
-        // Advance conversations and grading through the existing level state rather than rebuilding the world.
+        // Use current level progress to advance dialogue and score answers without reloading the map
         public void RestoreProgress(WinterProgress p)
         {
             if(p==null||!p.Valid())throw new ArgumentException("Invalid Winter checkpoint");

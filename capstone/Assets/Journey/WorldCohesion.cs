@@ -1,4 +1,4 @@
-// Coordinates scene-local environmental details, reflections and visual cohesion.
+// Add scenery and reflections that fit the look of each season
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -7,7 +7,7 @@ using AmbrosJourney.Winter;
 
 namespace AmbrosJourney.Journey
 {
-    // One art vocabulary and authored doorstep routes. No randomly added houses.
+    // Use matching art and paths for the houses already on the map
     public sealed partial class WorldCohesion : MonoBehaviour
     {
         readonly List<Object> owned=new List<Object>();
@@ -31,7 +31,7 @@ namespace AmbrosJourney.Journey
             float[] ys=atlas=="SeasonalRelics"?new[]{0f,.25f,.495f,.735f,1f}:worldcraft?new[]{0f,.25f,.5f,.75f,1f}:atlas=="WinterNature"?new[]{0f,.66f,1f}:columns==3?new[]{0f,.39f,.665f,1f}:atlas=="DiscoveryDetails"?new[]{0f,.55f,1f}:new[]{0f,.5f,1f};
             if(!atlasBounds.TryGetValue(atlas,out var bounds))
             {
-                // Read each atlas once. Repeating GetPixels32 per prop can exhaust a browser's heap during one frame.
+                // Read each sprite sheet once so repeated pixel lookups do not fill the browser's memory
                 var pixels=texture.GetPixels32();bounds=new Rect[columns*(ys.Length-1)];
                 for(int cell=0;cell<bounds.Length;cell++)
                 {
@@ -115,9 +115,9 @@ namespace AmbrosJourney.Journey
             ThinScenery();
             if(season==2)ClearRect(new Rect(-26,-16,8,7));
             ComposeGroundCover(trails);
-            // Keep collectible approaches legible even when the treasure is still hidden.
+            // Leave a clear way to reach each hidden artifact
             foreach(var point in JourneyWorld.ArtifactPositions.Skip((season-1)*3).Take(3))ClearRect(new Rect(point.x-2,point.y-1.5f,4,4));
-            // Replace the old painted-rectangle Spring posts with the same carved sign family.
+            // Replace the old Spring posts with carved signs that match the others
             foreach(var r in original)if(r&&r.name=="Trail marker post"){Sign(r.transform.position);Remove(r.gameObject);}else if(r&&r.name=="Trail marker")Remove(r.gameObject);
             if(chapter==1){ClearRect(new Rect(-14,-3,9,12));Prop("Lakeside bench",3,new Vector2(-11,5.3f),2.2f);Prop("Dock lantern",8,new Vector2(-10,3.8f),1);}
             if(chapter==2){NaturalTrail.Spur(outside,season,new Vector2(-21,-10),new Vector2(-19,-10),new Vector2(-17,-8));Prop("Garden tool bench",3,new Vector2(-20,-15.8f),2);Prop("Village water well",7,new Vector2(22,20),2.2f);ClearSegment(new Vector2(22,19.5f),new Vector2(15,18));NaturalTrail.Spur(outside,season,new Vector2(22,19.5f),new Vector2(19,19.5f),new Vector2(15,18));}
@@ -130,7 +130,7 @@ namespace AmbrosJourney.Journey
         }
         void Building(SpriteRenderer renderer)
         {
-            // Move the overlook off its artifact and give it an actual front approach.
+            // Move the overlook away from the artifact and give it a path to the front
             if(renderer.name=="Quiet overlook")renderer.transform.position=new Vector2(-41,-23);
             var p=(Vector2)renderer.transform.position;
             Skin(renderer,"SeasonCottages",season-1,6.2f);Buildings++;
@@ -163,7 +163,7 @@ namespace AmbrosJourney.Journey
                 bool found=false;
                 foreach(var tree in nearest)
                 {
-                    // Small asymmetric groups at the forest edge, rather than a random lawn of props.
+                    // Group a few props along the forest edge
                     for(int attempt=0;attempt<4;attempt++)
                     {
                         float side=((index+attempt)%2==0?1:-1);

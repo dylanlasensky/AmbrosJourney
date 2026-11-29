@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for direct guidance.
+// Check where the compass points as the player moves
 #if UNITY_EDITOR
 using System;
 using System.Reflection;
@@ -45,8 +45,8 @@ namespace AmbrosJourney.Presentation.Editor
             {
                 Check(!dialog&&!journal,"Guidance is checked during exploration, not by bypassing a dialog");
                 int queries=SeasonNavigation.PhysicsQueryCount;
-                // Invoke each real season's HUD update with a moving player. NPC navigation is
-                // separate and intentionally not counted as part of these player-arrow calls.
+                // Update the compass through each season's own HUD while the player walks
+                // Count only the player's arrow updates here
                 foreach(var offset in new[]{Vector2.zero,new Vector2(2.35f,-1.7f),new Vector2(-3.15f,2.2f)})
                 {
                     player.position=oldPosition+(Vector3)offset;
@@ -57,8 +57,8 @@ namespace AmbrosJourney.Presentation.Editor
                     Check((overlay.CompassDelta-(goal-(Vector2)player.position)).sqrMagnitude<.000001f,
                         "Chapter "+chapter+" points directly to its current required destination after player movement");
                 }
-                // Deliberately disagree with the legacy waypoint: a route bend must not steer
-                // this destination marker, and headings must not snap to eight directions.
+                // Use a waypoint that points away from the goal
+                // The arrow should turn smoothly toward the goal even at a bend in the path
                 foreach(float degrees in new[]{17.25f,113.7f,241.2f,359.2f})
                 {
                     Vector2 direction=new Vector2(Mathf.Cos(degrees*Mathf.Deg2Rad),Mathf.Sin(degrees*Mathf.Deg2Rad));

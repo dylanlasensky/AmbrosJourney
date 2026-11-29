@@ -1,4 +1,4 @@
-// Captures Spring demonstration frames through Editor tooling.
+// Capture images of the Spring demo from the Unity editor
 using System.Collections;
 using System.IO;
 using UnityEngine;
@@ -7,7 +7,7 @@ using UnityEngine.InputSystem.LowLevel;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 
-// Editor-only demo: sends normal keyboard input and records the actual Game view.
+// Record the Game view while the demo uses the same keys as the player
 [InitializeOnLoad]
 public static class SpringDemoCapture
 {

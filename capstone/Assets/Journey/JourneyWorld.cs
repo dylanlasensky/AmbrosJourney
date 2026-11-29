@@ -1,4 +1,4 @@
-// Coordinates optional artifact placement, collection and world-level journey services.
+// Place the hidden artifacts in each season and handle pickups
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -20,7 +20,7 @@ namespace AmbrosJourney.Journey
         Sprite Atlas(int part,float width)
         {
             var texture=Resources.Load<Texture2D>("Journey/WorldAtlas");if(!texture)return null;
-            // Measured bounds of the generated atlas; the mountain intentionally spans a wider cell.
+            // The mountain takes up more room in the sprite sheet than the other images
             Rect[] bounds={new Rect(34,645,574,497),new Rect(645,645,590,490),new Rect(17,74,648,415),new Rect(689,74,542,406)};
             var b=bounds[part];float sx=texture.width/1254f,sy=texture.height/1254f;b=new Rect(b.x*sx,b.y*sy,b.width*sx,b.height*sy);
             var sprite=Sprite.Create(texture,b,new Vector2(.5f,.08f),b.width/width);owned.Add(sprite);return sprite;
@@ -115,7 +115,7 @@ namespace AmbrosJourney.Journey
                         tile=ScriptableObject.CreateInstance<Tile>();tile.sprite=sprite;owned.Add(tile);variants[key]=tile;
                     }
                     map.SetTile(cell,tile);
-                    // Frozen lakes remain still; reflections stay inside fully surrounded water cells.
+                    // Keep frozen lakes still and draw reflections only on tiles surrounded by water
                     if(chapter==4||mask!=0||Mathf.Abs(cell.x*13+cell.y*7)%9!=0||ripples.Count>=50)continue;
                     var o=new GameObject("Water / gentle reflection",typeof(SpriteRenderer));o.transform.SetParent(map.transform,false);o.transform.position=map.GetCellCenterWorld(cell);
                     var r=o.GetComponent<SpriteRenderer>();r.sprite=pixel;r.sharedMaterial=pixelMaterial;r.sortingOrder=map.GetComponent<TilemapRenderer>().sortingOrder+1;r.color=new Color(.65f,.83f,.81f,.20f);
@@ -130,14 +130,14 @@ namespace AmbrosJourney.Journey
             for(int i=0;i<lanterns.Count;i++)if(lanterns[i])lanterns[i].color=Color.Lerp(new Color(1,.85f,.63f),Color.white,.7f+.18f*Mathf.Sin(Time.time*2.2f+i));
             bool interact=!JourneySession.Blocked&&player;
             if(spring&&spring.DialogueOpen)interact=false;
-            // Level dialogs can still be active while the persistent menu is closed.
+            // A character can still be talking after the menu closes
             if(winter&&winter.InputBlocked)interact=false;
             if(summer&&summer.InputBlocked)interact=false;
             if(fall&&fall.InputBlocked)interact=false;
             for(int i=0;i<artifacts.Count;i++)
             {
                 int id=(chapter-1)*3+i;var item=artifacts[i];bool visible=!session.Data.artifacts[id];if(item.activeSelf!=visible)item.SetActive(visible);if(!item.activeInHierarchy)continue;
-                // Only the collectible floats; buildings and collision stay still.
+                // Move just the collectible so the building and its collider stay in place
                 item.transform.position=artifactHomes[i]+Vector3.up*(Mathf.Sin(Time.time*1.5f+i)*.045f);
                 if(interact&&Vector2.Distance(player.position,artifactHomes[i])<2.3f&&Keyboard.current!=null&&Keyboard.current.eKey.wasPressedThisFrame){session.Collect(id);break;}
             }

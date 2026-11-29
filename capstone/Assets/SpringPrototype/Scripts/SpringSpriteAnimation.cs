@@ -1,4 +1,4 @@
-// Selects Spring actor sprite frames from movement and facing direction.
+// Pick a Spring sprite frame based on movement and which way the character faces
 using UnityEngine;
 public class SpringSpriteAnimation : MonoBehaviour
 {

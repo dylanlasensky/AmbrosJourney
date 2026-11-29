@@ -1,4 +1,4 @@
-// Spawns the earned certificate scroll and opens its reward view on interaction.
+// Drop the certificate scroll after the final fight and open it when the player picks it up
 using AmbrosJourney.Audio;
 using System.Collections;
 using System.Collections.Generic;
@@ -8,7 +8,7 @@ using AmbrosJourney.Presentation;
 
 namespace AmbrosJourney.Winter
 {
-    // Owned by the Winter level; the dropped item stays with the cavern across region changes.
+    // Keep the scroll in the cavern when the player moves between areas in Winter
     public sealed class WinterCertificateReward : MonoBehaviour
     {
         WinterLevel level;
@@ -83,7 +83,7 @@ namespace AmbrosJourney.Winter
             if(item||claimed)return;
             restingPosition=level.guardian.transform.position+Vector3.down*.45f;
             paperTexture=new Texture2D(32,32,TextureFormat.RGBA32,false){filterMode=FilterMode.Point,wrapMode=TextureWrapMode.Clamp};
-            // Original pixel-art rolled parchment: shaded curls, cream highlights and a red ribbon.
+            // Draw a rolled scroll with shaded edges and a red ribbon
             string[] rows={
                 ".........ppppp..............",
                 "........pHHHhpp.............",

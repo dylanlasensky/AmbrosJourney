@@ -1,4 +1,4 @@
-// Places contextual overhead labels while avoiding UI, player and label overlap.
+// Place labels above objects without covering the player or other labels and controls
 using System.Collections.Generic;
 using UnityEngine;
 namespace AmbrosJourney.Presentation
@@ -18,7 +18,7 @@ namespace AmbrosJourney.Presentation
             return range>0&&(InteractionPosition-player).sqrMagnitude<range*range;
         }
         public Vector3 Position=>anchor?new Vector3(anchor.bounds.center.x,anchor.bounds.max.y+.3f,anchor.transform.position.z):transform.position;
-        // Keep one caption attached to the thing it describes, including walking guides.
+        // Attach one label to its object so it follows a moving guide
         public static SeasonWorldLabel Attach(Transform target,string caption,float width=310,float revealDistance=2.8f)
         {
             var obj=new GameObject("Interaction label");obj.transform.SetParent(target,false);

@@ -1,11 +1,11 @@
-// Transfers the completed previous chapter into the scene-local Fall world.
+// Bring the player into Fall after the previous season ends
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 namespace AmbrosJourney.Fall
 {
-    // Reuses Summer's runtime scene handoff. Spring and build settings stay untouched.
+    // Fall uses the same scene change as Summer and keeps the original build settings
     public sealed class FallPortalBridge : MonoBehaviour
     {
         bool transitioning;
@@ -46,8 +46,8 @@ namespace AmbrosJourney.Fall
             var group = overlay.GetComponent<CanvasGroup>();
             for (float t = 0; t < .5f; t += Time.unscaledDeltaTime) { group.alpha = t / .5f; yield return null; }
             group.alpha = 1;
-            // Retire the old world before the destination becomes active: its player,
-            // colliders and exploration objects must never be selected by the new season.
+            // Clear out the old map before Fall takes over
+            // This keeps objects and colliders from the last map out of Fall
             foreach (var root in source.GetRootGameObjects()) root.SetActive(false);
             var destination = SceneManager.CreateScene("Fall"); SceneManager.SetActiveScene(destination);
             var world = Object.Instantiate(prefab); world.name = "Emberwood"; SceneManager.MoveGameObjectToScene(world, destination);

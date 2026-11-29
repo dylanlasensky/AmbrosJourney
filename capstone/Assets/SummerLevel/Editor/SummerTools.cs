@@ -1,4 +1,4 @@
-// Provides explicit Editor commands for preparing, opening and validating Summer.
+// Open, set up or check the Summer level from the Unity editor
 #if UNITY_EDITOR
 using System;
 using System.IO;
@@ -12,7 +12,7 @@ namespace AmbrosJourney.Summer.Editor
     {
         const string ScenePath = "Assets/SummerLevel/Summer.unity";
         [MenuItem("Capstone/Summer/Play Summer Only")]
-        // Editor entry points keep preparation and checks outside normal player execution.
+        // Start Summer on its own from the editor
         public static void Play()
         {
             if (EditorApplication.isPlayingOrWillChangePlaymode) return;

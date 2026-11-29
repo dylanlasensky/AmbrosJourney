@@ -1,10 +1,10 @@
-// Renders the seasonal compass and direct objective arrow with distance feedback.
+// Point the compass toward the next objective and show how far away it is
 using TMPro;
 using UnityEngine;
 
 namespace AmbrosJourney.Presentation
 {
-    // A single-headed marker that rotates continuously toward the next required lesson or interaction.
+    // Turn the arrow toward the next lesson or interaction
     public sealed class MoonbranchCompass : MonoBehaviour
     {
         public const float MarkerSize=52;
@@ -13,8 +13,8 @@ namespace AmbrosJourney.Presentation
         Texture2D backing;
         public void Initialize(int season,TMP_FontAsset font)
         {
-            // The same clear gold arrow in every season: a broad head, short flat tail,
-            // and an opaque dark outline that stays distinct against snow, grass and cave rock.
+            // Use the same wide gold arrow with a short tail in every season
+            // Give it a solid dark outline so it shows up on snow, grass and rock
             backing=new Texture2D(48,48,TextureFormat.RGBA32,false);
             Color cream=new Color32(255,246,202,255),gold=new Color32(255,204,62,255),outline=new Color32(21,28,43,255);
             for(int y=0;y<48;y++)for(int x=0;x<48;x++)
@@ -55,7 +55,7 @@ namespace AmbrosJourney.Presentation
         void Update()
         {
             Advance(Time.deltaTime);
-            // A slow 0-5% size change draws the eye without flashing or fading the pointer.
+            // Pulse the arrow slowly by up to five percent and keep it fully visible
             if(Needle)Needle.localScale=Vector3.one*(1.025f+.025f*Mathf.Sin(Time.time*Mathf.PI*.8f));
         }
         public void Advance(float deltaTime)

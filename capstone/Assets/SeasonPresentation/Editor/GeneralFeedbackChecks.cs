@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for general feedback.
+// Check the answer messages and scores players see
 #if UNITY_EDITOR
 using System;
 using System.IO;
@@ -15,7 +15,7 @@ using AmbrosJourney.Fall;
 using AmbrosJourney.Winter;
 using AmbrosJourney.Presentation;
 [InitializeOnLoad]
-// Run only in a disposable project copy: enters Play mode, uses a separate save, then exits.
+// Run this in a test copy since it opens Play mode with its own run
 public static class GeneralFeedbackChecks
 {
     const string Key="GeneralFeedbackChecks",Report="Logs/SeasonChecks/GeneralFeedback.txt";

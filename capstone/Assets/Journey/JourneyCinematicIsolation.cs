@@ -1,9 +1,9 @@
-// Keeps cinematic presentation separate from gameplay cameras, input and audio.
+// Hide the game and mute its audio while a video plays
 using System.Collections.Generic;
 using UnityEngine;
 namespace AmbrosJourney.Journey
 {
-    // Captures inactive UI too, so delayed chapter headings cannot appear above the film.
+    // Include hidden panels so a late chapter title cannot appear over the movie
     [DefaultExecutionOrder(32000)]
     public sealed class JourneyCinematicIsolation : MonoBehaviour
     {

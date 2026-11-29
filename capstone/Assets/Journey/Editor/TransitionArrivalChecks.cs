@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for transition arrival.
+// Check that the new season uses its own player when a portal opens
 #if UNITY_EDITOR
 using System;
 using System.Collections;
@@ -19,7 +19,7 @@ using AmbrosJourney.Summer;
 using AmbrosJourney.Fall;
 using AmbrosJourney.Winter;
 
-// Uses real Resources worlds and portal coroutines in a disposable batch-mode run.
+// Use the real maps and portals in a separate test copy
 [InitializeOnLoad]
 public static class TransitionArrivalChecks
 {
@@ -92,8 +92,8 @@ public static class TransitionArrivalChecks
         Check(session.Player()==null,"Empty active "+next.name+" cannot borrow the outgoing player");
         var prefab=Resources.Load<GameObject>(Prefabs[chapter-1]);Check(prefab,"Destination Resources prefab exists");
         var world=UnityEngine.Object.Instantiate(prefab);SceneManager.MoveGameObjectToScene(world,next);
-        // No frame is advanced while both physics worlds are active. Build only the real
-        // destination's base world, check identity, then retire the source before its Start/UI work.
+        // Set up the new map and check which scene owns the player
+        // Remove the old map before the next frame can run both worlds
         var builder=world.GetComponents<MonoBehaviour>().First(component=>component.GetType().GetMethod("BuildWorld")!=null);
         builder.GetType().GetMethod("BuildWorld").Invoke(builder,null);
         var player=PlayerInScene(chapter,next);Check(player,"Destination created its own player");
@@ -161,8 +161,8 @@ public static class TransitionArrivalChecks
         var previousKeyboard=Keyboard.current;var keyboard=InputSystem.AddDevice<Keyboard>();keyboard.MakeCurrent();
         Action tick=()=>level.GetType().GetMethod("Update",Hidden).Invoke(level,null);
         Action<InputKey> press=key=>{
-            // Each synchronous assertion is a separate logical input frame. Give it a
-            // fresh device and restore the Escape-consumption guard after observing it.
+            // Give each simulated key press a fresh input device
+            // Reset the Escape flag after checking who handled the key
             var keyDevice=InputSystem.AddDevice<Keyboard>();keyDevice.MakeCurrent();
             var session=JourneySession.Instance;var resume=typeof(JourneySession).GetField("resumeFrame",Hidden);var before=resume.GetValue(session);
             try

@@ -1,4 +1,4 @@
-// Prepares the Spring prototype on its initial Editor opening.
+// Set up the Spring prototype the first time it opens in the editor
 using System.IO;
 using UnityEditor;
 [InitializeOnLoad]

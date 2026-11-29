@@ -1,4 +1,4 @@
-// Provides explicit Editor commands for preparing, opening and validating Winter.
+// Open, set up or check the Winter level from the Unity editor
 #if UNITY_EDITOR
 using System;
 using System.IO;
@@ -16,7 +16,7 @@ namespace AmbrosJourney.Winter.Editor
     {
         const string Root="Assets/WinterLevel";
         public const string ScenePath=Root+"/Winter.unity";
-        // Editor entry points keep preparation and checks outside normal player execution.
+        // Keep unsaved scenes safe and only switch scenes outside Play mode
         static bool CanChangeScene()
         {
             if(EditorApplication.isPlayingOrWillChangePlaymode)return false;

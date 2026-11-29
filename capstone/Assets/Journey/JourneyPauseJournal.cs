@@ -1,11 +1,11 @@
-// Draws the two-page pause journal, chapter navigation and current-run status.
+// Show the pause journal with chapter travel and progress for this run
 using System;
 using TMPro;
 using UnityEngine;
 
 namespace AmbrosJourney.Journey
 {
-    // Pause-menu presentation only. State changes and callbacks remain in JourneySession.
+    // This draws the journal while JourneySession handles the buttons and game state
     public static class JourneyPauseJournal
     {
         static readonly Color Ink=new Color(.22f,.26f,.20f),Muted=new Color(.43f,.40f,.30f),Rule=new Color(.57f,.43f,.25f,.34f);
@@ -22,7 +22,7 @@ namespace AmbrosJourney.Journey
             Paint(ui,"Left page stack",new Rect(-560,-295,550,594),new Color(.77f,.69f,.51f));
             Paint(ui,"Right page stack",new Rect(10,-295,550,594),new Color(.77f,.69f,.51f));
             Page(ui,"Left parchment page",new Rect(-556,-298,550,588));Page(ui,"Right parchment page",new Rect(6,-298,550,588));
-            // Fine stepped page edges, a dark gutter, and short stitches form the spine.
+            // Draw a dark fold and short stitches where the two pages meet
             Paint(ui,"Spine shadow",new Rect(-9,-300,18,594),new Color(.32f,.25f,.16f));
             Paint(ui,"Left page fold",new Rect(-18,-295,9,585),new Color(.76f,.66f,.45f,.55f));
             Paint(ui,"Right page fold",new Rect(9,-295,9,585),new Color(.65f,.53f,.34f,.38f));
@@ -59,7 +59,7 @@ namespace AmbrosJourney.Journey
             Text(ui,"Left page number","1  /  FIELD NOTES",new Rect(-510,273,440,18),10,Muted);
             var pageNumber=Text(ui,"Right page number","CHAPTER MAP  /  2",new Rect(58,273,442,18),10,Muted);pageNumber.alignment=TextAlignmentOptions.Right;
             for(int i=0;i<4;i++)Paint(ui,"Season seal "+i,new Rect(-282+i*23,197,9,9),Seasons[i]);
-            // A small folded paper corner, constructed on the same pixel grid as the game UI.
+            // Draw the folded corner on the same pixel grid as the rest of the menu
             for(int i=0;i<3;i++)Paint(ui,"Page corner fold "+i,new Rect(534+i*6,272+i*6,18-i*6,6),new Color(.81f,.72f,.53f));
         }
         public static UnityEngine.UI.Button Button(JourneyUI ui,string label,Rect bounds,Action action,bool primary=false,bool quiet=false)

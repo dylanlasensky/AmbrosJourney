@@ -1,4 +1,4 @@
-// Builds Summer scenery, actors, collision and navigable routes.
+// Build the Summer map with scenery and paths the player can use
 using System;
 using System.Collections.Generic;
 using TMPro;
@@ -16,7 +16,7 @@ namespace AmbrosJourney.Summer
         public float pixelsPerUnit = 32;
         public Vector2 pivot = new Vector2(.5f, 0);
     }
-    // Both Summer.unity and the portal's Resources prefab use this same world definition.
+    // The Summer scene and the portal prefab share this map setup
     public sealed class SummerWorld : MonoBehaviour
     {
         public SummerArtwork[] artwork;
@@ -44,7 +44,7 @@ namespace AmbrosJourney.Summer
         {
             var o = ObjectAt(label, p); o.transform.localScale = Vector3.one * scale;
             var r = o.AddComponent<SpriteRenderer>(); r.sprite = Art(art);
-            // Distinct texture materials avoid SRP batching different runtime sprites with one texture.
+            // Use one material per texture so Unity keeps the right artwork on each sprite
             if (!spriteMaterials.TryGetValue(r.sprite.texture, out var material))
             { material = new Material(pixelMaterial); material.mainTexture = r.sprite.texture; spriteMaterials.Add(r.sprite.texture, material); }
             r.sharedMaterial = material; r.sortingOrder = 100 - Mathf.RoundToInt(p.y * 10); return r;
@@ -70,7 +70,7 @@ namespace AmbrosJourney.Summer
         {
             if (GetComponent<SummerLevel>()) return;
             pixelMaterial = new Material(Shader.Find("Sprites/Default"));
-            // A Resources material retains TMP's shader in player builds, without editing GraphicsSettings.
+            // Store the material in Resources so the text shader makes it into the build
             Resources.Load<Material>("SummerText");
             runtimeFont = Resources.Load<TMP_FontAsset>("SummerDefault");
             if (!runtimeFont) throw new InvalidOperationException("SummerDefault font could not load. Keep SummerLevel/Resources intact.");
@@ -86,7 +86,7 @@ namespace AmbrosJourney.Summer
             var pond = Map("Summer pond", -980);
             for (int y = 1; y < 10; y++) for (int x = -3; x < 7; x++) if (Mathf.Pow((x-2)/5f,2)+Mathf.Pow((y-5)/4f,2)<1) pond.SetTile(new Vector3Int(x,y,0),water);
             Block("Pond shoreline", new Vector2(2,5), new Vector2(8,6));
-            // Keep each path and interaction area clear of randomized scenery.
+            // Keep random scenery off the paths and away from places the player needs to use
             for (int i = 0; i < 175; i++)
             {
                 Vector2 p = new Vector2(rng.Next(-29,30), rng.Next(-30,28));
@@ -102,7 +102,7 @@ namespace AmbrosJourney.Summer
             Block("West world boundary",new Vector2(-31,0),new Vector2(1,66)); Block("East world boundary",new Vector2(31,0),new Vector2(1,66));
             Block("North world boundary",new Vector2(0,29),new Vector2(63,1)); Block("South world boundary",new Vector2(0,-33),new Vector2(63,1));
             Visual("Spring arrival portal","Portal",new Vector2(0,24),1.3f);
-            // The same extracted Chibi Assassin frames used in Spring, copied without recoloring.
+            // Use the same Chibi Assassin frames and colors as Spring
             level.player = Actor("Ambros","AmbrosIdle",4,SummerLevel.Spawn,"AmbrosAttack",5); level.player.isPlayer = true; level.player.walk = Frames("AmbrosWalk",8);
             var body = level.player.gameObject.AddComponent<Rigidbody2D>(); body.gravityScale=0; body.freezeRotation=true; body.interpolation=RigidbodyInterpolation2D.Interpolate; body.collisionDetectionMode=CollisionDetectionMode2D.Continuous;
             var capsule=level.player.gameObject.AddComponent<CapsuleCollider2D>();capsule.size=new Vector2(.55f,.38f);capsule.direction=CapsuleDirection2D.Horizontal;capsule.offset=new Vector2(0,.22f);
@@ -112,7 +112,7 @@ namespace AmbrosJourney.Summer
             SeasonWorldLabel.Attach(level.maleWarrior.transform,"[E] Workshop Warrior",260,SummerLevel.GuideTalkRadius);SeasonWorldLabel.Attach(level.femaleWarrior.transform,"[E] Garden Warrior",240,SummerLevel.GuideTalkRadius);
             level.orc=Actor("Suncrest Guardian","OrcIdle",5,new Vector2(0,-23),"OrcAttack",6,1.7f);
             SeasonBossVisual.Attach(level.orc.gameObject,"SummerSuncrestAtlas",6f);SeasonWorldLabel.Attach(level.orc.transform,"[E] SUNCREST GUARDIAN",244,5.5f);
-            // Readable landmarks with new supporting props; original character art is retained.
+            // Add props around the landmarks and keep the original character art
             level.workshop=Visual("Village workshop","Workbench",new Vector2(-18,12),1.5f).transform;
             SeasonWorldLabel.Attach(level.workshop,"[E] VILLAGE WORKSHOP");
             Visual("Festival supplies","Crate",new Vector2(-22,12)); Visual("Repair supplies","Crate",new Vector2(-22,10));
@@ -121,7 +121,7 @@ namespace AmbrosJourney.Summer
             for(int i=0;i<4;i++)Visual("Garden bed","GardenBed",new Vector2(-24+(i%2)*2.5f,-11-(i/2)*2.2f));
             level.messagePost=Visual("Message post","Noticeboard",new Vector2(19,8),1.3f).transform;SeasonWorldLabel.Attach(level.messagePost,"[E] FIELD NOTE / MESSAGE POST");
             Visual("Message shelter","Shelter",new Vector2(24,14));
-            // Short ruined bridge is a visual teaching prop, outside the navigable route.
+            // Keep the broken bridge off the walking route since it is part of the lesson
             Visual("Damaged bridge - ask the builder","Bridge",new Vector2(8,5));Block("Broken bridge approach",new Vector2(7,5),new Vector2(2,5));
             level.wardLights=new SpriteRenderer[3]; Vector2[] wp={new Vector2(-16,12),new Vector2(-12,-6),new Vector2(21,8)};
             for(int i=0;i<3;i++){level.wardLights[i]=Visual("Ward piece "+(i+1),"Ward",wp[i]);level.wardLights[i].enabled=false;}
@@ -151,7 +151,7 @@ namespace AmbrosJourney.Summer
             foreach(var sprite in sprites.Values)if(sprite)Destroy(sprite);
             foreach(var material in spriteMaterials.Values)if(material)Destroy(material);
             if(pixelMaterial)Destroy(pixelMaterial);
-            // Font, atlas and material are shared Resources assets and must survive scene unload.
+            // Keep the shared font, sprite sheet and material when the scene closes
         }
     }
 }

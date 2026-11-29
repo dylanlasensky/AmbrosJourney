@@ -1,4 +1,4 @@
-// Validates the Spring scene structure and required gameplay references.
+// Check that Spring has the objects and references it needs to run
 using System;
 using System.Reflection;
 using UnityEngine;

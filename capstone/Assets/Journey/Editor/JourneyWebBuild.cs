@@ -1,4 +1,4 @@
-// Builds and validates QA/release Web players and packages the itch.io ZIP.
+// Build the web game and check the ZIP for itch.io
 #if UNITY_EDITOR
 using System;
 using System.IO;
@@ -106,7 +106,7 @@ namespace AmbrosJourney.Journey.Editor
             if (!File.Exists(Path.Combine(output, "index.html")))
                 throw new BuildFailedException("Web export has no index.html.");
             string build = Path.Combine(output, "Build");
-            // Unity development Web builds are uncompressed, even when release compression is configured.
+            // Unity leaves development web builds uncompressed even when release builds use compression
             string suffix = submission ? ".gz" : "";
             foreach (string pattern in new[] { "*.loader.js", "*.framework.js" + suffix, "*.wasm" + suffix, "*.data" + suffix })
                 if (!Directory.Exists(build) || !Directory.EnumerateFiles(build, pattern).Any())

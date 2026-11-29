@@ -1,4 +1,4 @@
-// Creates the shared canvas, text, buttons and keyboard navigation used by menus and activities.
+// Create the menus and activity controls that players can use with a keyboard
 using AmbrosJourney.Audio;
 using System;
 using TMPro;
@@ -32,7 +32,7 @@ namespace AmbrosJourney.Journey
             var selected=EventSystem.current.currentSelectedGameObject;
             bool tab=keyboard.tabKey.wasPressedThisFrame;
             var selectedControl=selected?selected.GetComponent<UnityEngine.UI.Selectable>():null;
-            // Keep ordinary frames allocation-free; rediscover controls when focus needs to move.
+            // Look up the controls only when focus needs to move
             if(!tab&&selectedControl&&selectedControl.IsActive()&&selectedControl.IsInteractable()&&selected.transform.IsChildOf(transform))return;
             GetComponentsInChildren(false,navigationControls);
             for(int i=navigationControls.Count-1;i>=0;i--)
@@ -77,10 +77,10 @@ namespace AmbrosJourney.Journey
         public TMP_InputField NameInput(Transform parent,string initial,Rect b)
         {
             var r=Panel(parent,"Player name",b,Color.white);
-            // TMP builds its caret on enable, after its text component is assigned.
+            // Assign the text before enabling the field so the cursor appears in the right place
             r.gameObject.SetActive(false);
             var field=r.gameObject.AddComponent<TMP_InputField>();
-            // A separate viewport keeps TMP's scrolling math in the text area's coordinates.
+            // Give the text its own viewport so scrolling uses the size of the name field
             var viewport=new GameObject("Name viewport",typeof(RectTransform)).GetComponent<RectTransform>();viewport.SetParent(r,false);
             viewport.anchorMin=Vector2.zero;viewport.anchorMax=Vector2.one;viewport.pivot=new Vector2(.5f,.5f);
             viewport.offsetMin=new Vector2(15,1);viewport.offsetMax=new Vector2(-15,-1);

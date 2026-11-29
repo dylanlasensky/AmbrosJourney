@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for companion guidance.
+// Test how guides lead the player and respond to the talk key
 #if UNITY_EDITOR
 using System;
 using System.Linq;
@@ -14,7 +14,7 @@ using AmbrosJourney.Winter;
 
 namespace AmbrosJourney.Presentation.Editor
 {
-    // Exercise the actual E/Escape handlers in each disposable chapter, then restore its state.
+    // Try E and Escape in each test chapter and restore its state afterward
     public static class CompanionGuidanceChecks
     {
         const BindingFlags Private=BindingFlags.Instance|BindingFlags.NonPublic;
@@ -37,8 +37,8 @@ namespace AmbrosJourney.Presentation.Editor
             finally
             {
                 InputSystem.RemoveDevice(keyboard);if(previous!=null)previous.MakeCurrent();
-                // These synchronous checks share one Unity frame. The tested guard must not
-                // leak into the next simulated key press or the caller's real input frame.
+                // These key presses all happen in one Unity frame
+                // Reset the input flag so one press cannot block the next one
                 guard.SetValue(session,previousGuard);
             }
         }

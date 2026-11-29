@@ -1,4 +1,4 @@
-// Applies Spring presentation refinements through explicit Editor tools.
+// Update how Spring looks using the editor tools
 using UnityEngine;
 using UnityEngine.Tilemaps;
 using UnityEditor;

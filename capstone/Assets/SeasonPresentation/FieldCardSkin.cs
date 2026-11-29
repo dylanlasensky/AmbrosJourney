@@ -1,10 +1,10 @@
-// Applies the shared parchment appearance to field-note and interaction cards.
+// Give field notes and interaction cards the same parchment style
 using UnityEngine;
 namespace AmbrosJourney.Presentation
 {
     public static class FieldCardSkin
     {
-        // Applies the shared parchment appearance to field-note and interaction cards.
+        // Use the same frame for both kinds of card
         public static Sprite Create()
         {
             var texture=Resources.Load<Texture2D>("Journey/FieldCard");if(!texture)return null;

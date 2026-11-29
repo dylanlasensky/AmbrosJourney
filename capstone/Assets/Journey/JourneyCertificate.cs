@@ -1,4 +1,4 @@
-// Builds the personalized certificate PDF and dispatches its platform-specific download.
+// Create the player's certificate PDF and send it to the right download handler
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -53,7 +53,7 @@ namespace AmbrosJourney.Journey
         }
         static TextMeshProUGUI Center(JourneyUI ui,string value,float y,int size,Color color,float height=62)
         {var text=ui.Text(ui.Root,value,value,new Rect(-530,y,1060,height),size,color);text.alignment=TextAlignmentOptions.Center;return text;}
-        // A single high-resolution page preserves TMP's name glyphs without external PDF packages or network access.
+        // Render the name on one large page so its characters stay sharp without extra PDF tools
         public static byte[] ImagePdf(byte[] jpeg,int width,int height,string name)
         {
             using(var stream=new MemoryStream())

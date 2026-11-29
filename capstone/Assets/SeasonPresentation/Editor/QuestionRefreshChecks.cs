@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for question refresh.
+// Check the updated questions and how their text fits on screen
 #if UNITY_EDITOR
 using System;
 using System.IO;
@@ -34,7 +34,7 @@ namespace AmbrosJourney.Presentation.Editor
         }
         static void NormalizeLeading(TMP_FontAsset font)
         {
-            // The TTF reserves a large blank band over capitals. Trim that leading, not the glyph scale.
+            // Trim the extra space above capital letters and keep the letters at full size
             var face=font.faceInfo;face.scale=1;face.ascentLine=face.capLine+face.pointSize*.08f;
             face.lineHeight=face.ascentLine-face.descentLine;font.faceInfo=face;EditorUtility.SetDirty(font);
         }

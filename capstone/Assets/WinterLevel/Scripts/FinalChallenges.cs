@@ -1,4 +1,4 @@
-// Defines the cumulative AI-safety activities and validates structured responses.
+// Define the final AI safety activities and check the player's answers
 using System;
 using System.Collections.Generic;
 
@@ -6,7 +6,7 @@ namespace AmbrosJourney.Winter
 {
     public enum FinalActivityKind { Choose, SelectMany, Arrange, Match }
 
-    // Plain lesson data and grading shared by the real UI and the progression checks.
+    // Let the game and the tests grade answers with the same lesson data
     public sealed class FinalChallenge
     {
         public readonly string Prompt, Explanation, Instruction;

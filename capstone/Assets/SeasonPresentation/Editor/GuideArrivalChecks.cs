@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for guide arrival.
+// Test where a guide stops when the player falls behind
 #if UNITY_EDITOR
 using System;
 using System.Reflection;
@@ -16,7 +16,7 @@ namespace AmbrosJourney.Presentation.Editor
             Check(route!=null,"Introduction starts walking route");
             Vector2 start=guide.position;
             Check(route.Step(guide,player,true,.1f)==Vector2.zero&&(Vector2)guide.position==start,"Pause/dialogue stops guide");
-            // Stop the player and verify the guide waits within view.
+            // Stop walking and check that the guide waits in sight
             for(int i=0;i<100;i++)route.Step(guide,player,false,.05f);
             Check(Vector2.Distance(guide.position,player.position)<5.3f,"Guide waits for player");
             for(int i=0;i<2000&&!route.Arrived;i++)
@@ -59,7 +59,7 @@ namespace AmbrosJourney.Presentation.Editor
             Check(Vector2.Distance(level.maleWarrior.transform.position,SummerLevel.Spawn)<5.3f&&Vector2.Distance(level.femaleWarrior.transform.position,SummerLevel.Spawn)<5.3f,"Warriors stay within view of the portal while the player waits: male="+level.maleWarrior.transform.position+", female="+level.femaleWarrior.transform.position+", player="+level.player.transform.position);
             Check(!level.InputBlocked,"Walking phase permits player movement");
             Walk(level.maleWarrior.Guidance,level.maleWarrior.transform,level.player.transform);
-            // Walk the second guide with a fresh nearby player for the wait assertion.
+            // Put a new player near the second guide before checking where it waits
             level.player.transform.position=level.femaleWarrior.transform.position;
             Walk(level.femaleWarrior.Guidance,level.femaleWarrior.transform,level.player.transform);
             level.player.transform.position=level.workshop.position;level.player.GetComponent<Rigidbody2D>().position=level.player.transform.position;

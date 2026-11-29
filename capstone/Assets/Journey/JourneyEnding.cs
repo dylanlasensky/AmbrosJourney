@@ -1,4 +1,4 @@
-// Plays the ending sequence after the player enters the completed journey home portal.
+// Play the ending when the player walks through the home portal
 using System;
 using System.Collections;
 using UnityEngine;
@@ -7,7 +7,7 @@ namespace AmbrosJourney.Journey
 {
     public static class JourneyEnding
     {
-        // The final portal replaces the entire game view and soundtrack with the supplied video.
+        // The ending video takes over the screen and replaces the game music
         public static IEnumerator Play(JourneySession session,Action finished)
         {
 #if !UNITY_WEBGL || UNITY_EDITOR
@@ -26,7 +26,7 @@ namespace AmbrosJourney.Journey
             video.playOnAwake=false;video.isLooping=false;video.waitForFirstFrame=true;video.timeUpdateMode=VideoTimeUpdateMode.UnscaledGameTime;
             var screen=JourneyVideoScreen.Create(host,video);
 #if UNITY_WEBGL && !UNITY_EDITOR
-            // Web video ignores AudioSource.volume; Direct honors the film level and music mute choice.
+            // Use direct audio on the web so the movie follows the volume and mute settings
             video.audioOutputMode=VideoAudioOutputMode.Direct;video.controlledAudioTrackCount=1;
             video.EnableAudioTrack(0,true);video.SetDirectAudioVolume(0,.4f);video.SetDirectAudioMute(0,(AmbrosJourney.Audio.GameAudio.Muted||!AmbrosJourney.Audio.GameAudio.MusicEnabled));
 #else
@@ -42,7 +42,7 @@ namespace AmbrosJourney.Journey
                 while(video&&!video.isPrepared&&!failed&&Time.realtimeSinceStartup<deadline)yield return null;
                 if(video&&video.isPrepared&&!failed)
                 {
-                    // Some browsers report unknown duration until playback begins.
+                    // Some browsers only know the video length after playback starts
                     double duration=video.length;
                     float timeout=duration>0&&!double.IsNaN(duration)&&!double.IsInfinity(duration)?Mathf.Clamp((float)duration,1,600)+15:615;
                     video.Play();deadline=Time.realtimeSinceStartup+timeout;
@@ -52,7 +52,7 @@ namespace AmbrosJourney.Journey
             }
             finally
             {
-                // Scene loading can dispose this coroutine again while its completion callback runs.
+                // Loading the next scene can stop this routine while it finishes
                 if(!cleaned)
                 {
                     cleaned=true;

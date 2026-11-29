@@ -1,4 +1,4 @@
-// Handles player movement, interaction and encounter animation in Winter.
+// Move the Winter player and handle interactions and encounter animations
 using UnityEngine;
 using UnityEngine.InputSystem;
 using AmbrosJourney.Presentation;
@@ -20,7 +20,7 @@ namespace AmbrosJourney.Winter
         public void Flash(Color color){flashColor=color;flashUntil=Time.time+.3f;}
         void Awake(){visual=GetComponent<SpriteRenderer>();body=GetComponent<Rigidbody2D>();animationMaterial=visual.material;}
         void Start(){body=GetComponent<Rigidbody2D>();if(isPlayer)trail.Reset(transform.position);}
-        // Respect modal input blocking before applying movement or interaction.
+        // Block movement and interaction keys while a panel is open
         void Update()
         {
             movement=Vector2.zero;bool blocked=level&&level.InputBlocked;

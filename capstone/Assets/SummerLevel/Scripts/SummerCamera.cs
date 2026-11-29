@@ -1,4 +1,4 @@
-// Follows the Summer player within the season's world bounds.
+// Keep the camera on the player and inside the Summer map
 using UnityEngine;
 
 namespace AmbrosJourney.Summer

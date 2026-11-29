@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for season integration.
+// Test the full journey across all four seasons
 using System;
 using System.IO;
 using System.Linq;
@@ -17,7 +17,7 @@ using AmbrosJourney.Fall;
 using AmbrosJourney.Winter;
 using AmbrosJourney.Presentation.Editor;
 
-// Run in a disposable checkout: enters Play mode, exercises the real portals, then exits.
+// Use a test copy to play through the portals and then exit Play mode
 [InitializeOnLoad]
 public static class SeasonIntegrationChecks
 {
@@ -31,7 +31,7 @@ public static class SeasonIntegrationChecks
         EditorApplication.update += Tick;
         Application.logMessageReceived += (message, stack, type) =>
         {
-            // Ignore Unity's known startup search-index exception, as the focused journal runner does.
+            // Ignore the same Unity search index error that the journal test skips on startup
             if (stack.Contains("UnityEditor.Search.SearchDatabase")) return;
             if (SessionState.GetBool(Key + "active", false) &&
                 (type == LogType.Error || type == LogType.Exception || type == LogType.Assert))
@@ -64,8 +64,8 @@ public static class SeasonIntegrationChecks
     { if (!value) throw new Exception(message); }
     static void Set(object obj, string name, object value) => obj.GetType().GetField(name, Private).SetValue(obj, value);
     static void Call(object obj, string name, params object[] args) => obj.GetType().GetMethod(name, Private).Invoke(obj, args);
-    // A runtime scene becomes active before its world and level Start methods run.
-    // Wait for the actual portal fade to finish, then assert the initialized arrival state.
+    // Unity opens the scene before the new level finishes setting up
+    // Check the player's arrival after the portal fade ends
     static bool ArrivalReady(string scene) => SceneManager.GetActiveScene().name == scene && !SeasonTransition.Active;
     static void Tick()
     {
@@ -86,10 +86,10 @@ public static class SeasonIntegrationChecks
             if (stage == 0)
             {
                 AmbrosJourney.Journey.JourneySession.Instance.BeginTestProfile();
-                AmbrosJourney.Journey.JourneySession.Instance.Resume(); // A background Editor may have auto-paused before test mode began.
+                AmbrosJourney.Journey.JourneySession.Instance.Resume(); // Resume the editor in case it paused while it was in the background
                 var g = UnityEngine.Object.FindAnyObjectByType<SpringGuide>();
                 Check(g, "Spring scene has its guide");
-                g.DismissPanel(); // Controls and the Mage conversation are separate, deliberate steps.
+                g.DismissPanel(); // Close the controls first and start the Mage's conversation separately
                 Check(!g.LessonComplete&&!g.DialogueOpen,"Closing controls does not skip the Mage lesson or start automatic speech");
                 CompanionGuidanceChecks.Spring(g);
                 CompleteSpringGreeting(g);
@@ -102,7 +102,7 @@ public static class SeasonIntegrationChecks
                 Check(!SummerPortalBridge.GateAllowsEntry(g, gate.position, gate.position), "Locked Spring gate blocks entry");
                 CheckOverlay(g); Capture("SpringInterface");
                 for (int i = 0; i < 3; i++) { Set(g, "target", 5 + i);typeof(SpringGuide).GetProperty("DialogueOpen").SetValue(g,true);Call(g,"LateUpdate");CheckOverlay(g); Call(g, "Continue"); }
-                // Read the active claim mapping so wording/claim changes do not leave stale test answers.
+                // Read the answer from the current question so edits do not break the test
                 var truth=(bool[])typeof(SpringGuide).GetField("truth",Private).GetValue(g);
                 for (int i=0;i<3;i++)
                 {
@@ -189,8 +189,8 @@ public static class SeasonIntegrationChecks
             else if(stage==7){Capture("WinterEntrance");Advance(8);}
             else if(stage>=8)
             {
-                // LoadChapter activates its scene before restoring the in-memory chapter.
-                // Wall-clock delays cannot replace waiting for that operation to finish.
+                // LoadChapter opens the scene before it restores progress for that chapter
+                // Wait for the restore to finish instead of guessing how long it takes
                 var session=AmbrosJourney.Journey.JourneySession.Instance;
                 if(session&&(bool)JourneyLoading.GetValue(session))return;
                 if(AmbrosJourney.Journey.Editor.JourneyPlayChecks.Step(stage-8))Finish(true,"All four seasons, both Winter bosses, menus, current-run chapter revisits, artifacts, certificate and reset passed.");
@@ -243,7 +243,7 @@ public static class SeasonIntegrationChecks
         bool modalWasActive=modal&&modal.activeSelf;
         try
         {
-            // Exercise the actual controller physics methods without advancing the player's position.
+            // Run the real movement checks without moving the player from this spot
             owner.SetValue(actor,null);body.linearVelocity=Vector2.zero;field.SetValue(actor,Vector2.right);
             Call(actor,"FixedUpdate");Check(body.linearVelocity.x>0&&body.linearVelocity.x<speed,"Movement accelerates without snapping: velocity="+body.linearVelocity+", blocked="+AmbrosJourney.Journey.JourneySession.Blocked+", fixed dt="+Time.fixedDeltaTime);
             for(int i=0;i<20;i++)Call(actor,"FixedUpdate");Check(Mathf.Abs(body.linearVelocity.x-speed)<.001f,"Movement reaches intended speed");
@@ -270,7 +270,7 @@ public static class SeasonIntegrationChecks
         {
             var camera=Camera.main;if(!camera)camera=UnityEngine.Object.FindAnyObjectByType<Camera>();Check(camera,"Screenshot camera");
             var canvases=UnityEngine.Object.FindObjectsByType<Canvas>();var modes=canvases.Select(c=>c.renderMode).ToArray();var cameras=canvases.Select(c=>c.worldCamera).ToArray();var planes=canvases.Select(c=>c.planeDistance).ToArray();var orders=canvases.Select(c=>c.sortingOrder).ToArray();
-            // Lift UI above world sprites while preserving the overlay stack (veil < HUD < dialogs).
+            // Keep the HUD above the fade and the dialogue above the HUD
             var rankedOrders=orders.Distinct().OrderBy(order=>order).ToArray();
             var visibility=UnityEngine.Object.FindAnyObjectByType<CaveVisibility>();
             var follow=camera.GetComponents<MonoBehaviour>().FirstOrDefault(b=>b is SpringCamera||b is SummerCamera||b is FallCamera||b is WinterCamera);
@@ -280,7 +280,7 @@ public static class SeasonIntegrationChecks
             try
             {
                 camera.targetTexture=rt;camera.aspect=(float)size.x/size.y;
-                if(follow)Call(follow,"LateUpdate"); // Use gameplay framing for the requested viewport.
+                if(follow)Call(follow,"LateUpdate"); // Use the normal game camera for this screen size
                 foreach(var canvas in canvases){canvas.renderMode=RenderMode.ScreenSpaceCamera;canvas.worldCamera=camera;canvas.planeDistance=1;canvas.sortingOrder=30000+Array.IndexOf(rankedOrders,canvas.sortingOrder);}
                 if(visibility)Call(visibility,"LateUpdate");
                 Canvas.ForceUpdateCanvases();if(overlay)Call(overlay,"LateUpdate");Canvas.ForceUpdateCanvases();

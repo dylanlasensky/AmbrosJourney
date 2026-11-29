@@ -1,9 +1,9 @@
-// Defines Summer lesson questions, prerequisites, scores and retry state.
+// Track Summer questions, scores and which lessons the player can retry
 using System;
 
 namespace AmbrosJourney.Summer
 {
-    // Serializable lesson state. JourneySession checkpoints it without depending on Unity types.
+    // Store lesson progress as plain data so JourneySession can keep a checkpoint
     [Serializable]
     public sealed class SummerProgress
     {

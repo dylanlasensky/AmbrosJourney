@@ -1,4 +1,4 @@
-// Follows the Spring player and keeps the view within the level bounds.
+// Follow the player without showing anything beyond the Spring map
 using UnityEngine;
 public class SpringCamera : MonoBehaviour
 {

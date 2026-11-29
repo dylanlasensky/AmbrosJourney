@@ -1,4 +1,4 @@
-// Builds Winter scenery, actors, collision and navigable routes.
+// Build the Winter map and place the scenery around its walking routes
 using System;
 using System.Collections.Generic;
 using TMPro;
@@ -16,7 +16,7 @@ namespace AmbrosJourney.Winter
         public float pixelsPerUnit = 32;
         public Vector2 pivot = new Vector2(.5f, 0);
     }
-    // Both Winter.unity and the portal's Resources prefab use this same world definition.
+    // The Winter scene and the portal prefab use the same map layout
     public sealed class WinterWorld : MonoBehaviour
     {
         public WinterArtwork[] artwork;
@@ -47,7 +47,7 @@ namespace AmbrosJourney.Winter
         {
             var o = ObjectAt(label, p); o.transform.localScale = Vector3.one * scale;
             var r = o.AddComponent<SpriteRenderer>(); r.sprite = Art(art);
-            // Distinct texture materials avoid SRP batching different runtime sprites with one texture.
+            // Give each texture its own material so Unity uses the correct sprite art
             if (!spriteMaterials.TryGetValue(r.sprite.texture, out var material))
             { material = new Material(pixelMaterial); material.mainTexture = r.sprite.texture; spriteMaterials.Add(r.sprite.texture, material); }
             r.sharedMaterial = material; r.sortingOrder = 100 - Mathf.RoundToInt(p.y * 10); return r;
@@ -73,7 +73,7 @@ namespace AmbrosJourney.Winter
         public static readonly Vector2 CaveMin=new Vector2(90,-34),CaveMax=new Vector2(150,36);
         public static readonly Vector2 CaveSpawn=new Vector2(100,-26),Entrance=new Vector2(24,27),BossPosition=new Vector2(134,25);
         public static readonly Vector2 ArrivalGuide=WinterLevel.Spawn+new Vector2(3,0),CaveGuide=Entrance+new Vector2(-2.5f,-2.5f),WardenPosition=Entrance+new Vector2(0,-3.5f);
-        // Old saves may stand behind the ridge that is now blocked. Keep valid locations exact.
+        // Only move a restored player if their old spot is now behind the ridge
         public static Vector2 ConstrainOutdoorCheckpoint(Vector2 position)
         {return position.y>Entrance.y-1.45f&&(Mathf.Abs(position.x-Entrance.x)>1.2f||position.y>Entrance.y+.25f)?Entrance+Vector2.down*3:position;}
         public static readonly Vector2[] MissionPositions={new Vector2(-26,-6),new Vector2(23,7),new Vector2(103,10)};
@@ -86,7 +86,7 @@ namespace AmbrosJourney.Winter
             Outdoors=new GameObject("Frostveil / outdoor map");Outdoors.transform.SetParent(transform);region=Outdoors.transform;
             var floor=Map("Snow meadow",-1000);var path=Map("Lantern trail",-990);var snow=Tile("SnowGround");var snowDetail=snow;var dirt=Tile("Path");
             var rng=new System.Random(40126);for(int y=-34;y<=36;y++)for(int x=-40;x<=40;x++)floor.SetTile(new Vector3Int(x,y,0),rng.Next(30)==0?snowDetail:snow);
-            // A snow skirt continues the landscape beyond the walkable boundary.
+            // Extend the snow past the edge of the walking area
             for(int y=-38;y<=40;y++)for(int x=-44;x<=44;x++)if(x<-40||x>40||y<-34||y>36)floor.SetTile(new Vector3Int(x,y,0),snow);
             for(int i=1;i<trail.Length;i++)Trail(path,dirt,trail[i-1],trail[i],1);
             Block("West edge",new Vector2(-41,1),new Vector2(1,72));Block("East edge",new Vector2(41,1),new Vector2(1,72));Block("North edge",new Vector2(0,37),new Vector2(83,1));Block("South edge",new Vector2(0,-35),new Vector2(83,1));
@@ -98,8 +98,8 @@ namespace AmbrosJourney.Winter
             level.caveEntrance=ObjectAt("Enter Echo Cavern",Entrance).transform;
             Visual("Frostveil mountain ridge / integrated cave","MountainRidge",Entrance+Vector2.down*1.5f).sortingOrder=-500;
             Block("Mountain west shoulder",new Vector2(15,30),new Vector2(14,7));Block("Mountain east shoulder",new Vector2(34,30),new Vector2(14,7));Block("Mountain upper wall",new Vector2(24,33),new Vector2(32,1));
-            // A continuous ridge frontage prevents circling behind the cave artwork.
-            // Keep a three-unit doorway open, with a solid back wall behind its trigger.
+            // Block the front of the ridge so the player cannot walk behind the cave
+            // Leave three units for the doorway and put the wall behind its trigger
             Block("Ridge west frontage",new Vector2(-9.25f,31.75f),new Vector2(63.5f,11.5f));
             Block("Ridge east frontage",new Vector2(33.25f,31.75f),new Vector2(15.5f,11.5f));
             Block("Cave doorway back wall",new Vector2(24,29.2f),new Vector2(3,3));
@@ -115,7 +115,7 @@ namespace AmbrosJourney.Winter
             var seal=Visual("Three-seal frozen barrier","Barrier",new Vector2(134,16));seal.transform.localScale=new Vector3(9,1.3f,1);seal.gameObject.AddComponent<BoxCollider2D>();level.arenaSeal=seal.gameObject;
             level.shields=new SpriteRenderer[0];
             level.winterGate=Visual("Winter crest","Ward",new Vector2(140,30),2).transform;
-            level.exitSeal=ObjectAt("Crest ward",new Vector2(140,29)); // Interaction is gated by progress; no invisible collision.
+            level.exitSeal=ObjectAt("Crest ward",new Vector2(140,29)); // Check player progress here so the entrance needs no invisible wall
             region=null;
             level.player=Actor("Ambros","AmbrosIdle",4,WinterLevel.Spawn,"AmbrosAttack",5);level.player.isPlayer=true;level.player.walk=Frames("AmbrosWalk",8);
             var body=level.player.gameObject.AddComponent<Rigidbody2D>();body.gravityScale=0;body.freezeRotation=true;body.interpolation=RigidbodyInterpolation2D.Interpolate;body.collisionDetectionMode=CollisionDetectionMode2D.Continuous;
@@ -135,7 +135,7 @@ namespace AmbrosJourney.Winter
         {
             var outside=region;
             region=ObjectAt("Snowy woodland clearing",Vector2.zero).transform;
-            // Two loose groups frame a walkable snowy gap where the frozen lake used to be.
+            // Leave a path between the two groups of trees where the frozen lake used to be
             foreach(var p in new[]{new Vector2(-6,4),new Vector2(-2,6),new Vector2(2,4),new Vector2(-6,-3),new Vector2(-2,-5),new Vector2(2,-3)})SnowFir(p);
             Visual("Snowbank","Rock",new Vector2(-5,5),.7f);Visual("Snowbank","Bush",new Vector2(1,-5),.7f);
             region=outside;
@@ -160,13 +160,13 @@ namespace AmbrosJourney.Winter
         public static readonly Vector2[] CaveLanterns={new Vector2(108,-24),new Vector2(126,-19),new Vector2(119,-5),new Vector2(104,1),new Vector2(135,8),new Vector2(135,21)};
         void BuildCave()
         {
-            // Four chambers joined by bent passages; the west archive is a meaningful detour.
+            // Link four rooms with winding passages and put the archive off to the west
             var rooms=new[]{new RectInt(95,-31,16,13),new RectInt(117,-18,23,17),new RectInt(96,3,17,15),BossChamber};
             var passages=new[]{new RectInt(106,-26,24,5),new RectInt(124,-24,5,18),new RectInt(102,-7,24,5),new RectInt(102,-5,5,13),new RectInt(131,-3,7,26)};
             var floor=Map("Cavern stone",-1000);var walls=Map("Faceted ice walls",-900);var stone=Tile("CaveFloor");stone.color=new Color(.68f,.80f,1);var ice=Tile("CaveWall");ice.color=new Color(.72f,.86f,1);
             var cells=new HashSet<Vector2Int>();foreach(var r in rooms)foreach(var p in r.allPositionsWithin)cells.Add(p);foreach(var r in passages)foreach(var p in r.allPositionsWithin)cells.Add(p);
             foreach(var p in cells)floor.SetTile(new Vector3Int(p.x,p.y,0),stone);
-            // Sparse mineral debris keeps the central walking routes clear.
+            // Leave the main routes open by keeping the loose rocks out of the way
             foreach(var p in new[]{new Vector2(97,-29),new Vector2(108,-29),new Vector2(119,-16),new Vector2(137,-15),new Vector2(98,16),new Vector2(110,16),new Vector2(125,31),new Vector2(143,23)}){var v=Visual("Frosted cave boulder","Rock",p,.65f);v.color=new Color(.65f,.8f,1);}
             var boundary=new HashSet<Vector2Int>();foreach(var p in cells)foreach(var d in new[]{Vector2Int.up,Vector2Int.down,Vector2Int.left,Vector2Int.right})if(!cells.Contains(p+d))boundary.Add(p+d);
             foreach(var p in boundary){walls.SetTile(new Vector3Int(p.x,p.y,0),ice);Block("Cavern wall",(Vector2)p+Vector2.one*.5f,Vector2.one);}

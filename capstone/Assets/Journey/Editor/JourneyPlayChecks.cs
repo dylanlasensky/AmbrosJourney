@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for journey play.
+// Play through the game in the editor to check progress across seasons
 #if UNITY_EDITOR
 using System;
 using System.IO;
@@ -29,7 +29,7 @@ namespace AmbrosJourney.Journey.Editor
             var session=JourneySession.Instance;Check(session,"Session exists");
             if(stage==0)
             {
-                // Isolate simulated keys from hardware state in a background Editor.
+                // Give the test its own keyboard so real key presses cannot affect it
                 testKeyboard=InputSystem.AddDevice<Keyboard>();testKeyboard.MakeCurrent();
                 var winter=UnityEngine.Object.FindAnyObjectByType<WinterLevel>();Check(winter.Progress.Complete&&winter.Progress.WinterComplete,"Both Winter bosses complete");
                 JourneySession.ApplyPerformance();double refresh=Screen.currentResolution.refreshRateRatio.value;double limit=QualitySettings.vSyncCount>0?refresh/QualitySettings.vSyncCount:Application.targetFrameRate;Check(limit<=60.01&&!Application.runInBackground,"Rendering limited to at most 60 FPS; background execution off");Application.runInBackground=true;
@@ -82,7 +82,7 @@ namespace AmbrosJourney.Journey.Editor
                 UI.GetComponentInChildren<TMP_InputField>().text="Zoë Explorer";Click("Settings");Inspect();Check(UI.transform.Find("Guidance status").GetComponent<TMP_Text>().text=="Trail guidance: always on","Settings explain continuous guidance");Check(!UI.transform.Find("Guidance status").GetComponent<UnityEngine.UI.Button>(),"Guidance has no ineffective toggle");SeasonIntegrationChecks.Capture("MenuSettings");Click("Back");Check(UI.GetComponentInChildren<TMP_InputField>().text=="Zoë Explorer","Settings retains draft explorer name");SeasonIntegrationChecks.Capture("NewJourneyMenu");
                 var input=UI.GetComponentInChildren<TMP_InputField>();input.text=" ";session.NewJourney();Check(!session.Data.started,"Blank name rejected");
                 UI.GetComponentInChildren<TMP_InputField>().text="Zoë Explorer";var opening=UnityEngine.Object.FindAnyObjectByType<OpeningCinematic>();Check(Resources.Load<UnityEngine.Video.VideoClip>("Journey/Intro"),"Supplied original intro is included");Click("New Journey");Check(session.Data.started&&session.Data.playerName=="Zoë Explorer","Named journey starts with continuous guidance");
-                // Playback has its own checks; advance the clip to keep this progression suite focused.
+                // Skip ahead in the video here because playback has its own tests
                 opening.GetType().GetMethod("Finished",Private).Invoke(opening,new object[]{null});
             }
             else if(stage==13)

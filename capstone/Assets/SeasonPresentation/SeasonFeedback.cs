@@ -1,4 +1,4 @@
-// Displays consistent answer feedback and encounter effects across seasons.
+// Show answer feedback and boss effects across the seasons
 using UnityEngine;
 namespace AmbrosJourney.Presentation
 {
@@ -8,7 +8,7 @@ namespace AmbrosJourney.Presentation
         SpriteRenderer[] sparks;
         Vector3[] origins,velocity;
         float born;
-        // Displays consistent answer feedback and encounter effects across seasons.
+        // Give each season the same way to show the result of an answer
         public static void Burst(Vector2 position,Color color,int count=14)
         {
             var host=new GameObject("Lesson sparkle");host.transform.position=position;var effect=host.AddComponent<SeasonFeedback>();effect.Initialize(color,count);

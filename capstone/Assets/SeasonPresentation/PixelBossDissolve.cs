@@ -1,11 +1,11 @@
-// Breaks a defeated boss sprite into animated pixel fragments.
+// Break a defeated boss into small moving pieces
 using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 namespace AmbrosJourney.Presentation
 {
-    // Texture-backed chunks preserve each boss silhouette, then collapse from top to bottom.
+    // Use pieces of the boss sprite so it keeps its shape before it falls apart
     public sealed class PixelBossDissolve : MonoBehaviour
     {
         readonly List<GameObject> dust=new List<GameObject>();
@@ -30,8 +30,8 @@ namespace AmbrosJourney.Presentation
             var origins=new List<Vector3>();var velocities=new List<Vector3>();var releaseTimes=new List<float>();var lifetimes=new List<float>();var spins=new List<float>();var renderers=new List<SpriteRenderer>();
             var random=new System.Random(40);
             Rect region=sprite.textureRect;Color32[] pixels=sprite.texture.GetPixels32();const int cell=12;
-            // Texture-backed fragments initially reconstruct the exact boss. Each chunk then leaves
-            // the silhouette individually: top details first, followed by the collapsing body.
+            // Start with every piece in its original spot on the boss
+            // Drop the pieces at the top first and let the body follow
             for(int y=0;y<(int)region.height;y+=cell)for(int x=0;x<(int)region.width;x+=cell)
             {
                 int width=Mathf.Min(cell,(int)region.width-x),height=Mathf.Min(cell,(int)region.height-y);bool solid=false;

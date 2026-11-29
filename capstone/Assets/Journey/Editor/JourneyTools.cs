@@ -1,4 +1,4 @@
-// Prepares the connected journey entry scenes and removes the retired opening route.
+// Set up the starting scenes and remove the old opening route
 #if UNITY_EDITOR
 using UnityEditor;
 using UnityEngine;
@@ -7,7 +7,7 @@ namespace AmbrosJourney.Journey.Editor
     public static class JourneyTools
     {
         [MenuItem("Capstone/Journey/Prepare Art and Player")]
-        // Editor entry points keep preparation and checks outside normal player execution.
+        // Run these setup steps from the editor before playing
         public static void Prepare()
         {
             RemoveRetiredOpening();

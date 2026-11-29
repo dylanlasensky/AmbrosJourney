@@ -1,9 +1,9 @@
-// Draws the icicle-edged notice frame retained for compatible presentation tooling.
+// Draw the ice border used by the older notice tools
 using UnityEngine;
 
 namespace AmbrosJourney.Presentation
 {
-    // Small pixel-shaped ice facets, drawn directly in the existing uGUI panel.
+    // Draw the ice shapes directly on the existing panel
     [RequireComponent(typeof(CanvasRenderer))]
     public sealed class FrostNoticeFrame : UnityEngine.UI.Graphic
     {

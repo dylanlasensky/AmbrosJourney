@@ -1,10 +1,10 @@
-// Assembles a portal from pixel fragments before enabling its completed appearance.
+// Build the portal from small pieces before showing the finished sprite
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 namespace AmbrosJourney.Presentation
 {
-    // Rebuild the actual portal art in square chunks, from its foundation upward.
+    // Start with the bottom row of the portal artwork and work up
     public sealed class PixelPortalReveal : MonoBehaviour
     {
         public Transform Portal {get;private set;}

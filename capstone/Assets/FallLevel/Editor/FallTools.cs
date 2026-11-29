@@ -1,4 +1,4 @@
-// Provides explicit Editor commands for preparing, opening and validating Fall.
+// Open, set up or check the Fall level from the Unity editor
 #if UNITY_EDITOR
 using System;
 using System.IO;
@@ -16,7 +16,7 @@ namespace AmbrosJourney.Fall.Editor
     {
         const string Root="Assets/FallLevel";
         public const string ScenePath=Root+"/Fall.unity";
-        // Editor entry points keep preparation and checks outside normal player execution.
+        // Leave unsaved scenes alone and only switch scenes outside Play mode
         static bool CanChangeScene()
         {
             if(EditorApplication.isPlayingOrWillChangePlaymode)return false;

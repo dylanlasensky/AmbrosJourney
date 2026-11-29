@@ -1,10 +1,10 @@
-// Copies the original cinematic files into Web StreamingAssets after a successful build.
+// Copy the original videos into StreamingAssets after the web build finishes
 #if UNITY_EDITOR
 using System.IO;
 using UnityEditor;
 using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
-// Unity Web does not support embedded VideoClips; package the team's original MP4s as URLs.
+// The web player needs file URLs to play the original MP4 videos
 public sealed class JourneyWebVideoBuild : IPostprocessBuildWithReport
 {
     public int callbackOrder=>100;

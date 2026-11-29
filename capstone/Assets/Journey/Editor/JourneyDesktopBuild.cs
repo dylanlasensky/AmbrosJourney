@@ -1,4 +1,4 @@
-// Builds release desktop players from the same entry scenes used by the Web export.
+// Build the desktop game from the same starting scenes as the web version
 #if UNITY_EDITOR
 using System;
 using System.IO;
@@ -31,7 +31,7 @@ namespace AmbrosJourney.Journey.Editor
                 throw new BuildFailedException("Output must end with " + Path.GetExtension(playerName) + ".");
             string folder = Path.GetDirectoryName(output);
             string project = Path.GetFullPath(".");
-            // Refuse project/asset locations and populated destinations so another export cannot be overwritten.
+            // Build into an empty output folder away from project files and the drive root
             if (folder == Path.GetPathRoot(folder) || folder == project || new[] { "Assets", "Packages", "ProjectSettings", "Library" }.Any(name => folder.Equals(Path.Combine(project, name), StringComparison.OrdinalIgnoreCase) || folder.StartsWith(Path.Combine(project, name) + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase)))
                 throw new BuildFailedException("Choose a separate desktop output directory.");
             if (Directory.Exists(folder) && Directory.EnumerateFileSystemEntries(folder).Any())

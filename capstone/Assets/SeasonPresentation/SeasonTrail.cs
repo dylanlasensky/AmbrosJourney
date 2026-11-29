@@ -1,9 +1,9 @@
-// Coordinates trail rendering for the active season and its current objective.
+// Track the player's path so companions have a safe route to follow
 using System.Collections.Generic;
 using UnityEngine;
 namespace AmbrosJourney.Presentation
 {
-    // A safe breadcrumb spine with individual spacing and gentle lateral wandering.
+    // Give each companion a little space to either side of the player's path
     public sealed class SeasonTrail
     {
         readonly List<Vector2> points=new List<Vector2>();
@@ -26,14 +26,14 @@ namespace AmbrosJourney.Presentation
             bool resting=Time.time-lastMoved>1.1f;
             if(Time.time<nextFormation[slot]&&resting==wasResting[slot])return formation[slot];
             wasResting[slot]=resting;
-            // Different resting rhythms avoid synchronized orbiting and constant foot shuffling.
+            // Let companions settle at different times so they stop shuffling in place
             nextFormation[slot]=Time.time+(resting?2.8f+(slot%3)*.7f:.25f);
             float angle=(slot*137.508f+(resting?Mathf.Floor(Time.time/(7+slot)) * 19:0))*Mathf.Deg2Rad;
             float radius=1.75f+(slot%3)*.48f;
             Vector2 offset=latest+new Vector2(Mathf.Cos(angle),Mathf.Sin(angle))*radius;
             if(SeasonNavigation.ClearSegment(latest,offset)&&SeasonNavigation.ClearSegment(current,offset))
                 return formation[slot]=offset;
-            // Around corners retain a safe breadcrumb target; never cut through a bank or house.
+            // Follow a point on the trail around corners to avoid cutting through a bank or house
             var center=Behind(1.1f+slot*.55f);
             if(SeasonNavigation.ClearSegment(current,center))return formation[slot]=center;
             for(float distance=0;distance<12;distance+=.7f)

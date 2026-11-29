@@ -1,4 +1,4 @@
-// Lays out the earned certificate and its download/exit actions with the game font.
+// Show the earned certificate with options to download it or return to the game
 using System;
 using TMPro;
 using UnityEngine;
@@ -7,7 +7,7 @@ namespace AmbrosJourney.Journey
 {
     public static class JourneyCertificateView
     {
-        // Lays out the earned certificate and its download/exit actions with the game font.
+        // Use the game font for the certificate and its buttons
         public static RectTransform Draw(JourneyUI ui,JourneyData data,float scale)
         {
             var page=new GameObject("Personalized certificate",typeof(RectTransform));page.transform.SetParent(ui.Root,false);

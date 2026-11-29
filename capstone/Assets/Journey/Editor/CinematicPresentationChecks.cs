@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for cinematic presentation.
+// Test how the movie fits the screen and handles fullscreen playback
 #if UNITY_EDITOR
 using System;
 using System.IO;
@@ -44,7 +44,7 @@ public static class CinematicPresentationChecks
                 "Film must remain above the world independently of its cameras");
             var picture = host.GetComponentInChildren<RawImage>(true);
             var present = typeof(JourneyVideoScreen).GetMethod("PresentFrame", BindingFlags.NonPublic | BindingFlags.Instance);
-            // WorldSpace permits deterministic viewport sizes without changing the user's display.
+            // Use a world space canvas to test different screen sizes on the same display
             screen.Canvas.renderMode = RenderMode.WorldSpace;
             var viewport = host.GetComponent<RectTransform>();
             foreach (var size in new[] {new Vector2(1280,720), new Vector2(2560,1600), new Vector2(720,1280), new Vector2(1024,768), new Vector2(1280,720)})

@@ -1,8 +1,8 @@
-// Fades between chapters while blocking competing input and portal entries.
+// Fade between seasons and block extra inputs until the new scene is ready
 using UnityEngine;
 namespace AmbrosJourney.Presentation
 {
-    // Lives on the persistent fade overlay, covering both source and destination scenes.
+    // Keep the fade on screen while the old scene closes and the new one opens
     public sealed class SeasonTransition : MonoBehaviour
     {
         static int overlays;

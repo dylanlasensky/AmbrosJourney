@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for moonbranch polish.
+// Check the compass arrow and how the party spreads out
 #if UNITY_EDITOR
 using System;
 using System.Linq;
@@ -47,7 +47,7 @@ namespace AmbrosJourney.Journey.Editor
             InputSystem.QueueStateEvent(Keyboard.current,new KeyboardState(Key.Escape));InputSystem.Update();Call(session,"Update");
             Check(!session.Paused&&!AudioListener.pause&&Time.timeScale==1,"Escape dismisses artifact panel");
             InputSystem.QueueStateEvent(Keyboard.current,new KeyboardState());InputSystem.Update();
-            // A clear synthetic space proves party slots occupy multiple sides instead of a train.
+            // Use open ground to check that companions spread out on both sides
             var trail=new SeasonTrail();var origin=new Vector2(-500,-500);trail.Record(origin);
             var positions=Enumerable.Range(1,5).Select(i=>trail.Formation(i,origin)).ToArray();
             Check(positions.All(p=>Vector2.Distance(origin,p)<3.1f),"All companions stay close to leader");
