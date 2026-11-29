@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for companion movement.
+// Check how companions follow the player around obstacles
 #if UNITY_EDITOR
 using System;
 using System.Collections.Generic;
@@ -65,7 +65,7 @@ namespace AmbrosJourney.Journey.Editor
                     if(phase==0)
                     {
                         Directory.CreateDirectory("Logs/SeasonChecks");SeasonIntegrationChecks.Capture("CompanionsResting");
-                        // A restored checkpoint across the river must relocate the party safely.
+                        // Restoring a spot across the river should put the whole party on safe ground
                         Vector2 destination=new Vector2(27,26);level.player.transform.position=destination;level.player.GetComponent<Rigidbody2D>().position=destination;
                         phase=2;settledAt=Time.time+3;return;
                     }

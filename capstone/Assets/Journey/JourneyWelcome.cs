@@ -1,11 +1,11 @@
-// Shows the AI-content disclaimer before handing off to the opening video.
+// Show the note about AI artwork before the opening video starts
 using System;
 using TMPro;
 using UnityEngine;
 
 namespace AmbrosJourney.Journey
 {
-    // Pixel key diagrams are live uGUI artwork, using the same font and book as Pause.
+    // Draw the key icons with the same font and book layout as the pause menu
     public static class JourneyWelcome
     {
         static readonly Color Ink=new Color(.22f,.26f,.20f),Muted=new Color(.43f,.40f,.30f);
@@ -48,7 +48,7 @@ namespace AmbrosJourney.Journey
         }
         static void Key(JourneyUI ui,string label,float x,float y,float w,float h,int arrow=-1)
         {
-            // Stepped corners, a raised face and a thick lower edge form a pixel keycap.
+            // Give each key a raised face and a thick bottom edge
             Paint(ui,"Key shadow "+label,new Rect(x+3,y+5,w,h),Shadow);
             Paint(ui,"Key outline "+label,new Rect(x+3,y,w-6,h),Edge);
             Paint(ui,"Key outline sides "+label,new Rect(x,y+3,w,h-6),Edge);

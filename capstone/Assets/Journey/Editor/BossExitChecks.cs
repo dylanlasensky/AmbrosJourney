@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for boss exit.
+// Check that each boss exit opens at the right time
 #if UNITY_EDITOR
 using System;
 using System.IO;
@@ -118,7 +118,7 @@ public static class BossExitChecks
             else if(stage==16)
             {
                 var l=Find<WinterLevel>();Check(l.Progress.InCave,"Winter portal automatically enters cave");Check(!seq.Home.Ready&&!seq.Home.Portal.gameObject.activeSelf,"No home portal before certificate exit");
-                // Finish the existing final activities through grading data; preserve the existing final reward.
+                // Use the game's grading rules to finish the final activities and reach the reward
                 l.Progress.Studied[2]=true;l.Progress.Steps[2]=WinterContent.Missions[2].Length;l.Progress.BeginBoss();
                 Move(WinterWorld.BossPosition+Vector2.down*4);l.Interact(4);Next(l);
                 foreach(var q in WinterContent.Final)
@@ -183,7 +183,7 @@ public static class BossExitChecks
                     return;
                 }
                 var menuUI=session.GetComponentInChildren<JourneyUI>();var draft=menuUI.GetComponentInChildren<TMPro.TMP_InputField>();
-                if(!draft)return; // Intro must finish building its menu after the scene transition.
+                if(!draft)return; // Wait for the opening menu to load before checking the name field
                 Check(session.Data.outroSeen&&session.Data.finished&&!session.Data.started,"Home portal finishes the final video and keeps only the earned certificate available");Check(!menuUI.transform.Find("Continue"),"Completed main menu has no Continue action");
                 Check(session.Data.playerName==certificateName&&session.Data.completedOn==certificateDate,"Completion menu retains the earned certificate identity");
                 draft.text="Next Explorer";

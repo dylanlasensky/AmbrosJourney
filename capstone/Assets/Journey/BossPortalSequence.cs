@@ -1,4 +1,4 @@
-// Sequences boss dissolution and gated exits, retaining Winter's natural cave doorway.
+// Play the boss defeat effect before opening the exit
 using System.Collections;
 using UnityEngine;
 using AmbrosJourney.Audio;
@@ -8,7 +8,7 @@ using AmbrosJourney.Fall;
 using AmbrosJourney.Winter;
 namespace AmbrosJourney.Journey
 {
-    // One shared victory sequence; lesson/scoring rules remain in each original level.
+    // Each level decides when the player wins and then starts this shared effect
     public sealed class BossPortalSequence : MonoBehaviour
     {
         public static bool Busy {get;private set;}
@@ -29,14 +29,14 @@ namespace AmbrosJourney.Journey
             else
             {
                 boss=winter.winterGuardian.gameObject;portal=winter.caveEntrance;
-                // Winter uses its existing natural cave doorway, without an added portal sprite.
+                // Winter already has a cave entrance so it can skip the portal sprite
                 RemoveFlags(winter.shields);winter.shields=new SpriteRenderer[0];
                 winter.winterGate.position=WinterWorld.BossPosition+new Vector2(5,-1);
                 art.Portal(winter.winterGate,4);
                 foreach(var label in winter.winterGate.GetComponentsInChildren<SeasonWorldLabel>(true))label.Caption="HOME / WALK THROUGH";
                 Home=gameObject.AddComponent<PixelPortalReveal>();Home.Initialize(winter.winterGate,JourneySession.Instance.Data.homePortalOpened);
             }
-            // Move standalone destination captions under their portal so they appear together.
+            // Attach each destination label to its portal so they appear together
             string caption=chapter==2?"FALL / PROMPT ENGINEERING":chapter==3?"WINTER / VERIFICATION":chapter==4?"ECHO CAVERN / WALK INSIDE":null;
             if(caption!=null)foreach(var label in FindObjectsByType<SeasonWorldLabel>(FindObjectsInactive.Include))
                 if(label.gameObject.scene==gameObject.scene&&label.Caption==caption){label.transform.SetParent(portal,true);var visual=portal.GetComponent<SpriteRenderer>();if(visual)label.transform.position=portal.position+Vector3.up*(visual.bounds.size.y+.4f);}
@@ -81,7 +81,7 @@ namespace AmbrosJourney.Journey
             GameAudio.Play(SoundCue.Dust,.55f);
             Dissolve=gameObject.AddComponent<PixelBossDissolve>();yield return Dissolve.Play(boss.GetComponent<SpriteRenderer>());
             boss.SetActive(false);
-            if(winter)Exit.SetReady(true); // Keep the natural cave; no portal-building effect here.
+            if(winter)Exit.SetReady(true); // Skip the portal animation at the cave entrance
             else{GameAudio.Play(SoundCue.Portal,.6f);yield return Exit.Assemble();}
             if(spring)spring.ExitBarrier.SetActive(false);
             RestoreCamera();finished=true;running=false;Busy=false;JourneySession.Instance?.SetCinematicVisible(false);JourneySession.Instance?.CaptureChapter();

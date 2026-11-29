@@ -1,4 +1,4 @@
-// Builds Fall scenery, actors, collision and navigable routes.
+// Builds the Fall map and sets where players can walk
 using System;
 using System.Collections.Generic;
 using TMPro;
@@ -16,7 +16,7 @@ namespace AmbrosJourney.Fall
         public float pixelsPerUnit = 32;
         public Vector2 pivot = new Vector2(.5f, 0);
     }
-    // Both Fall.unity and the portal's Resources prefab use this same world definition.
+    // The Fall scene and the portal both build their map from here
     public sealed class FallWorld : MonoBehaviour
     {
         public FallArtwork[] artwork;
@@ -44,7 +44,7 @@ namespace AmbrosJourney.Fall
         {
             var o = ObjectAt(label, p); o.transform.localScale = Vector3.one * scale;
             var r = o.AddComponent<SpriteRenderer>(); r.sprite = Art(art);
-            // Distinct texture materials avoid SRP batching different runtime sprites with one texture.
+            // Give each texture its own material so Unity draws the right sprite
             if (!spriteMaterials.TryGetValue(r.sprite.texture, out var material))
             { material = new Material(pixelMaterial); material.mainTexture = r.sprite.texture; spriteMaterials.Add(r.sprite.texture, material); }
             r.sharedMaterial = material; r.sortingOrder = 100 - Mathf.RoundToInt(p.y * 10); return r;
@@ -82,15 +82,15 @@ namespace AmbrosJourney.Fall
             for(int y=-48;y<=44;y++)for(int x=-49;x<=49;x++)ground.SetTile(new Vector3Int(x,y,0),rng.Next(35)==0?flowers:grass);
             for(int i=1;i<trail.Count;i++)Trail(paths,dirt,trail[i-1],trail[i],1);
             Trail(paths,dirt,new Vector2(-29,8),new Vector2(-29,-14),1);Trail(paths,dirt,new Vector2(-29,-14),new Vector2(12,-14),1);Trail(paths,dirt,new Vector2(12,-14),new Vector2(12,-8),1);
-            Trail(paths,dirt,new Vector2(-29,-14),new Vector2(-38,-26),1); // optional outlook branch
+            Trail(paths,dirt,new Vector2(-29,-14),new Vector2(-38,-26),1); // Side trail to the overlook
             for(int y=-30;y<=43;y++)for(int x=-6;x<=-2;x++)
             {
                 bool crossing=Mathf.Abs(y-20)<=2 || Mathf.Abs(y+14)<=2;
                 if(crossing){paths.SetTile(new Vector3Int(x,y,0),dirt);if(y==18||y==22||y==-16||y==-12)Visual("Bridge rail","Crate",new Vector2(x+.5f,y+.5f),.45f);}
                 else {river.SetTile(new Vector3Int(x,y,0),water);Block("River shoreline",new Vector2(x+.5f,y+.5f),Vector2.one);}
             }
-            Hedge(12,-1,31);Hedge(12,37,48); // first passage at x=34
-            Hedge(-2,-1,9);Hedge(-2,15,48); // next passage at x=12
+            Hedge(12,-1,31);Hedge(12,37,48); // Leave the first opening at x = 34
+            Hedge(-2,-1,9);Hedge(-2,15,48); // Leave the next opening at x = 12
             for(int x=-48;x<=48;x+=2)if(Mathf.Abs(x)>3){Visual("Bramble arena perimeter","Rock",new Vector2(x,-34));Block("Arena wall",new Vector2(x,-34),new Vector2(2,1));}
             Block("West boundary",new Vector2(-50,-2),new Vector2(1,95));Block("East boundary",new Vector2(50,-2),new Vector2(1,95));Block("North boundary",new Vector2(0,45),new Vector2(101,1));Block("South boundary",new Vector2(0,-49),new Vector2(101,1));
             for(int i=0;i<480;i++)
@@ -110,7 +110,7 @@ namespace AmbrosJourney.Fall
             Visual("Emberfist's forge","Workbench",new Vector2(-32,29),1.5f);Visual("Forge shelter","Shelter",new Vector2(-34,32),1.3f);
             level.stations=new Transform[3];level.runes=new SpriteRenderer[3];string[] props={"Noticeboard","Noticeboard","Workbench"};
             for(int i=0;i<3;i++){var pos=MissionPositions[i];level.stations[i]=Visual(FallContent.Landmarks[i],props[i],pos,1.5f).transform;SeasonWorldLabel.Attach(level.stations[i],"[E] FIELD NOTE / "+FallContent.Landmarks[i].ToUpper());level.runes[i]=Visual("Prompt rune "+(i+1),"Ward",pos+new Vector2(2,0));level.runes[i].enabled=false;}
-            // Two small harvest stacks beside the orchard; the center trail stays open.
+            // Put the harvest stacks beside the orchard to leave the middle of the trail open
             foreach(var position in new[]{new Vector2(-34,5),new Vector2(-36,5.7f)})Visual("Harvest supplies","Crate",position);
             Visual("Archive shelter","Shelter",new Vector2(24,31),1.6f);
             foreach(var position in new[]{new Vector2(32,-21),new Vector2(34,-22.6f)})Visual("Kiln fuel","Crate",position);
@@ -142,7 +142,7 @@ namespace AmbrosJourney.Fall
         static float SegmentDistance(Vector2 p,Vector2 a,Vector2 b){var v=b-a;return Vector2.Distance(p,a+v*Mathf.Clamp01(Vector2.Dot(p-a,v)/v.sqrMagnitude));}
         static void Trail(Tilemap map,Tile tile,Vector2 a,Vector2 b,int width)
         {int steps=Mathf.Max(1,Mathf.CeilToInt(Vector2.Distance(a,b)*2));for(int i=0;i<=steps;i++){var p=Vector2.Lerp(a,b,(float)i/steps);for(int y=-width;y<=width;y++)for(int x=-width;x<=width;x++)map.SetTile(new Vector3Int(Mathf.RoundToInt(p.x)+x,Mathf.RoundToInt(p.y)+y,0),tile);}}
-        // Breadth-first route on the same physics obstacles that stop the player.
+        // Search the map one step at a time using the same obstacles that block the player
         public static List<Vector2> FindPath(Vector2 from,Vector2 to)
         {
             var start=Vector2Int.RoundToInt(from);var goal=Vector2Int.RoundToInt(to);var queue=new Queue<Vector2Int>();var previous=new Dictionary<Vector2Int,Vector2Int>();queue.Enqueue(start);previous[start]=start;

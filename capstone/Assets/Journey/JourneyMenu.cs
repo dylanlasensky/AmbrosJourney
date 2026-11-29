@@ -1,4 +1,4 @@
-// Builds the landscape main-menu presentation and highlights the player-name entry.
+// Show the main menu and make the name field easy to spot
 using AmbrosJourney.Audio;
 using System;
 using TMPro;
@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace AmbrosJourney.Journey
 {
-    // The painting is artwork only. Every label and action remains accessible, live UI.
+    // The painting is just the background so the labels and buttons still work on their own
     public static class JourneyMenu
     {
         public static readonly Color Cream = new Color(1f, .96f, .84f);
@@ -23,7 +23,7 @@ namespace AmbrosJourney.Journey
             var raw = image.GetComponent<UnityEngine.UI.RawImage>();
             raw.texture = Resources.Load<Texture2D>("Journey/MenuLandscape"); raw.raycastTarget = false;
             image.GetComponent<JourneyMenuBackdrop>().Refresh();
-            // Keep type legible on bright displays without flattening the illustration.
+            // Keep the text readable on bright screens and the background art visible
             var shade = ui.Panel(ui.Root, "Menu shade", new Rect(-640,-360,500,720), new Color(.015f,.025f,.02f,.12f));
             shade.GetComponent<UnityEngine.UI.Image>().raycastTarget = false;
             Text(ui,"Ambros title","AMBROS'",new Rect(-565,-307,435,100),82);
@@ -57,7 +57,7 @@ namespace AmbrosJourney.Journey
             {
                 Frame(ui,new Rect(-562,y,width,height));
                 Diamond(ui,-562,y+height/2,8);
-                // A second inset line evokes the reference's fine gilded frame.
+                // Add a second line inside the border to match the gold frame in the artwork
                 Line(ui,new Rect(-558,y+4,width-8,1),new Color(Gold.r,Gold.g,Gold.b,.45f));
                 Line(ui,new Rect(-558,y+height-5,width-8,1),new Color(Gold.r,Gold.g,Gold.b,.45f));
             }
@@ -91,7 +91,7 @@ namespace AmbrosJourney.Journey
         }
     }
 
-    // Crop instead of stretching. Left alignment preserves the tree behind the menu at 4:3.
+    // Keep the art left aligned so cropping a 4:3 screen leaves the tree in view
     public sealed class JourneyMenuBackdrop : MonoBehaviour
     {
         void OnRectTransformDimensionsChange()=>Refresh();

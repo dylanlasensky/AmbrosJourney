@@ -1,4 +1,4 @@
-// Adds seasonal environmental art, animated water and scene-local landmark dressing.
+// Add seasonal scenery and animate the water around landmarks
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -12,7 +12,7 @@ namespace AmbrosJourney.Journey
         public readonly List<SpriteRenderer> SeasonalDetails=new List<SpriteRenderer>();
         public readonly List<SpriteRenderer> RidgePieces=new List<SpriteRenderer>();
 
-        // Authored little places, rather than random scattering across the playable lawn.
+        // Place decorations together at chosen spots on the map
         void ComposeSeasonalDetails(WinterLevel winter)
         {
             if(season==1)
@@ -68,7 +68,7 @@ namespace AmbrosJourney.Journey
             var sprite=Art("SeasonalDetails",index,width);
             var trails=FindObjectsByType<NaturalTrail>().Where(t=>t.gameObject.scene==gameObject.scene).ToArray();
             var anchor=new Vector2(x,y);
-            // Search only within the authored cluster. Do not drift into an unrelated landmark.
+            // Keep the search near this landmark so props stay together
             foreach(var offset in new[]{Vector2.zero,new Vector2(-1.2f,0),new Vector2(1.2f,0),new Vector2(0,-1.2f),new Vector2(0,1.2f)})
             {
                 var p=anchor+offset;
@@ -77,13 +77,13 @@ namespace AmbrosJourney.Journey
                 var bounds=new Bounds((Vector3)p+sprite.bounds.center,sprite.bounds.size);bounds.Expand(.2f);
                 if(propFootprints.Any(b=>b.Intersects(bounds)))continue;
                 if(original.Any(r=>r&&r.gameObject.activeInHierarchy&&r.sprite&&(r.sprite.name.StartsWith("VillageDetails")||r.sprite.name.StartsWith("UtilityDetails"))&&r.bounds.Intersects(bounds)))continue;
-                // Check the whole base, not merely its centre; otherwise broad props straddle paths/walls.
+                // Check the full width of the prop so it fits beside the path or wall
                 var collisions=Physics2D.OverlapBoxAll(p+Vector2.up*.25f,new Vector2(width+.2f,.7f),0);
                 if(collisions.Any(c=>!c.TryGetComponent<SpriteRenderer>(out var r)||!Tree(r)))continue;
-                // A clear trunk footprint is not enough: a southern canopy can hide the entire prop.
+                // Check tree cover too so branches to the south do not hide the prop
                 foreach(var r in original)if(r&&r.gameObject.activeInHierarchy&&Tree(r)&&
                     (r.bounds.Intersects(bounds)&&r.sortingOrder>100-Mathf.RoundToInt(p.y*10)||collisions.Any(c=>c.gameObject==r.gameObject)))Remove(r.gameObject);
-                // Remove low loose clutter beneath the new authored vignette, leaving trees and missions intact.
+                // Clear small decorations from this spot and keep the trees and lesson objects
                 foreach(var r in original)if(r&&Loose(r)&&!Tree(r)&&bounds.Contains(r.transform.position))Remove(r.gameObject);
                 var obj=new GameObject(label,typeof(SpriteRenderer));obj.transform.SetParent(outside,false);obj.transform.position=p;
                 var renderer=obj.GetComponent<SpriteRenderer>();Skin(renderer,"SeasonalDetails",index,width);
@@ -103,7 +103,7 @@ namespace AmbrosJourney.Journey
         {
             foreach(var portal in original.Where(r=>r&&r.sprite&&r.sprite.texture.name=="SeasonPortals"))
             {
-                if(portal.name=="Daylight exit")continue; // Interior uses its stone floor, not an outdoor dirt trail.
+                if(portal.name=="Daylight exit")continue; // Keep the stone floor inside this doorway
                 Vector2 previous=portal.transform.position,position=previous,connection=previous+Vector2.up*3;
                 switch(portal.name)
                 {
@@ -133,7 +133,7 @@ namespace AmbrosJourney.Journey
         void ComposeRidge(WinterLevel winter)
         {
             foreach(var r in original)if(r&&r.name.Contains("mountain ridge"))Remove(r.gameObject);
-            // All stone lies over the existing blocked mountain shoulders. The five-unit doorway stays open.
+            // Place the rocks on blocked ground and leave five units clear for the doorway
             Ridge("Snowbound western ridge",1,new Vector2(14.8f,28),13);
             Ridge("Snowbound rear ridge",1,new Vector2(24.5f,28.8f),15);
             Ridge("Snowbound eastern ridge",1,new Vector2(34.5f,28.5f),13).flipX=true;
@@ -141,7 +141,7 @@ namespace AmbrosJourney.Journey
             Ridge("Eastern foothill",2,new Vector2(34,26.5f),10);
             var apron=Ridge("Cave snow transition",3,new Vector2(24,24.8f),13);apron.sortingOrder=-985;
             Ridge("Echo Cavern / natural entrance",0,new Vector2(24,26.4f),9);
-            // Replace a ruler-straight row with small mineral veins beside the archive wall.
+            // Group the minerals in small veins along the archive wall
             var crystals=original.Where(r=>r&&r.name=="Archive crystal").ToArray();
             var points=new[]{new Vector2(97.8f,14.8f),new Vector2(99.2f,15.5f),new Vector2(100,14.3f),new Vector2(110,15.5f),new Vector2(111,14.4f)};
             for(int i=0;i<crystals.Length;i++)

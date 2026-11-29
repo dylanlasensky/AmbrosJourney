@@ -1,4 +1,4 @@
-// Prepares the Intro scene and opening assets through explicit Editor commands.
+// Set up the Intro scene and its assets from the editor
 using UnityEngine;
 using UnityEngine.Video;
 using UnityEditor;

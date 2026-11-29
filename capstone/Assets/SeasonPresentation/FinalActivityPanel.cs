@@ -1,4 +1,4 @@
-// Renders and collects responses for the finale's choice, arrangement and matching activities.
+// Show the final activities and record what the player picks, orders or matches
 using AmbrosJourney.Audio;
 using System;
 using System.Collections.Generic;
@@ -11,7 +11,7 @@ using AmbrosJourney.Winter;
 
 namespace AmbrosJourney.Presentation
 {
-    // Uses the existing conversation frame, font sizes and colors. Nothing is graded until Check.
+    // Keep the dialogue style and wait for the player to press Check before grading
     public sealed class FinalActivityPanel : MonoBehaviour
     {
         SeasonOverlay overlay;FinalChallenge challenge;Action<int[]> submitted;

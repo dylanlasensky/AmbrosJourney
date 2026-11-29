@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for winter refinement.
+// Check when the Winter cave opens and how its final encounters work
 #if UNITY_EDITOR
 using System;
 using System.IO;

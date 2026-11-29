@@ -1,9 +1,9 @@
-// Defines Fall lesson questions, prerequisites, scores and retry state.
+// Holds the Fall questions and tracks what the player can try next
 using System;
 
 namespace AmbrosJourney.Fall
 {
-    // Serializable lesson state; missions survive mistakes, retries and chapter revisits.
+    // Keep completed missions when the player misses a question or returns to Fall
     [Serializable]
     public sealed class FallProgress
     {

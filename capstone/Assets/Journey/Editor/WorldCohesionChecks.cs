@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for world cohesion.
+// Check how the scenery fits together across the four maps
 #if UNITY_EDITOR
 using System;
 using System.IO;
@@ -29,7 +29,7 @@ namespace AmbrosJourney.Journey.Editor
                 Capture("Map"+chapter,(min+max)*.5f,Mathf.Max(max.x-min.x,max.y-min.y)*.5f+2,true);
                 foreach(var door in world.Doorsteps)Capture("Door"+chapter+"_"+Mathf.RoundToInt(door.x),door+Vector2.up*2,7,false);
                 Capture("Arrival"+chapter,start,7,false);
-                // Full-map coverage in overlapping views, including quiet corners away from missions.
+                // Overlap the views to cover the whole map including corners away from the lessons
                 for(int y=0;y<3;y++)for(int x=0;x<3;x++)Capture("Survey"+chapter+"_"+x+"_"+y,new Vector2(Mathf.Lerp(min.x+10,max.x-10,x/2f),Mathf.Lerp(min.y+7,max.y-7,y/2f)),12,false);
                 if(winter){winter.World.RestoreRegion(true);Capture("Map4Cave",new Vector2(120,1),37,true);Capture("CaveArchive",WinterWorld.MissionPositions[2],7,false);}
             }

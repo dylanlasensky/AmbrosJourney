@@ -1,9 +1,9 @@
-// Starts the opening/menu sequence when the Intro scene loads.
+// Open the menu and start the intro when the opening scene loads
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Video;
 
-// Name entry -> supplied opening -> loading -> Spring.
+// Ask for a name and play the intro before loading Spring
 [RequireComponent(typeof(VideoPlayer))]
 public class OpeningCinematic : MonoBehaviour
 {
@@ -49,7 +49,7 @@ public class OpeningCinematic : MonoBehaviour
         {
             float alpha=1-Mathf.Clamp01(time/.5f);title.alpha=body.alpha=alpha;yield return null;
         }
-        // The video screen supplies its own black backdrop while the decoder prepares.
+        // The video screen stays black while the movie loads
         PlayOpening();Destroy(host);disclaimer=null;
     }
     IEnumerator FadeOpening()

@@ -1,11 +1,11 @@
-// Builds organic-looking trail geometry from the season's navigation route.
+// Draw a trail that follows the route through the season
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 namespace AmbrosJourney.Presentation
 {
-    // Visual-only trail surface. The authored route and its collision geometry remain authoritative.
-    // A sampled contour replaces square tile edges, with deterministic stones and worn soil.
+    // The trail art leaves the walking route and its colliders alone
+    // Round off the tile edges and keep the stones and worn patches in the same spots
     public sealed class NaturalTrail : MonoBehaviour
     {
         const int Pixels=16, Chunk=16;
@@ -37,7 +37,7 @@ namespace AmbrosJourney.Presentation
                     if(Vector2.Distance(center,a+d*t)<=halfWidth)cells.Add(new Vector2Int(x,y));
                 }
             }
-            // Cell centres are sampled symmetrically; the old spur biased every doorstep to the right.
+            // Sample both sides of each tile so paths meet doorways in the middle
             var host=new GameObject("Landmark approach");host.transform.SetParent(parent,false);host.AddComponent<NaturalTrail>().Build(cells,season,-987);
         }
         public static void Apply(Tilemap map,int season,TileBase fill=null,bool onlyPath=false)
@@ -83,7 +83,7 @@ namespace AmbrosJourney.Presentation
                     int wx=chunk.x*size+px,wy=chunk.y*size+py;float x=(wx+.5f)/Pixels,y=(wy+.5f)/Pixels;
                     float coverage=Coverage(cells,x,y);float edge=.48f+.055f*Mathf.Sin(x*2.3f+y*.8f)+.045f*Mathf.Sin(y*3.1f-x*.6f);
                     float noise=Noise(wx,wy);float alpha=Mathf.Clamp01((coverage-edge)*8+.48f);
-                    // Pixel dither only at the soil/grass boundary: no blurred or tiled square border.
+                    // Mix grass and dirt pixels only along the edge of the trail
                     if(season==4&&y>10){float drift=.5f+.3f*Mathf.Sin(x*.35f+y*.18f)+.25f*Mathf.Sin(y*.7f-x*.21f);alpha*=Mathf.SmoothStep(0,1,Mathf.InverseLerp(.35f,.85f,drift));}
                     if(alpha<=0||alpha<noise)continue;visible=true;
                     float grain=(Noise(wx/3,wy/3)-.5f)*.075f+(noise-.5f)*.025f;

@@ -1,12 +1,12 @@
-// Presents original intro/outro videos consistently in native players and Web builds.
+// Show the intro and ending videos on desktop and in the browser
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Video;
 
 namespace AmbrosJourney.Journey
 {
-    // Present the decoder's own texture. Resizing the browser never replaces a camera target
-    // or stretches a screen-sized RenderTexture that was allocated before fullscreen.
+    // Show the texture straight from the video player
+    // That keeps the movie from stretching when the browser switches to fullscreen
     public sealed class JourneyVideoScreen : MonoBehaviour
     {
         VideoPlayer video;
@@ -72,7 +72,7 @@ namespace AmbrosJourney.Journey
             message.gameObject.SetActive(!string.IsNullOrEmpty(text));
         }
 
-        // Call before handing the screen to another scene/menu, never from generic teardown.
+        // Call this before the next scene or menu takes over the screen
         public void ReturnFocusAfterPlayback()
         {
 #if UNITY_WEBGL && !UNITY_EDITOR
@@ -87,8 +87,8 @@ namespace AmbrosJourney.Journey
             if (backgroundHeld) return;
             backgroundWasEnabled = Application.runInBackground;
             backgroundHeld = true;
-            // itch's fullscreen button is outside the game iframe. Losing keyboard focus
-            // to that visible control must not suspend the video's rendering loop.
+            // The fullscreen button on itch.io sits outside the game window
+            // Keep the video playing when that button gets keyboard focus
             Application.runInBackground = true;
         }
         void RestoreBackgroundPolicy()
@@ -119,7 +119,7 @@ namespace AmbrosJourney.Journey
         void PresentFrame(Texture texture)
         {
             if (!picture || !viewport) return;
-            // The decoder may replace its texture after a browser graphics-context resize.
+            // Get the current video texture again after the browser resizes
             picture.texture = texture;
             picture.enabled = texture && texture.width > 0 && texture.height > 0;
             if (!picture.enabled) return;

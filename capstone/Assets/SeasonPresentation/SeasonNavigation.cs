@@ -1,9 +1,9 @@
-// Finds the current objective and routes seasonal guidance around blocked terrain.
+// Find the next objective and a route around blocked ground
 using System.Collections.Generic;
 using UnityEngine;
 namespace AmbrosJourney.Presentation
 {
-    // A* is bounded to map cells. Queries reuse buffers, and the HUD samples a route five times per second.
+    // Search only inside the map and reuse the same buffers for the five route checks each second
     public sealed class SeasonNavigation
     {
         readonly Vector2 min,max;HashSet<Vector2Int> trailCells;List<Vector2> path;Vector2 goal,lastOrigin,cached,checkedFrom;float nextPlan,nextCheck;
@@ -25,15 +25,15 @@ namespace AmbrosJourney.Presentation
             if(!stale&&path.Count>0&&!ClearSegment(from,path[0]))stale=true;
             if(stale)
             {
-                // Boss artwork can sit on a solid collider. Guide to a reachable interaction
-                // perimeter without changing strict route checks used for walls and seals.
+                // A boss can stand on ground the player cannot enter
+                // Find a spot close enough to talk while keeping walls and seals blocked
                 float approach=Blocked(Vector2Int.RoundToInt(destination))?2.2f:0;
                 path=Search(from,destination,min,max,trailCells,approach);goal=destination;lastOrigin=from;
                 nextPlan=Time.unscaledTime+(path.Count==0?3f:1.5f);RebuildCount++;
             }
             while(path.Count>0&&Vector2.Distance(from,path[0])<.7f&&(path.Count==1||ClearSegment(from,path[1])))path.RemoveAt(0);
             if(path.Count==0)return cached=ClearSegment(from,destination)?destination:from;
-            // Look only a few cells ahead and never cut across a bend in the authored trail.
+            // Look a few tiles ahead and follow the bend in the trail
             int visible=0;
             for(int i=1;i<path.Count&&i<5;i++)
             {

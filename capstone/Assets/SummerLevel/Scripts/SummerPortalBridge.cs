@@ -1,11 +1,11 @@
-// Transfers the completed previous chapter into the scene-local Summer world.
+// Bring the player from Spring into the Summer map
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 namespace AmbrosJourney.Summer
 {
-    // Installs itself at runtime, leaving Spring.unity, SpringGuide.cs and build settings intact.
+    // Set this up when the game runs so Spring and the build settings stay as they are
     public sealed class SummerPortalBridge : MonoBehaviour
     {
         bool transitioning;
@@ -18,7 +18,7 @@ namespace AmbrosJourney.Summer
             var host = new GameObject("Summer portal connector (runtime only)");
             Object.DontDestroyOnLoad(host); host.AddComponent<SummerPortalBridge>();
         }
-        // Optional adapter: Summer also compiles in the team's older checkout without Spring scripts.
+        // Keep the Spring connection optional so older copies can still build Summer on its own
         static bool Flag(MonoBehaviour guide, string property)
         { return guide && guide.GetType().GetProperty(property)?.GetValue(guide) is bool value && value; }
         static Transform Player(MonoBehaviour guide)
@@ -58,8 +58,8 @@ namespace AmbrosJourney.Summer
             var group = overlay.GetComponent<CanvasGroup>();
             for (float t = 0; t < .5f; t += Time.unscaledDeltaTime) { group.alpha = t / .5f; yield return null; }
             group.alpha = 1;
-            // Retire the old world before the destination becomes active: its player,
-            // colliders and exploration objects must never be selected by the new season.
+            // Remove the Spring world before turning on Summer
+            // Summer should find only its own player, colliders and objects
             foreach (var root in source.GetRootGameObjects()) root.SetActive(false);
             var destination = SceneManager.CreateScene("Summer"); SceneManager.SetActiveScene(destination);
             var world = Object.Instantiate(prefab); world.name = "Summer Valley"; SceneManager.MoveGameObjectToScene(world, destination);

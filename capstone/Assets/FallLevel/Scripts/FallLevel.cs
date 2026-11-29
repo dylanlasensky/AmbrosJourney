@@ -1,4 +1,4 @@
-// Coordinates Fall interactions, field notes, lessons and boss questions.
+// Runs the conversations, lessons and guardian quiz in Fall
 using AmbrosJourney.Audio;
 using System;
 using System.Collections.Generic;
@@ -42,7 +42,7 @@ namespace AmbrosJourney.Fall
         SeasonWorldLabel emberLabel;
         int nearby=-1;
         string currentTitle;
-        // Advance conversations and grading through the existing level state rather than rebuilding the world.
+        // Update the conversation or score in the current level so the map stays in place
         public void RestoreProgress(FallProgress p)
         {
             if(p==null||!p.Valid())throw new ArgumentException("Invalid Fall checkpoint");

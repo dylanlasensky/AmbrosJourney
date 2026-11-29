@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for sound effects.
+// Check the sound clips the game plays for each action
 #if UNITY_EDITOR
 using System;
 using System.Reflection;
@@ -12,7 +12,7 @@ namespace AmbrosJourney.Journey.Editor
     {
         const string Pending="SoundEffectsChecks.Pending";
         const BindingFlags Hidden=BindingFlags.Instance|BindingFlags.NonPublic;
-        // Editor entry points keep preparation and checks outside normal player execution.
+        // Run the sound checks in the editor
         public static void Run()
         {
             foreach(SoundCue cue in Enum.GetValues(typeof(SoundCue)))

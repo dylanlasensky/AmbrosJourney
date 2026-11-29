@@ -1,4 +1,4 @@
-// Follows the Winter player within the season's world bounds.
+// Follow the player without moving the camera outside Winter
 using UnityEngine;
 
 namespace AmbrosJourney.Winter
@@ -16,7 +16,7 @@ namespace AmbrosJourney.Winter
             if(!target)return;
             var p=(Vector2)target.position;var room=WinterWorld.BossChamber;
             float framing=CaveVisibility.InChamber(p)?Mathf.SmoothStep(0,1,(p.y-room.yMin)/1.25f):0;
-            // Show the Keeper's whole silhouette and name card, while retaining the tunnel's close view.
+            // Fit the whole Keeper and its name on screen but keep the tunnels close up
             view.orthographicSize=Mathf.Lerp(normalSize,9,framing);
             AmbrosJourney.Presentation.SeasonCameraMotion.Follow(view,target,worldMin,worldMax,ref smoothingVelocity,(room.center-p)*framing);
         }

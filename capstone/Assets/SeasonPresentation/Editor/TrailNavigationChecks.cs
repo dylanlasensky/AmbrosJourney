@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for trail navigation.
+// Check that routes follow the trail around bends
 #if UNITY_EDITOR
 using System;
 using System.Collections.Generic;
@@ -10,7 +10,7 @@ namespace AmbrosJourney.Presentation.Editor
         static void Check(bool ok,string message){if(!ok)throw new Exception("TRAIL_GUIDANCE: "+message);}
         public static void Verify()
         {
-            // Clear space with a U-shaped road: a visibility shortcut must not cross its lawn.
+            // The test road makes a U so a shortcut across the grass should fail
             var road=new HashSet<Vector2Int>();
             for(int y=0;y<=8;y++){road.Add(new Vector2Int(-500,-500+y));road.Add(new Vector2Int(-488,-500+y));}
             for(int x=0;x<=12;x++)road.Add(new Vector2Int(-500+x,-492));

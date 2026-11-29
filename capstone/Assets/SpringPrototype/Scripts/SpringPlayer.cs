@@ -1,4 +1,4 @@
-// Handles Spring movement, interaction input and player animation.
+// Read the movement and interaction keys and animate the player in Spring
 using UnityEngine;
 using UnityEngine.InputSystem;
 

@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for journey performance.
+// Check how much work the game does during play and scene changes
 #if UNITY_EDITOR
 using System;
 using System.Collections.Generic;
@@ -126,8 +126,8 @@ namespace AmbrosJourney.Journey.Editor
                 Check(point.z>0&&point.x>=0&&point.x<=1&&point.y>=0&&point.y<=1&&!overlay.Dialog.activeSelf&&!overlay.Journal.activeSelf,"Live label clearance is checked on screen during exploration");
                 if(!sample.gameObject.activeInHierarchy)
                 {
-                    // Real guide cards take priority. The extra test card may hide only when
-                    // the bounded layout cannot place it clear of the player and existing UI.
+                    // Give the real guide cards room first
+                    // Hide the test card only if it would cover the player or another panel
                     var occupied=(List<Rect>)typeof(SeasonOverlay).GetField("labelAreas",Private).GetValue(overlay);
                     var desired=new Rect(point.x*root.rect.width-marker.Width/2,(1-point.y)*root.rect.height,marker.Width,44);
                     var args=new object[]{desired,root.rect.size,occupied,new Rect()};
@@ -176,8 +176,8 @@ namespace AmbrosJourney.Journey.Editor
             }
             try
             {
-                // Isolate this collision from a crowded arrival view. The preceding check still
-                // inspects real chapter cards; here the same renderer must keep both targets visible.
+                // Test these two labels away from the busy arrival area
+                // Both should stay visible with the same renderer used for the chapter cards
                 var player=JourneySession.Instance.Player();view.transform.position=new Vector3(player.position.x,player.position.y,cameraPosition.z);
                 marker.transform.position=player.position+Vector3.right*2;
                 foreach(var other in otherMarkers)if(other&&other!=marker)other.enabled=false;
@@ -206,7 +206,7 @@ namespace AmbrosJourney.Journey.Editor
         static void VerifyAtlasBounds(WorldCohesion cohesion)
         {
             Check(cohesion,"World art initialized");
-            // The journal can ask for any season after initialization, so include those late requests.
+            // Check artifact icons from every season since the journal can load them later
             for(int id=0;id<12;id++)cohesion.ArtifactIcon(id);
             var sprites=(Dictionary<string,Sprite>)typeof(WorldCohesion).GetField("sprites",Private).GetValue(cohesion);
             var pixels=new Dictionary<Texture2D,Color32[]>();

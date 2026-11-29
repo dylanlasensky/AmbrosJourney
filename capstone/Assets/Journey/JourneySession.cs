@@ -1,4 +1,4 @@
-// Coordinates the in-memory run, menus, pause controls, chapter handoffs and certificate access.
+// Manage the current run from the opening menu through the final certificate
 using AmbrosJourney.Audio;
 using System;
 using System.Collections;
@@ -42,7 +42,7 @@ namespace AmbrosJourney.Journey
         }
         public static void ApplyPerformance()
         {
-            // Hardware-paced, never above 60 Hz on common 60/90/120/144/165/240 Hz displays.
+            // Use the screen refresh rate to cap the game at 60 frames per second
             double refresh=Screen.currentResolution.refreshRateRatio.value;
             int divisor=Mathf.CeilToInt((float)refresh/60f);
             QualitySettings.vSyncCount=refresh>=30&&divisor>=1&&divisor<=4?divisor:0;
@@ -92,7 +92,7 @@ namespace AmbrosJourney.Journey
                 else if(!menu&&!Paused&&Keyboard.current.iKey.wasPressedThisFrame){GameAudio.Click();ShowArtifacts();}
             }
         }
-        // One owner consumes Escape before world scripts, so closing a panel never also pauses.
+        // Handle Escape here so closing a panel does not also pause the game
         public void HandleBack()
         {
             if(cinematic||loading||SeasonTransition.Active||BossPortalSequence.Busy)return;
@@ -107,7 +107,7 @@ namespace AmbrosJourney.Journey
             if(CurrentChapter()>0)Pause();
         }
         void BackToMenu(){menu=true;Paused=false;Time.timeScale=1;AudioListener.pause=false;ShowMenu();}
-        // Chapter snapshots live only in memory, for revisiting seasons during this run.
+        // Keep chapter progress in memory so players can return during the same run
         public bool CaptureChapter()
         {
             if(loading||!Data.started||CurrentChapter()==0)return true;
@@ -174,7 +174,7 @@ namespace AmbrosJourney.Journey
         void ShowMenuSettings()
         {
             backAction=BackToMenu;
-            // Keep a fresh explorer's draft name when they visit settings before playing.
+            // Keep the name the player typed while they visit settings
             if(nameInput)nameDraft=JourneyData.CleanName(nameInput.text);
             JourneyMenu.Background(ui);nameInput=null;
             JourneyMenu.Text(ui,"Settings heading","Journey settings",new Rect(-550,-45,420,46),30);

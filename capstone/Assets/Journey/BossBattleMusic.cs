@@ -1,8 +1,8 @@
-// Temporarily replaces exploration music with a looping boss encounter track.
+// Switch from the season music to the boss track during a fight
 using UnityEngine;
 namespace AmbrosJourney.Audio
 {
-    // One looping encounter track replaces the level music until the conversation closes.
+    // Loop the boss track until the conversation closes
     public sealed class BossBattleMusic : MonoBehaviour
     {
         AudioSource battle,background;bool resumeBackground;

@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for cinematic isolation.
+// Check that cameras and game audio stay off during a movie
 #if UNITY_EDITOR
 using System;
 using System.IO;

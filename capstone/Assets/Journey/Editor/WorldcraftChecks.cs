@@ -1,4 +1,4 @@
-// Runs isolated Editor regression checks for worldcraft.
+// Check where landmarks and decorations appear in each season
 #if UNITY_EDITOR
 using System;
 using System.Linq;
@@ -10,7 +10,7 @@ namespace AmbrosJourney.Journey.Editor
     public static class WorldcraftChecks
     {
         static void Check(bool condition,string reason){if(!condition)throw new Exception("WORLDCRAFT: "+reason);}
-        // Editor entry points keep preparation and checks outside normal player execution.
+        // Run the scenery checks from the editor
         public static void Verify(int chapter)
         {
             Check(!UnityEngine.Object.FindObjectsByType<SpriteRenderer>().Any(r=>r.sprite&&r.sprite.name=="Letter"),"No decorative envelopes resemble an interaction");

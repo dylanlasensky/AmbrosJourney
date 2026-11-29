@@ -1,4 +1,4 @@
-// Checks independent in-memory runs, chapter data, bounds and certificate identity.
+// Check player names, chapter limits and certificates across separate runs
 using System;
 using System.Text.Json;
 using AmbrosJourney.Journey;

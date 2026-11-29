@@ -1,4 +1,4 @@
-// Rebuilds the authored Spring prototype scene through explicit Editor commands.
+// Rebuild the Spring prototype scene from the editor
 using System.IO;
 using System.Collections.Generic;
 using UnityEngine;

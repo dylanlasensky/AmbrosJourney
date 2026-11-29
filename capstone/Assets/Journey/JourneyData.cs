@@ -1,4 +1,4 @@
-// Defines current-run identity, chapter checkpoints and optional artifact collection data.
+// Track the player's name, chapter progress and artifacts for this run
 using System;
 using System.Text;
 namespace AmbrosJourney.Journey
@@ -24,7 +24,7 @@ namespace AmbrosJourney.Journey
         public bool[] artifacts=new bool[12];
         public ChapterState[] chapters={new ChapterState(),new ChapterState(),new ChapterState(),new ChapterState()};
         public int ArtifactCount {get{int n=0;foreach(bool found in artifacts)if(found)n++;return n;}}
-        // Defines current-run identity, chapter checkpoints and optional artifact collection data.
+        // Check the player name and chapter data before using this run
         public bool Valid()
         {
             if(certificatePending&&!finished)return false;

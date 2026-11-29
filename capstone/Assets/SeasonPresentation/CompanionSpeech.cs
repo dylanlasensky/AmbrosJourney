@@ -1,11 +1,11 @@
-// Presents deliberate companion conversations and controls their contextual overhead labels.
+// Show companion dialogue and the name cards above nearby characters
 using TMPro;
 using UnityEngine;
 using AmbrosJourney.Journey;
 
 namespace AmbrosJourney.Presentation
 {
-    // A guide can speak while the player moves. Captions never own input or lesson state.
+    // Let the player keep moving while a guide speaks and leave lesson progress alone
     [DefaultExecutionOrder(500)]
     public sealed class CompanionSpeech : MonoBehaviour
     {

@@ -1,4 +1,4 @@
-// Draws the shared seasonal HUD, lesson progress and controls.
+// Show the current objective, lesson progress and controls in each season
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -7,7 +7,7 @@ using UnityEngine.InputSystem.UI;
 
 namespace AmbrosJourney.Presentation
 {
-    // Spring's 1280x720 layout, rounded parchment and gold compass, shared by later seasons.
+    // Use Spring's parchment panels and gold compass in the shared 1280 by 720 layout
     public sealed class SeasonOverlay : MonoBehaviour
     {
         public Canvas Canvas;
@@ -54,7 +54,7 @@ namespace AmbrosJourney.Presentation
             Text("Chapter",title,new Rect(18,48,260,27),new[]{"01  /  THE AWAKENING","02  /  INDEPENDENCE","03  /  PROMPT FORGE","04  /  SEEK THE EVIDENCE"}[chapter-1],14);
             var tracker=Panel("Objectives",transform,Vector2.one,new Rect(-428,24,404,100));objectivePanel=tracker;
             Objective=Text("Objective",tracker,new Rect(18,37,365,57),"",19);objectiveRect=Objective.rectTransform;
-            // Kept as one text field for the established level contract; split visually in LateUpdate.
+            // Keep one text field for the level scripts and split its display in LateUpdate
             trackerText=Text("Progress",tracker,new Rect(18,10,365,26),"",14);
             var compassObject=new GameObject("Moonbranch compass",typeof(RectTransform));compassObject.transform.SetParent(transform,false);
             compassBox=compassObject.GetComponent<RectTransform>();Place(compassBox,Vector2.one,new Rect(-136,126,112,126));
@@ -65,10 +65,10 @@ namespace AmbrosJourney.Presentation
             controls=Panel("Controls",transform,Vector2.zero,new Rect(24,-62,780,38));
             Text("Controls",controls,new Rect(16,6,750,27),"WASD / Arrows  Move    E  Interact    1-3  Answer    J  Journal    I  Artifacts    Esc  Back",14);
             context=Panel("Interaction prompt",transform,new Vector2(.5f,0),new Rect(-190,-120,380,42));Prompt=Text("Prompt",context,new Rect(18,5,345,32),"",19);
-            // Party membership belongs in the journal, rather than floating over the scenery.
+            // List party members in the journal to keep their names off the map
             Party=Text("Party",transform,new Rect(0,0,1,1),"",14);Party.gameObject.SetActive(false);
             var labelLayer=new GameObject("Landmark labels",typeof(RectTransform));labelLayer.transform.SetParent(transform,false);worldLabels=labelLayer.GetComponent<RectTransform>();Stretch(worldLabels);
-            Arrow.SetSiblingIndex(worldLabels.GetSiblingIndex()+1); // Name cards must not hide the direction marker. Dialogs are created above it.
+            Arrow.SetSiblingIndex(worldLabels.GetSiblingIndex()+1); // Draw the arrow above name cards and below dialogue
             dialogueRect=Panel("Conversation",transform,new Vector2(.5f,0),new Rect(-450,-355,900,330));Dialog=dialogueRect.gameObject;dialogFill=dialogueRect.Find("Parchment").GetComponent<UnityEngine.UI.Image>();
             Heading=Text("Speaker",dialogueRect,new Rect(24,15,850,38),"",25,true);headerRect=Heading.rectTransform;
             Copy=Text("Dialogue",dialogueRect,new Rect(24,61,850,145),"",19);bodyRect=Copy.rectTransform;
@@ -107,7 +107,7 @@ namespace AmbrosJourney.Presentation
         {
             CompassObscured=false;
             Arrow.gameObject.SetActive(true);
-            // The player guide always points to the required destination. NPC pathfinding is separate.
+            // Point at the player's goal even when a guide takes a different route
             CompassDelta=destination-player;ObjectiveDistance=CompassDelta.magnitude;
             moonbranch.Point(CompassDelta);
             CompassText.text=Mathf.CeilToInt(ObjectiveDistance)+" steps";
@@ -191,7 +191,7 @@ namespace AmbrosJourney.Presentation
             bool guideVisible=!modal&&!AmbrosJourney.Journey.JourneySession.Blocked&&!CompassObscured&&guidePlayer&&ObjectiveDistance>1;
             Arrow.gameObject.SetActive(guideVisible);
             if(guideVisible&&Camera.main){var direction=CompassDelta.normalized;var point=Camera.main.WorldToViewportPoint(guidePlayer.position+(Vector3)(Vector2.up*.8f+direction*1.8f));Arrow.anchorMin=Arrow.anchorMax=Vector2.zero;Arrow.pivot=Vector2.one*.5f;Arrow.anchoredPosition=new Vector2(point.x*root.rect.width,point.y*root.rect.height);}
-            context.gameObject.SetActive(false); // Interaction hints belong above their world targets.
+            context.gameObject.SetActive(false); // Show the interact hint above the object it belongs to
             if(Dialog.activeSelf)
             {
                 LayoutDialogue();float t=Mathf.Clamp01((Time.unscaledTime-openedAt)/.14f);dialogueRect.anchoredPosition+=Vector2.down*(1-t)*12;
@@ -218,7 +218,7 @@ namespace AmbrosJourney.Presentation
                 if(visible)
                 {
                     var area=new Rect(p.x*root.rect.width-width/2,(1-p.y)*root.rect.height-(marker.Anchored?44:0),width,44);
-                    // Keep nearby name cards clear of Ambros, fixed HUD panels and one another.
+                    // Leave space between name cards and keep them off Ambros and the HUD
                     if(!TryPlaceLabel(area,root.rect.size,labelAreas,out var placed)){panel.gameObject.SetActive(false);continue;}
                     labelAreas.Add(placed);Place(panel,Vector2.up,placed);
                 }
@@ -229,7 +229,7 @@ namespace AmbrosJourney.Presentation
             if(!Arrow||!Arrow.gameObject.activeInHierarchy)return;
             Arrow.GetWorldCorners(arrowCorners);
             var low=new Vector2(float.PositiveInfinity,float.PositiveInfinity);var high=new Vector2(float.NegativeInfinity,float.NegativeInfinity);
-            // Include the current rotation and pulse, in the same top-down canvas units as cards.
+            // Use the arrow's actual angle and size on the same canvas as the cards
             for(int i=0;i<arrowCorners.Length;i++)
             {
                 var local=root.InverseTransformPoint(arrowCorners[i]);
@@ -243,8 +243,8 @@ namespace AmbrosJourney.Presentation
             if(labelPlayer!=player){labelPlayer=player;labelPlayerVisual=player?player.GetComponent<SpriteRenderer>():null;}
             if(!labelPlayerVisual||!labelPlayerVisual.enabled||!labelPlayerVisual.sprite||!labelPlayerVisual.gameObject.activeInHierarchy)return;
             var bounds=labelPlayerVisual.bounds;var low=new Vector2(float.PositiveInfinity,float.PositiveInfinity);var high=new Vector2(float.NegativeInfinity,float.NegativeInfinity);
-            // Project the current animation frame without allocations. Name cards may move;
-            // the player's silhouette stays clear, including when the camera reaches a map edge.
+            // Use the current sprite frame to place the cards without making new objects
+            // Move the cards clear of the player even at the edge of the map
             for(int corner=0;corner<4;corner++)
             {
                 var point=camera.WorldToViewportPoint(new Vector3((corner&1)==0?bounds.min.x:bounds.max.x,(corner&2)==0?bounds.min.y:bounds.max.y,bounds.center.z));

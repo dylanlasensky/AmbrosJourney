@@ -1,4 +1,4 @@
-// Follows the Fall player within the season's world bounds.
+// Follow the player without showing anything past the edges of the Fall map
 using UnityEngine;
 
 namespace AmbrosJourney.Fall

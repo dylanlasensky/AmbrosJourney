@@ -1,10 +1,10 @@
-// Restricts cave visibility around the player using the lantern mask material.
+// Use the lantern mask to light the cave around the player
 using UnityEngine;
 using UnityEngine.UI;
 
 namespace AmbrosJourney.Winter
 {
-    // One unlit overlay keeps the cave readable without adding real-time lights to every sprite.
+    // Use one overlay for the cave light so each sprite can share the effect
     [DefaultExecutionOrder(200)]
     public sealed class CaveVisibility : MonoBehaviour
     {
@@ -26,7 +26,7 @@ namespace AmbrosJourney.Winter
                 if(!level||!level.player||!level.Progress.InCave)return 0;
                 if(level.Progress.Complete)return 1;
                 var p=(Vector2)level.player.transform.position;
-                // Derive the entrance fade from position so pause and saved games restore it exactly.
+                // Set the entrance fade from the player's position so it looks right after a pause or restore
                 return InChamber(p)?Mathf.SmoothStep(0,1,(p.y-WinterWorld.BossChamber.yMin)/1.25f):0;
             }
         }

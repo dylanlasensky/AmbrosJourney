@@ -1,4 +1,4 @@
-// Applies the optional Spring world-art upgrade through Editor commands.
+// Add the optional Spring scenery from the editor
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
@@ -24,7 +24,7 @@ public static class SpringWorldUpgrade
         Tile grass=AssetDatabase.LoadAssetAtPath<Tile>("Assets/SpringPrototype/Tiles/Grass.asset"),path=AssetDatabase.LoadAssetAtPath<Tile>("Assets/SpringPrototype/Tiles/Path.asset"),flowers=AssetDatabase.LoadAssetAtPath<Tile>("Assets/SpringPrototype/Tiles/Flowers.asset");
         var rnd=new System.Random(41);
         for(int y=-38;y<26;y++)for(int x=-32;x<32;x++){var p=new Vector2(x+.5f,y+.5f);float d=TrailDistance(p);map.SetTile(new Vector3Int(x,y,0),d<1.25f?path:rnd.Next(23)==0?flowers:grass);if(d<1.25f)map.SetColor(new Vector3Int(x,y,0),new Color(.93f,.92f,.85f));}
-        // Irregular continuous shoreline, two depths, animated reflected light.
+        // Give the lake an uneven shore, two water depths and moving reflections
         Lake(root.transform);
         var tree=Load("SpringTree");var bush=Load("FlowerBush");var rock=Load("Rock");
         var planted=new List<Vector2>();
@@ -40,7 +40,7 @@ public static class SpringWorldUpgrade
         }
         var ci=(TextureImporter)AssetImporter.GetAtPath(Art+"MageCabin.png");if(ci!=null){ci.textureType=TextureImporterType.Sprite;ci.spriteImportMode=SpriteImportMode.Single;ci.maxTextureSize=256;ci.spritePixelsPerUnit=180;ci.filterMode=FilterMode.Point;ci.textureCompression=TextureImporterCompression.Uncompressed;ci.mipmapEnabled=false;var cs=new TextureImporterSettings();ci.ReadTextureSettings(cs);cs.spriteAlignment=9;cs.spritePivot=new Vector2(.5f,0);ci.SetTextureSettings(cs);ci.SaveAndReimport();}
         var cabin=Load("MageCabin");if(cabin){var c=Visual("The Mage's cottage",cabin,new Vector2(-22,12),root.transform);Solid(c,new Vector2(5,2.5f),new Vector2(0,1.5f));}
-        // A small dock and resting place along the lake's western bank.
+        // Put the dock and resting spot on the west side of the lake
         for(int i=0;i<10;i++)Rect("Dock plank",new Vector2(-10+i*.5f,3),new Vector2(.46f,1.8f),new Color(.54f,.34f,.20f),-850,root.transform);
         foreach(float y in new[]{2f,4f})foreach(float x in new[]{-10f,-6f})Rect("Dock post",new Vector2(x,y),new Vector2(.2f,.35f),new Color(.3f,.2f,.15f),100-Mathf.RoundToInt(y*10),root.transform);
         for(int i=0;i<11;i++){float a=i*Mathf.PI/10;var p=new Vector2(Mathf.Cos(a)*6,-30-Mathf.Sin(a)*5);if(Mathf.Abs(p.x)<2)continue;var o=Visual("Guardian circle stone",rock,p,root.transform);Solid(o,new Vector2(1,.5f),Vector2.zero);}

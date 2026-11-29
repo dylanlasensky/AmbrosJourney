@@ -1,4 +1,4 @@
-// Coordinates Summer interactions, field notes, lessons and boss questions.
+// Run Summer's conversations, field notes and guardian questions
 using AmbrosJourney.Audio;
 using System;
 using System.Collections.Generic;
@@ -133,7 +133,7 @@ namespace AmbrosJourney.Summer
                 float d = Vector2.Distance(player.transform.position, targets[i].position);
                 if (d < best) { best = d; result = i; }
             }
-            // Nearby lesson objects take priority over a companion standing beside Ambros.
+            // Let the player use a nearby lesson even when a companion stands beside them
             if(result<0&&!Progress.Complete&&Vector2.Distance(player.transform.position,orc.transform.position)<5.5f)result=4;
             return result<0?NearestWarrior():result;
         }

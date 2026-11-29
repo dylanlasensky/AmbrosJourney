@@ -1,8 +1,8 @@
-// Moves companions along collision-aware routes and pauses them during conversations.
+// Move companions around obstacles and stop them for conversations
 using UnityEngine;
 namespace AmbrosJourney.Presentation
 {
-    // A guide leads at walking pace and waits when the player stops to explore.
+    // Have the guide walk ahead and wait when the player stops
     public sealed class GuideWalk
     {
         readonly SeasonNavigation navigation;
@@ -22,8 +22,8 @@ namespace AmbrosJourney.Presentation
             if(leading&&fromPlayer.sqrMagnitude>25)return Vector2.zero;
             Vector2 next=navigation.Next(before,destination);
             Vector2 after=Vector2.MoveTowards(before,next,3.2f*deltaTime);
-            // A long frame must not step beyond the waiting radius. Clip along the route
-            // segment, rather than pulling the guide sideways across nearby obstacles.
+            // A slow frame can send the guide past its waiting spot
+            // Shorten the step along the path so the guide stays clear of obstacles
             if(leading&&(after-(Vector2)player.position).sqrMagnitude>25)
             {
                 Vector2 step=after-before;float lengthSquared=step.sqrMagnitude;
@@ -34,7 +34,7 @@ namespace AmbrosJourney.Presentation
                     after=before+step*Mathf.Clamp01(fraction);
                 }
             }
-            // Never walk through a wall if a route is temporarily unavailable.
+            // Wait for a clear route if a wall blocks the guide
             if(!SeasonNavigation.ClearSegment(before,after))return Vector2.zero;
             guide.position=after;
             return (after-before)/Mathf.Max(deltaTime,.001f);
